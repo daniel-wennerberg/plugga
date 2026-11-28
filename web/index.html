@@ -108,6 +108,20 @@ section.view{padding-top:26px}
 .progress{height:6px;background:var(--line);border-radius:99px;overflow:hidden}
 .progress>i{display:block;height:100%;background:var(--accent);transition:width .3s}
 .qtext{font-family:var(--display);font-size:clamp(1.3rem,3.4vw,1.7rem);font-weight:700;line-height:1.25}
+.lasmer-btn{display:inline-flex;align-items:center;gap:6px;width:fit-content;margin-top:10px;font-family:inherit;line-height:1.3;background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--ink);font-size:.85rem;font-weight:700;cursor:pointer}
+.lasmer-btn:hover{border-color:var(--accent);color:var(--accent)}
+.lasmer-btn svg{width:15px;height:15px}
+#lasmer{border:0;padding:0;border-radius:18px;width:min(680px,calc(100vw - 24px));max-height:min(86vh,900px);background:var(--card);color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.28)}
+#lasmer::backdrop{background:rgba(20,16,10,.45)}
+#lasmer .lm-head{position:sticky;top:0;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 22px 12px;background:var(--card);border-bottom:1.5px solid var(--line)}
+#lasmer .lm-head h2{font-size:1.25rem;margin-top:2px}
+#lasmer .lm-body{padding:6px 22px 22px;display:grid;gap:4px}
+#lasmer section{padding:14px 0;border-bottom:1px solid var(--line)}
+#lasmer section:last-of-type{border-bottom:0}
+#lasmer section h3{font-size:1.05rem;margin-bottom:6px}
+#lasmer section .src{font-family:var(--mono);font-size:.74rem;color:var(--muted);letter-spacing:.04em;margin-top:8px}
+#lasmer .rich{line-height:1.6}
+#lasmer .lm-all{justify-self:start;margin-top:6px}
 .feedback{border-left:4px solid var(--accent);padding:10px 14px;background:var(--card);border-radius:0 10px 10px 0}
 .feedback b.h{display:block;margin-bottom:4px;color:var(--ink)}
 .score{font-family:var(--display);font-size:3.2rem;font-weight:800;line-height:1}
@@ -245,6 +259,7 @@ section.view{padding-top:26px}
 <section class="view" id="v-resultat" hidden><div id="result"></div></section>
 
 </main>
+<dialog id="lasmer" aria-labelledby="lm-title"></dialog>
 <script src="common.js"></script>
 <script>
 const KEY = 'plugga-v1';
@@ -382,6 +397,22 @@ function chips(el, items, cur, onPick) {
 /* förenklade/utförliga svar: svar_kort finns bara på vissa frågor */
 const harKort = fs => fs.some(f => f.svar_kort);
 const svarOf = (f, alt = false) => ((S.utforlig !== alt) || !f.svar_kort) ? f.svar : f.svar_kort;
+/* läs mer: avsnitt ur läsmaterialet som frågan är kopplad till */
+const BOK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>';
+const lasBtn = f => f.material && f.material.length ? `<button type="button" class="lasmer-btn" data-las>${BOK}Läs mer <span class="kbd">L</span></button>` : '';
+function lasMer(f, alla = false) {
+  const A = DATA[f.amne_kod].amne, egna = new Set(f.material || []); A.material = A.material || [];
+  const ms = alla ? A.material : A.material.filter(m => egna.has(m.id));
+  const dlg = $('#lasmer');
+  dlg.innerHTML = `<div class="lm-head"><div><p class="eyebrow">${alla ? esc(A.namn) + ' · allt material' : 'Läs mer'}</p><h2 id="lm-title" class="rich">${alla ? 'Läsmaterial' : render(f.fraga)}</h2></div><button class="btn sm" type="button" data-close>Stäng ✕</button></div>
+    <div class="lm-body">${ms.map(m => `<section${alla && egna.has(m.id) ? ' style="background:var(--paper);margin:0 -12px;padding:14px 12px;border-radius:10px"' : ''}><h3>${esc(m.rubrik)}</h3><div class="rich">${render(m.text)}</div>${m.kalla ? `<p class="src">${esc(m.kalla)}</p>` : ''}</section>`).join('')}
+    ${!alla && A.material.length > ms.length ? `<button class="btn sm lm-all" type="button" data-alla>Visa allt material (${A.material.length} avsnitt)</button>` : ''}</div>`;
+  dlg.querySelector('[data-close]').onclick = () => dlg.close();
+  const b = dlg.querySelector('[data-alla]'); if (b) b.onclick = () => lasMer(f, true);
+  if (!dlg.open) dlg.showModal();
+  dlg.scrollTop = 0; dlg.querySelector('[data-close]').focus();
+}
+$('#lasmer').addEventListener('click', e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
 const altBtn = (f, alt) => f.svar_kort ? `<button type="button" class="svar-alt" data-alt>${(S.utforlig !== alt) ? 'Visa förenklat svar' : 'Visa mer utförligt svar'}</button>` : '';
 const SVAR_CHIPS = [['kort', 'Förenklade'], ['lang', 'Utförliga']];
 function svarChips(el, after) { chips(el, SVAR_CHIPS, S.utforlig ? 'lang' : 'kort', id => { S.utforlig = id === 'lang'; save(); after(); }); }
@@ -427,7 +458,7 @@ function renderCard() {
           <div class="q rich">${render(f.fraga)}</div>
           <div class="foot"><span>Tryck eller mellanslag för att vända</span></div></div>
         <div class="face back"><div class="face-head"><span>${lv(f.niva)} Svar</span>${badge(st, ign)}</div>
-          <div class="a rich">${render(svarOf(f, fc.alt)) || '<span class="muted">Inget svar inlagt.</span>'}${altBtn(f, fc.alt)}</div>
+          <div class="a rich">${render(svarOf(f, fc.alt)) || '<span class="muted">Inget svar inlagt.</span>'}${altBtn(f, fc.alt)}${lasBtn(f)}</div>
           <div class="foot">${f.kalla ? `<span>Källa: ${esc(f.kalla)}</span>` : ''}${f.ci.length ? `<span title="${esc(f.ci.map(c => c.text).join('\n'))}">Läroplanen: ${esc(f.ci[0].text.slice(0, 90))}${f.ci[0].text.length > 90 ? '…' : ''}${f.ci.length > 1 ? ` (+${f.ci.length - 1})` : ''}</span>` : ''}</div></div>
       </div>
     </div>
@@ -435,7 +466,7 @@ function renderCard() {
     <div class="clear-row"><button class="linkbtn" type="button" id="fc-clear" ${st && !ign ? '' : 'disabled'}>Rensa det här kortet <span class="kbd">0</span></button><button class="btn sm" type="button" id="fc-ignore" aria-pressed="${ign}">${ign ? 'Sluta ignorera' : 'Ignorera'} <span class="kbd">I</span></button></div>
     <div class="deck-nav"><button class="btn sm" type="button" id="fc-prev" ${fc.i === 0 ? 'disabled' : ''}>← Föregående</button><span class="pos">Kort ${fc.i + 1} av ${n}</span><button class="btn sm" type="button" id="fc-next" ${fc.i === n - 1 ? 'disabled' : ''}>Nästa →</button></div>
     <div class="dots" aria-label="Alla kort">${fc.list.map((x, i) => `<button type="button" class="${S.ignored[x.id] ? 'ignored' : (S.status[x.id] || '')}${i === fc.i ? ' cur' : ''}" data-i="${i}" aria-label="Kort ${i + 1}${S.ignored[x.id] ? ', ignoreras' : S.status[x.id] ? ', ' + STATUS[S.status[x.id]].namn : ''}"></button>`).join('')}</div>`;
-  const flip = $('#flip'); flip.onclick = e => { if (e.target.closest('[data-alt]')) { fc.alt = !fc.alt; fc.flipped = true; renderCard(); return; } fc.flipped = !fc.flipped; flip.classList.toggle('on', fc.flipped); };
+  const flip = $('#flip'); flip.onclick = e => { if (e.target.closest('[data-las]')) { lasMer(f); return; } if (e.target.closest('[data-alt]')) { fc.alt = !fc.alt; fc.flipped = true; renderCard(); return; } fc.flipped = !fc.flipped; flip.classList.toggle('on', fc.flipped); };
   $$('[data-st]', el).forEach(b => b.onclick = () => mark(b.dataset.st));
   $('#fc-clear').onclick = clearMark; $('#fc-ignore').onclick = toggleIgnore;
   $('#fc-prev').onclick = () => goTo(fc.i - 1); $('#fc-next').onclick = () => goTo(fc.i + 1);
@@ -536,12 +567,12 @@ function renderQ() {
 }
 function showAnswer() {
   const f = qz.list[qz.i], box = $('#qz-card'); if (!box || box.dataset.shown) return; box.dataset.shown = 1;
-  const ans = alt => `<b class="h">Svar</b><div class="rich">${render(svarOf(f, alt))}</div>${altBtn(f, alt)}`;
+  const ans = alt => `<b class="h">Svar</b><div class="rich">${render(svarOf(f, alt))}</div>${altBtn(f, alt)}${lasBtn(f)}`;
   box.innerHTML = `<div class="feedback" id="qz-ans">${ans(false)}</div>
   <p class="muted" style="margin:14px 0 8px">Hur gick det? Det sparas som färg på kortet.</p>
   <div class="deck-actions">${['red', 'yellow', 'green'].map((s, k) => `<button type="button" class="b-${s}" data-g="${s}">${STATUS[s].namn}<small>${STATUS[s].hint} · <span class="kbd">${k + 1}</span></small></button>`).join('')}</div>`;
   $$('[data-g]', box).forEach(b => b.onclick = () => grade(b.dataset.g));
-  let alt = false; $('#qz-ans').onclick = e => { if (e.target.closest('[data-alt]')) { alt = !alt; $('#qz-ans').innerHTML = ans(alt); } };
+  let alt = false; $('#qz-ans').onclick = e => { if (e.target.closest('[data-las]')) { lasMer(f); return; } if (e.target.closest('[data-alt]')) { alt = !alt; $('#qz-ans').innerHTML = ans(alt); } };
 }
 function grade(st) {
   if (qz.answered) return; qz.answered = true;
@@ -566,6 +597,7 @@ function results() {
 /* ---------- tangentbord ---------- */
 document.addEventListener('keydown', e => {
   if (e.target.matches('input,select,textarea,summary') || e.metaKey || e.ctrlKey || e.altKey) return;
+  if ($('#lasmer').open) return;   /* Esc stänger rutan */
   const v = currentView();
   if (e.key === 'Escape' && !$('#fc-settings').hidden) { setMenu(false); return; }
   if (v === 'kort' && fc.list.length) {
@@ -575,10 +607,12 @@ document.addEventListener('keydown', e => {
     else if (e.key === '1') mark('red'); else if (e.key === '2') mark('yellow'); else if (e.key === '3') mark('green');
     else if (e.key === '0' || e.key === 'Backspace') clearMark();
     else if (e.key === 'i' || e.key === 'I') toggleIgnore();
+    else if ((e.key === 'l' || e.key === 'L') && fc.list[fc.i].material?.length) lasMer(fc.list[fc.i]);
   } else if (v === 'forhor' && qz.list.length && !qz.done) {
     const box = $('#qz-card'); if (!box) return;
     if ((e.key === ' ' || e.key === 'Enter') && !box.dataset.shown) { e.preventDefault(); showAnswer(); }
     else if (box.dataset.shown && ['1', '2', '3'].includes(e.key)) grade(['red', 'yellow', 'green'][+e.key - 1]);
+    else if (box.dataset.shown && (e.key === 'l' || e.key === 'L') && qz.list[qz.i].material?.length) lasMer(qz.list[qz.i]);
   } else if (v === 'resultat' && sv.list.length) {
     if (e.key === ' ') { e.preventDefault(); $('#sv-flip').click(); }
     else if (e.key === 'ArrowRight') svGo(sv.i + 1);

@@ -287,7 +287,7 @@ function openEditor(id, force = false) {
   if (!force && dirty && id !== EDIT) { showDirty(() => openEditor(id, true)); return; }
   EDIT = id; dirty = false;
   if (id === 'ny') DRAFT = blank();
-  else { const f = Q.find(x => x.id === id); if (!f) return closeEditor(true); DRAFT = { ...f, granskad: !!f.granskad, aktiv: !!f.aktiv, ci: f.ci.map(c => c.nyckel), _ci: f.ci }; }
+  else { const f = Q.find(x => x.id === id); if (!f) return closeEditor(true); DRAFT = { ...f, granskad: !!f.granskad, aktiv: !!f.aktiv, ci: f.ci.map(c => c.nyckel), _ci: f.ci, material: [...(f.material || [])] }; }
   renderEditor(); renderList();
   if (id === 'ny' || window.innerWidth <= 1100) setTimeout(() => $('#e-fraga')?.focus(), 30);
 }
@@ -343,6 +343,7 @@ function renderEditor() {
         <div class="addinline" id="add-samling" hidden><input placeholder="Namn på samling"><button class="btn sm" type="button">Lägg till</button></div></div>
     </div>
     <div class="field"><label for="e-kalla">Källa</label><input id="e-kalla" value="${esc(d.kalla)}" placeholder="t.ex. Stella KEMI 7–9 s. 112"></div>
+    ${(A.material || []).length ? `<div class="field"><span class="lbl" id="e-mat-lbl">Läs mer – kopplat material (${(d.material || []).length})</span><div class="cilist" id="e-mat">${A.material.map(m => { const on = (d.material || []).includes(m.id); return `<label class="${on ? 'on' : ''}"><input type="checkbox" value="${m.id}" ${on ? 'checked' : ''}><span>${esc(m.rubrik)}${m.kalla ? ` <span class="muted">· ${esc(m.kalla)}</span>` : ''}</span></label>`; }).join('')}</div><span class="hint">Visas bakom knappen ”Läs mer” på kortet. Materialet läggs in med import (fältet <code>material</code>).</span></div>` : ''}
     <div class="field"><span class="lbl" id="e-ci-lbl">Kopplad till centralt innehåll (${d.ci.length})</span><div id="e-ci">${ciChecklist()}</div></div>
     <div class="row">
       <label class="row" style="gap:6px"><input type="checkbox" id="e-granskad" ${d.granskad ? 'checked' : ''}> Granskad</label>
@@ -362,6 +363,7 @@ function renderEditor() {
   $('#e-granskad').onchange = e => { d.granskad = e.target.checked; touch(); };
   $('#e-aktiv').onchange = e => { d.aktiv = e.target.checked; touch(); };
   $('#e-niva').onclick = e => { const b = e.target.closest('[data-n]'); if (!b) return; d.niva = b.dataset.n; touch(); const open = $('#editor details')?.open; renderEditor(); if (open) $('#editor details').open = true; dirty = true; };
+  if ($('#e-mat')) $('#e-mat').onchange = e => { if (e.target.type !== 'checkbox') return; const v = +e.target.value; d.material = e.target.checked ? [...(d.material || []), v] : (d.material || []).filter(x => x !== v); e.target.closest('label').classList.toggle('on', e.target.checked); $('#e-mat-lbl').textContent = `Läs mer – kopplat material (${d.material.length})`; touch(); };
   $('#e-ci').onchange = e => { if (e.target.type !== 'checkbox') return; const v = e.target.value; d.ci = e.target.checked ? [...d.ci, v] : d.ci.filter(x => x !== v); e.target.closest('label').classList.toggle('on', e.target.checked); $('#e-ci-lbl').textContent = `Kopplad till centralt innehåll (${d.ci.length})`; touch(); };
   [['tema', 'teman'], ['samling', 'samlingar']].forEach(([k, path]) => {
     const sel = $('#e-' + k), box = $('#add-' + k);
@@ -388,12 +390,12 @@ function renderEditor() {
 async function saveEditor(andNew) {
   const d = DRAFT;
   if (!d.fraga.trim()) { toast('Skriv en fråga först', true); $('#e-fraga').focus(); return false; }
-  const body = { amne_kod: A.kod, fraga: d.fraga, svar: d.svar, svar_kort: d.svar_kort || '', niva: d.niva, tema_id: d.tema_id, samling_id: d.samling_id, kalla: d.kalla, granskad: d.granskad, aktiv: d.aktiv, ci: d.ci };
+  const body = { amne_kod: A.kod, fraga: d.fraga, svar: d.svar, svar_kort: d.svar_kort || '', niva: d.niva, tema_id: d.tema_id, samling_id: d.samling_id, kalla: d.kalla, granskad: d.granskad, aktiv: d.aktiv, ci: d.ci, material: d.material || [] };
   try {
     const r = EDIT === 'ny' ? await api('fragor', { method: 'POST', body }) : await api('fragor/' + EDIT, { method: 'PUT', body });
     dirty = false; toast(EDIT === 'ny' ? 'Frågan är sparad' : 'Ändringarna är sparade');
     await refresh(false);
-    if (andNew) { const keep = { niva: d.niva, tema_id: d.tema_id, samling_id: d.samling_id, kalla: d.kalla, ci: [...d.ci] }; openEditor('ny', true); Object.assign(DRAFT, keep); renderEditor(); $('#e-fraga').focus(); }
+    if (andNew) { const keep = { niva: d.niva, tema_id: d.tema_id, samling_id: d.samling_id, kalla: d.kalla, ci: [...d.ci], material: [...(d.material || [])] }; openEditor('ny', true); Object.assign(DRAFT, keep); renderEditor(); $('#e-fraga').focus(); }
     else openEditor(r.id, true);
     return true;
   } catch (e) { toast(e.message, true); return false; }

@@ -35,6 +35,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus"
    ]
   },
   {
@@ -49,6 +52,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus"
    ]
   },
   {
@@ -63,6 +69,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus"
    ]
   },
   {
@@ -77,6 +86,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus"
    ]
   },
   {
@@ -91,6 +103,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus"
    ]
   },
   {
@@ -106,6 +121,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:3",
     "GRGRREL01AK6::4-6:10"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus"
    ]
   },
   {
@@ -120,6 +138,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Kristendom – två berättelser"
    ]
   },
   {
@@ -135,6 +156,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:3",
     "GRGRREL01AK6::4-6:10"
+   ],
+   "material": [
+    "Kristendom – två berättelser"
    ]
   },
   {
@@ -149,6 +173,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Kristendom – högtider"
    ]
   },
   {
@@ -163,6 +190,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:8"
+   ],
+   "material": [
+    "Kristendom – högtider"
    ]
   },
   {
@@ -177,6 +207,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Kristendom – ceremonier"
    ]
   },
   {
@@ -192,6 +225,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:11"
+   ],
+   "material": [
+    "Kristendom – ceremonier"
    ]
   },
   {
@@ -206,6 +242,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Judendom – synagogan, Toran och kosher"
    ]
   },
   {
@@ -221,6 +260,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:3",
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Judendom – synagogan, Toran och kosher"
    ]
   },
   {
@@ -235,6 +277,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Judendom – synagogan, Toran och kosher"
    ]
   },
   {
@@ -249,6 +294,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Judendom – berättelser"
    ]
   },
   {
@@ -263,6 +311,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Judendom – berättelser"
    ]
   },
   {
@@ -277,6 +328,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Judendom – berättelser"
    ]
   },
   {
@@ -291,6 +345,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Judendom – högtider"
    ]
   },
   {
@@ -306,6 +363,10 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Judendom – högtider",
+    "Judendom – berättelser"
    ]
   },
   {
@@ -320,6 +381,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Judendom – ceremonier"
    ]
   },
   {
@@ -334,6 +398,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Judendom – ceremonier"
    ]
   },
   {
@@ -349,6 +416,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:3",
     "GRGRREL01AK6::4-6:10"
+   ],
+   "material": [
+    "De tio budorden"
    ]
   },
   {
@@ -364,6 +434,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:3",
     "GRGRREL01AK6::4-6:10"
+   ],
+   "material": [
+    "De tio budorden"
    ]
   },
   {
@@ -378,6 +451,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Islam – moskén, Koranen och bönen"
    ]
   },
   {
@@ -393,6 +469,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Islam – moskén, Koranen och bönen"
    ]
   },
   {
@@ -407,6 +486,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Islam – moskén, Koranen och bönen"
    ]
   },
   {
@@ -421,6 +503,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Islam – moskén, Koranen och bönen"
    ]
   },
   {
@@ -435,6 +520,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Islam – moskén, Koranen och bönen"
    ]
   },
   {
@@ -449,6 +537,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Islam – berättelser"
    ]
   },
   {
@@ -464,6 +555,10 @@
    "ci": [
     "GRGRREL01AK6::4-6:3",
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Islam – berättelser",
+    "Judendom – berättelser"
    ]
   },
   {
@@ -479,6 +574,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Islam – berättelser"
    ]
   },
   {
@@ -493,6 +591,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:3"
+   ],
+   "material": [
+    "Islam – berättelser"
    ]
   },
   {
@@ -507,6 +608,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Islam – högtider"
    ]
   },
   {
@@ -521,6 +625,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:2"
+   ],
+   "material": [
+    "Islam – ceremonier"
    ]
   },
   {
@@ -536,6 +643,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:11"
+   ],
+   "material": [
+    "Islam – ceremonier"
    ]
   },
   {
@@ -551,6 +661,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Hinduism – templet, Vedaböckerna och offer"
    ]
   },
   {
@@ -565,6 +678,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Hinduism – templet, Vedaböckerna och offer"
    ]
   },
   {
@@ -579,6 +695,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Hinduism – templet, Vedaböckerna och offer"
    ]
   },
   {
@@ -594,6 +713,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:3",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Hinduism – Rama och Sita"
    ]
   },
   {
@@ -608,6 +730,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Hinduism – viktiga tankar"
    ]
   },
   {
@@ -623,6 +748,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Hinduism – viktiga tankar"
    ]
   },
   {
@@ -638,6 +766,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Hinduism – högtider"
    ]
   },
   {
@@ -653,6 +784,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Hinduism – högtider"
    ]
   },
   {
@@ -668,6 +802,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Hinduism – ceremonier"
    ]
   },
   {
@@ -683,6 +820,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Buddhism – templet och Tripitaka"
    ]
   },
   {
@@ -698,6 +838,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:4",
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Buddhism – templet och Tripitaka"
    ]
   },
   {
@@ -712,6 +855,9 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Buddhism – viktiga tankar"
    ]
   },
   {
@@ -727,6 +873,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:4",
     "GRGRREL01AK6::4-6:11"
+   ],
+   "material": [
+    "Buddhism – viktiga tankar"
    ]
   },
   {
@@ -742,6 +891,10 @@
    "ci": [
     "GRGRREL01AK6::4-6:4",
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Buddhism – viktiga tankar",
+    "Hinduism – viktiga tankar"
    ]
   },
   {
@@ -757,6 +910,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:3",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Buddhism – hur Siddharta blev Buddha"
    ]
   },
   {
@@ -772,6 +928,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Buddhism – högtider"
    ]
   },
   {
@@ -787,6 +946,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Buddhism – högtider"
    ]
   },
   {
@@ -802,6 +964,9 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:4"
+   ],
+   "material": [
+    "Buddhism – ceremonier"
    ]
   },
   {
@@ -817,6 +982,13 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus",
+    "Judendom – synagogan, Toran och kosher",
+    "Islam – moskén, Koranen och bönen",
+    "Hinduism – templet, Vedaböckerna och offer",
+    "Buddhism – templet och Tripitaka"
    ]
   },
   {
@@ -832,6 +1004,13 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus",
+    "Judendom – synagogan, Toran och kosher",
+    "Islam – moskén, Koranen och bönen",
+    "Hinduism – templet, Vedaböckerna och offer",
+    "Buddhism – templet och Tripitaka"
    ]
   },
   {
@@ -847,6 +1026,11 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus",
+    "Judendom – synagogan, Toran och kosher",
+    "Islam – moskén, Koranen och bönen"
    ]
   },
   {
@@ -862,6 +1046,10 @@
    "ci": [
     "GRGRREL01AK6::4-6:2",
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Judendom – synagogan, Toran och kosher",
+    "Islam – moskén, Koranen och bönen"
    ]
   },
   {
@@ -877,6 +1065,10 @@
    "ci": [
     "GRGRREL01AK6::4-6:3",
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Judendom – berättelser",
+    "Islam – berättelser"
    ]
   },
   {
@@ -891,6 +1083,10 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus",
+    "Judendom – synagogan, Toran och kosher"
    ]
   },
   {
@@ -906,6 +1102,13 @@
    "ci": [
     "GRGRREL01AK6::4-6:5",
     "GRGRREL01AK6::4-6:11"
+   ],
+   "material": [
+    "Kristendom – ceremonier",
+    "Judendom – ceremonier",
+    "Islam – ceremonier",
+    "Hinduism – ceremonier",
+    "Buddhism – ceremonier"
    ]
   },
   {
@@ -920,6 +1123,11 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Hinduism – viktiga tankar",
+    "Buddhism – viktiga tankar",
+    "Buddhism – templet och Tripitaka"
    ]
   },
   {
@@ -934,6 +1142,12 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Hinduism – högtider",
+    "Hinduism – Rama och Sita",
+    "Buddhism – högtider",
+    "Kristendom – högtider"
    ]
   },
   {
@@ -950,6 +1164,12 @@
     "GRGRREL01AK6::4-6:3",
     "GRGRREL01AK6::4-6:5",
     "GRGRREL01AK6::4-6:10"
+   ],
+   "material": [
+    "Kristendom – två berättelser",
+    "Judendom – berättelser",
+    "Judendom – högtider",
+    "Islam – berättelser"
    ]
   },
   {
@@ -1050,7 +1270,128 @@
    "aktiv": true,
    "ci": [
     "GRGRREL01AK6::4-6:10"
+   ],
+   "material": [
+    "Kristendom – kyrkan, Bibeln och Jesus",
+    "Kristendom – två berättelser"
    ]
+  }
+ ],
+ "material": [
+  {
+   "rubrik": "Kristendom – kyrkan, Bibeln och Jesus",
+   "kalla": "Häftet s. 1",
+   "text": "Kristendomens heliga byggnad heter **kyrka**. I kyrkan leder en **präst** gudstjänsten och de olika ceremonierna. När man ber i en kyrka gör man det ofta sittandes på en bänk. Katoliker kan ibland sitta på knä framför en bild på ett **helgon** när de ber. I en kyrka finns det ofta mycket bilder på heliga personer och Jesus. Kyrkor ser lite olika ut inuti beroende på om det är **katolska, protestantiska eller ortodoxa** kyrkor.\n\nDet finns många berättelser i de kristnas heliga bok, **Bibeln**. **Jesus** pratade ofta och mycket om hur man skulle vara mot sina medmänniskor. Ett exempel är **den gyllene regeln**: ”Allt vad ni vill att människor ska göra mot er, det skall ni också göra för dem.” Jesus är enligt kristendomen Guds son, **Messias**."
+  },
+  {
+   "rubrik": "Kristendom – två berättelser",
+   "kalla": "Häftet s. 1",
+   "text": "**Den förlorade sonen:** Den handlar om två bröder som väljer olika liv. Den ena brodern får sitt arv i förtid och spenderar upp allt. Den andra brodern är kvar och hjälper sin far. Den broder som slösat pengar kommer sedan hem och fadern ordnar en stor fest för honom. Den broder som varit hemma blir avundsjuk. Fadern förklarar för sonen som varit hemma att man måste förlåta.\n\n**Den barmhärtige samariern:** Handlar om en man som blir misshandlad på vägen. Många går förbi, bland annat höga präster, men ingen hjälper honom. Då kommer en fattig, vanlig man och hjälper den skadade mannen. Jesus ville med denna berättelse få människor att förstå att det är våra gärningar som avgör om vi är goda människor, inte vilken status vi har eller rikedom."
+  },
+  {
+   "rubrik": "Kristendom – högtider",
+   "kalla": "Häftet s. 1–2",
+   "text": "**Jul:** Jesus föds.\nDet kunde se lite olika ut förr i tiden med hur man firade julen. I dag är det stort fokus på maten, godsaker och Kalle Anka. Förr i tiden var det också fokus på maten men det var lite olika med godsakerna. I stället för godis åt man äpplen och nötter. Pepparkakor ansågs vara medicin och inget som man bara gick och åt för att det var gott. Advent var viktigt, och det var stort fokus på att man väntade på att fira Jesus födelse. I dag kanske det mer är en väntan på julklappar. När man firade jul förr i Sverige var det viktigt att besöka kyrkan, något som är mindre vanligt att man gör i Sverige i dag.\n\n**Påsk:** Jesus blev korsfäst och dog, och det man firar är att han sedan också återuppstod."
+  },
+  {
+   "rubrik": "Kristendom – ceremonier",
+   "kalla": "Häftet s. 2",
+   "text": "**Dop:** Personen som döps blir en del av den kristna gemenskapen.\n**Konfirmation:** Görs vid 13–14 års ålder och det är då man bekräftar att man fortfarande vill tillhöra den kristna gemenskapen.\n**Bröllop:** Man viger sig i Guds närhet och prästen välsignar paret.\n**Begravning:** Prästen leder ceremonin och påminner om den kristna tanken att efter döden så kommer man upp till himlen, till Gud."
+  },
+  {
+   "rubrik": "Judendom – synagogan, Toran och kosher",
+   "kalla": "Häftet s. 2",
+   "text": "Den heliga byggnaden inom judendomen kallas för **synagoga**. I synagogan läser en **rabbin** ur den heliga texten, **Toran**. Toran innehåller samma text som i det kristna Gamla testamentet. Det Nya testamentet som kristna också har, har inte judar, då Nya testamentet handlar om Jesus. **Judar väntar på Messias** och därför tror de inte att Jesus är Guds son.\n\nJudar har olika matregler som brukar kallas för **kosher**. Följer man de matreglerna så får man inte äta hästar, grisar eller harar. Man får inte heller blanda kött och mjölkprodukter, eller äta havsdjur som saknar fjäll. Fisk är alltså tillåtet, men inte bläckfisk."
+  },
+  {
+   "rubrik": "Judendom – berättelser",
+   "kalla": "Häftet s. 2–3",
+   "text": "De judiska berättelserna är de samma som de i **Gamla testamentet**, och det är berättelser som också kristna läser.\n\n**Skapelseberättelsen:** Den handlar om hur Gud skapade världen på sex dagar och hur han vilade på den sjunde. Han skapade två människor, Adam och Eva. De fick bo i Edens lustgård och fick göra vad de ville, utom att äta av kunskapens träd. De blir lurade att äta av frukten och Gud blir arg på dem. Han slänger ut dem ur lustgården och ger dem ett straff. För Adam blir straffet att han alltid måste jobba hårt och för Eva blir straffet att det ska göra mycket ont att föda barn.\n\n**Josef:** Josef blir såld som slav av sina bröder och hamnar som slav i Egypten. Han är bra på att tyda drömmar och hjälper Farao att tyda en av hans drömmar. Josef blir belönad. Hans bröder kommer senare till Egypten för att köpa mat och träffar då Josef. Josef förlåter då sina bröder.\n\n**Mose:** Handlar om en pojke som blir lämnad i Nilen men hittas av Faraos dotter. Han växer upp hos Farao. Gud såg hur dåligt judarna blev behandlade och bad Mose att hjälpa dem. Mose försökte få Farao att släppa judarna fria, men han vägrade. Gud straffade då Farao och till sist så fick han ge sig. Mose leder det judiska folket till Kanaans land, det land som Gud har gett judarna."
+  },
+  {
+   "rubrik": "Judendom – högtider",
+   "kalla": "Häftet s. 3",
+   "text": "**Nyår:** Firas under hösten för att minnas att Gud skapade världen. Man äter mycket söta saker för att hoppas att det nya året ska bli bra.\n**Försoningsdagen:** Sista dagen av nyårsfirandet, och det är den dagen man ska försonas med Gud. Man ska då be om förlåtelse för det man gjort fel.\n**Judisk påsk:** Firas under våren, mars eller april. Det är för att minnas hur judarna med Mose flydde ur Egypten och återvände till Kanaans land. Under högtiden äter man osyrat och osötat bröd för att minnas hur bråttom judarna hade när de flydde."
+  },
+  {
+   "rubrik": "Judendom – ceremonier",
+   "kalla": "Häftet s. 3–4",
+   "text": "**Bar mitzva:** när en judisk pojke blir man. Vid 13 års ålder.\n**Bat mitzva:** när judiska flickor blir kvinnor. Vid 12 års ålder.\n**Bröllop:** Leds av en rabbin eller kantor och det måste vara minst tio män över 13 års ålder som närvarar. I slutet av ceremonin krossar mannen ett vinglas med höger fot, för att symbolisera att lyckan lätt kan gå sönder.\n**Begravning:** Ska ske så snabbt som möjligt och ceremonin leds av en rabbin, som berättar vad människan gjort under sitt liv."
+  },
+  {
+   "rubrik": "De tio budorden",
+   "kalla": "Häftet s. 4",
+   "text": "När Mose ledde ut sitt folk från Egypten fick han stentavlor av Gud. På dessa tavlor fanns tio regler som människan ska följa. Dessa följs även av de kristna.\n\n1. Du ska inte ha andra gudar vid sidan av mig.\n2. Du skall inte missbruka Herrens, din Guds, namn.\n3. Tänk på att hålla sabbatens dag helig.\n4. Visa aktning för din far och din mor.\n5. Du skall inte dräpa.\n6. Du skall inte begå äktenskapsbrott.\n7. Du skall inte stjäla.\n8. Du skall inte vittna falskt mot din nästa.\n9. Du skall inte ha begär till din nästas hus.\n10. Du skall inte ha begär till din nästas hustru eller något annat som tillhör din nästa."
+  },
+  {
+   "rubrik": "Islam – moskén, Koranen och bönen",
+   "kalla": "Häftet s. 4",
+   "text": "Muslimernas heliga byggnad heter **moské** och det är där **imamen** leder bönen. Ofta brukar imamen läsa några stycken ur muslimernas heliga bok, **Koranen**. Koranen är skriven på arabiska, då det var det språk som Gud talade med **Mohammed**. Mohammed är islams **profet**, alltså han som förmedlar Guds ord. Innan man går in i en moské för att be tvättar man sig, huvudet och fötterna. Muslimer ber genom att gå ner på knä på en matta. Huvudet ska nudda mattan och man ska vara vänd mot staden **Mecka**.\n\nMuslimer har som judarna olika matregler. För muslimerna heter det **halal** och betyder tillåten. Det gör att muslimer inte äter griskött eller olika former av blodmat, som blodpudding. Det finns även regler för hur djuret ska ha blivit slaktat."
+  },
+  {
+   "rubrik": "Islam – berättelser",
+   "kalla": "Häftet s. 5",
+   "text": "Islam, judendom och kristendom har mycket gemensamt. De härstammar från samma ursprungstext, Gamla testamentet. Det märks tydligt i den muslimska skapelseberättelsen. Den är väldigt lik den judiska. Gud skapade mörkret och ljuset. Därefter skapade han världen. När han var färdig med det skapade han människan, av lera. Den första människan Gud skapade fick namnet Adam. Alla änglarna fick sedan godkänna Adam, vilket alla gjorde utom **Iblis** (djävulen).\n\nSedan fick Adam en fru, Eva. Iblis lurade Adam och Eva att äta av frukten från kunskapens träd och Gud blev arg. Han slänger ut Adam och Eva från trädgården. Dock ber Adam om förlåtelse och Gud förklarade för dem att om de trodde och bad till honom så skulle deras liv utanför trädgården bli lättare. Skulle de dock inte tro på honom och inte be, skulle det bli mycket svårt för dem.\n\n**Svarta stenen:** I Kaba finns en märklig sten. Berättelsen säger att stenen först var vit, men att den blivit svart av alla synder folk begått. Svart är syndens färg.\n\n**Gud befaller Abraham att offra Ismael:** Abraham hade en son som hette Ismael. En natt hade Abraham drömt att Gud sa åt honom att offra sin älskade son. Abraham förberedde sig därför att utföra det Gud hade sagt åt honom att göra. Precis när Abraham var på väg att offra sin son så stoppade Gud honom. Abraham hade visat sin lojalitet till Gud och varit beredd att göra något för Gud, fast han inte ville."
+  },
+  {
+   "rubrik": "Islam – högtider",
+   "kalla": "Häftet s. 5",
+   "text": "**Fastebrytandets högtid:** Infaller direkt efter ramadan. Under ramadan har man fastat i en månad. Man har då inte fått äta under dagen då solen är framme. När det är slut så firar man det.\n**Offerhögtiden:** Under perioden då man ska vallfärda brukar man också fira denna högtid. Man firar minnet av hur Abraham var beredd att offra sin son till Gud, men att Gud stoppade honom i sista stund."
+  },
+  {
+   "rubrik": "Islam – ceremonier",
+   "kalla": "Häftet s. 6",
+   "text": "**Bröllop:** En imam leder ceremonin och förklarar där vad som är de olika ansvarsområdena i äktenskapet. Mannen ska försörja familjen och kvinnan ska ta hand om hemmet. En muslimsk man kan få ha upp till fyra fruar, men han måste behandla alla lika. Det är dock vanligast med en fru.\n**Begravning:** Man ska begravas så snabbt det går, helst inom 24 timmar. Man kremerar inte den dödes kropp, vilket man ibland gör inom kristendomen. Detta därför att två änglar kommer och förhör den döde om dennes liv och personen behöver då sin kropp."
+  },
+  {
+   "rubrik": "Hinduism – templet, Vedaböckerna och offer",
+   "kalla": "Häftet s. 6",
+   "text": "Hinduernas heliga byggnad heter **tempel**. Det finns många olika gudar och templen brukar vara avsedda för en specifik gud. Många hinduer ber hemma. Hinduismen har olika heliga böcker. En av dem är **Vedaböckerna** som består av fyra böcker. För att visa gudarna sin vördnad och för att de ska höra en brukar hinduerna **offra** något."
+  },
+  {
+   "rubrik": "Hinduism – Rama och Sita",
+   "kalla": "Häftet s. 6",
+   "text": "Handlar om en kille som heter **Rama** som gärna vill gifta sig med en prinsessa som heter **Sita**. Sitas pappa har dock bestämt att för att få gifta sig med hans dotter så måste man kunna spänna en magisk båge. Rama lyckas och får gifta sig med Sita. Rama och Sita flyttar ut i djungeln för att bo där i 14 år. När Rama är på jakt en dag så kidnappas Sita av en ond demon, **Ravana**. Rama befriar senare Sita med hjälp av sin bror och apguden **Hanuman**. Det goda segrar över det onda."
+  },
+  {
+   "rubrik": "Hinduism – viktiga tankar",
+   "kalla": "Häftet s. 6–7",
+   "text": "**Samsara:** Allt går i cirklar, allt ingår i ett evigt kretslopp. Som människa kan man komma ur det eviga kretsloppet och bli en del av något större och gudomligt.\n**Karma:** Summan av alla dåliga och goda handlingar som man gjort. Det är det som senare bestämmer vad man kommer att återfödas till.\n**Återfödelse:** Hinduer tror på återfödelse. Därför är många hinduer vegetarianer, då djuret man annars äter kan vara en släkting som blivit återfödd."
+  },
+  {
+   "rubrik": "Hinduism – högtider",
+   "kalla": "Häftet s. 7",
+   "text": "**Färghögtiden (Holi)**\nNär: våren.\nVarför: Krishna märker att hans ansikte är mörkt medan hans flickväns ansikte är ljust. Krishnas mor gav honom då rådet att färga flickvännens ansikte med färg.\nMan brukar tända stora eldar, mycket ljus och det är dans på gatorna. Färg är viktigt.\n\n**Ljushögtiden (Diwali)**\nNär: hösten.\nVarför: Ett nytt år ska börja och det goda (ljuset) ska vinna över det onda (mörkret).\nHur: Man tänder mycket ljus, skjuter fyrverkerier och städar noga. Det sägs att gudinnan Lakshmi besöker de hem som är renast och ger lycka till den familjen."
+  },
+  {
+   "rubrik": "Hinduism – ceremonier",
+   "kalla": "Häftet s. 7",
+   "text": "**Barnet får sitt namn:** Man tar hjälp av horoskop för att hitta rätt namn.\n**Bröllop:** Föräldrar brukar vara med och bestämma vem man ska gifta sig med. Bröllopet brukar vara i flera dagar, man går runt en eld och ber för friska barn och lång kärlek.\n**Begravning:** En präst leder ceremonin. Man läser viktiga texter och sjunger. Kroppen kremeras. Man vill att askan ska hamna på en helig plats, gärna floden **Ganges**."
+  },
+  {
+   "rubrik": "Buddhism – templet och Tripitaka",
+   "kalla": "Häftet s. 8",
+   "text": "Buddhister brukar gå till ett **tempel** för att **offra** eller **be** till Buddha. Det finns två grupper av buddhister. De som anser att **Buddha** inte är en gud, att det inte finns några gudar, utan att Buddha var en person som blev **upplyst**. Den andra gruppen ser Buddha som en gud och de kan även be till andra gudar. Buddhisternas heliga text kallas **Tripitaka**, vilket betyder de tre korgarna."
+  },
+  {
+   "rubrik": "Buddhism – viktiga tankar",
+   "kalla": "Häftet s. 8",
+   "text": "**Allt förändras:** Man ska inte sträva efter att allt ska vara som det alltid har varit. Gör man det kommer man bara bli ledsen och besviken.\n**Jag vill ha:** Den som alltid vill ha mer kommer bara bli ett offer för begär. Man kommer aldrig bli nöjd och finna lugn. Klarar man av att bli av med sitt begär kommer man nå Nirvana.\n**Nirvana:** Dit man vill komma efter livet. Brukar liknas vid en form av himmel. Man når dit genom att meditera och lära sig Buddhas läror.\n**Återfödelse:** Precis som hinduer tror buddhister på återfödelse. Man återföds tills man når Nirvana.\n**Samsara och karma** finns även hos buddhister. Man återföds och återfödelsen har med karman att göra."
+  },
+  {
+   "rubrik": "Buddhism – hur Siddharta blev Buddha",
+   "kalla": "Häftet s. 8",
+   "text": "Berättelsen handlar om en prins som heter **Siddharta**. Han växer upp i lyx och får inte lämna palatset. Detta för att en drömtydare hade sagt att barnet skulle bli antingen en framgångsrik kung eller en religiös person. Kungen ville att sonen skulle bli en kung och därför fick han inte möta något jobbigt. När Siddharta blev vuxen får han lämna palatset. Han möter åldrande, fattigdom, sjukdom och död. Han började meditera kring sina nya kunskaper om livet. Han mediterade så länge, och trots att en demon försökte stoppa honom så slutade han inte. Han kom på sanningen och blev då **Buddha**, som betyder den upplyste."
+  },
+  {
+   "rubrik": "Buddhism – högtider",
+   "kalla": "Häftet s. 9",
+   "text": "**Buddhadagen (Vesak)**\nNär: maj.\nVarför: Att Buddha föddes, blev upplyst och man minns hans död.\nHur: Munkar berättar om Buddhas liv, man tänder ljus och man brukar ge till de fattiga.\n\n**De flytande skålarnas högtid (Loi Krathong)**\nNär: november.\nVarför: Man tror det finns andar i vattnet som gillar vackra båtar. Ger man vackra båtar kan man få tur av andarna.\nHur: Man bygger båtar av bananblad och lägger ljus i dem."
+  },
+  {
+   "rubrik": "Buddhism – ceremonier",
+   "kalla": "Häftet s. 9",
+   "text": "**Barnet får sitt namn:** Föräldrarna väljer ett namn. Man går sedan till ett tempel och får ett religiöst namn av munkarna.\n**Bröllop:** Inte alltid religiöst, men det brukar finnas en munk med, eller så går man till ett tempel och får en välsignelse.\n**Begravning:** Man brukar läsa för den döda så att den ska få hjälp på vägen. Ibland begravs man i kista under jord, ibland kremeras kroppen."
   }
  ]
 }

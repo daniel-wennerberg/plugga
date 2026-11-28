@@ -49,6 +49,16 @@ CREATE TABLE IF NOT EXISTS fraga_ci (           -- koppling fråga <-> centralt 
   ci_nyckel TEXT NOT NULL,                      -- centralt_innehall.nyckel
   ci_text TEXT NOT NULL DEFAULT '',             -- texten när kopplingen gjordes (upptäcker ändringar)
   PRIMARY KEY (fraga_id, ci_nyckel));
+CREATE TABLE IF NOT EXISTS material (           -- läsmaterial (t.ex. ett avsnitt ur ett häfte), visas under ”Läs mer”
+  id INTEGER PRIMARY KEY, amne_kod TEXT NOT NULL,
+  rubrik TEXT NOT NULL,                         -- t.ex. 'Islam – högtider'
+  text TEXT NOT NULL DEFAULT '',                -- samma textformat som svaren
+  kalla TEXT NOT NULL DEFAULT '',               -- t.ex. 'Häftet s. 5'
+  ordning INTEGER NOT NULL DEFAULT 0, UNIQUE (amne_kod, rubrik));
+CREATE TABLE IF NOT EXISTS fraga_material (     -- koppling fråga <-> material
+  fraga_id INTEGER NOT NULL REFERENCES fraga(id) ON DELETE CASCADE,
+  material_id INTEGER NOT NULL REFERENCES material(id) ON DELETE CASCADE,
+  PRIMARY KEY (fraga_id, material_id));
 CREATE INDEX IF NOT EXISTS ix_fraga_amne ON fraga (amne_kod, niva);
 CREATE INDEX IF NOT EXISTS ix_fraga_ci ON fraga_ci (ci_nyckel);
 """
@@ -117,6 +127,8 @@ def get_amne(db, kod):
       LEFT JOIN fraga f ON f.tema_id = t.id WHERE t.amne_kod = ? GROUP BY t.id ORDER BY t.ordning, t.namn""", (kod,)))
     a["samlingar"] = rows(db.execute("""SELECT s.id, s.namn, s.beskrivning, s.ordning, count(f.id) AS antal FROM samling s
       LEFT JOIN fraga f ON f.samling_id = s.id WHERE s.amne_kod = ? GROUP BY s.id ORDER BY s.ordning, s.namn""", (kod,)))
+    a["material"] = rows(db.execute("""SELECT id, rubrik, text, kalla, ordning FROM material
+      WHERE amne_kod = ? ORDER BY ordning, id""", (kod,)))
     return a
 
 
@@ -157,8 +169,13 @@ def list_fragor(db, q):
             links.setdefault(r["fraga_id"], []).append({
                 "nyckel": r["ci_nyckel"], "text": r["nu"] or r["ci_text"],
                 "status": "saknas" if r["nu"] is None else ("andrad" if r["ci_text"] and r["ci_text"] != r["nu"] else "ok")})
+        mat = {}
+        for r in db.execute(f"""SELECT fm.fraga_id, fm.material_id FROM fraga_material fm JOIN material m ON m.id = fm.material_id
+            WHERE fm.fraga_id IN ({','.join('?' * len(ids))}) ORDER BY m.ordning, m.id""", ids):
+            mat.setdefault(r["fraga_id"], []).append(r["material_id"])
         for f in out:
             f["ci"] = links.get(f["id"], [])
+            f["material"] = mat.get(f["id"], [])
     return out
 
 
@@ -179,6 +196,12 @@ def set_ci(db, fid, kod, nycklar):
         if not c:
             raise ApiError(400, f"Okänd punkt i centralt innehåll: {n}")
         db.execute("INSERT INTO fraga_ci (fraga_id, ci_nyckel, ci_text) VALUES (?,?,?)", (fid, n, c["text"]))
+
+
+def set_material(db, fid, kod, ids):
+    db.execute("DELETE FROM fraga_material WHERE fraga_id = ?", (fid,))
+    for m in dict.fromkeys(ids or []):
+        db.execute("INSERT INTO fraga_material VALUES (?,?)", (fid, owned(db, "material", m, kod)))
 
 
 def clean_fraga(db, b, kod):
@@ -202,6 +225,7 @@ def create_fraga(db, b):
     fid = db.execute(f"INSERT INTO fraga (amne_kod, {', '.join(f)}) VALUES (?, {', '.join('?' * len(f))})",
                      [kod, *f.values()]).lastrowid
     set_ci(db, fid, kod, b.get("ci"))
+    set_material(db, fid, kod, b.get("material"))
     return fid
 
 
@@ -214,6 +238,8 @@ def update_fraga(db, fid, b):
                [*f.values(), fid])
     if "ci" in b:
         set_ci(db, fid, r["amne_kod"], b["ci"])
+    if "material" in b:
+        set_material(db, fid, r["amne_kod"], b["material"])
 
 
 def bulk(db, b):
@@ -250,20 +276,29 @@ def bulk(db, b):
     return len(ids)
 
 
+NAMN = {"tema": "namn", "samling": "namn", "material": "rubrik"}
+
+
 def save_group(db, table, b, id_=None):
     namn = (b.get("namn") or "").strip()
-    if not namn:
+    if not namn and table != "material":
         raise ApiError(400, "Namnet får inte vara tomt")
+    if table == "material":
+        namn = (b.get("rubrik") or "").strip()
+        if not namn:
+            raise ApiError(400, "Rubriken får inte vara tom")
     extra = {"beskrivning": (b.get("beskrivning") or "").strip()} if table == "samling" else {}
+    if table == "material":
+        extra = {"text": (b.get("text") or "").strip(), "kalla": (b.get("kalla") or "").strip()}
     try:
         if id_ is None:
             kod = need_amne(db, b.get("amne_kod", ""))
             ordning = b.get("ordning")
             if ordning is None:
                 ordning = db.execute(f"SELECT coalesce(max(ordning), 0) + 1 FROM {table} WHERE amne_kod = ?", (kod,)).fetchone()[0]
-            cols = {"amne_kod": kod, "namn": namn, "ordning": int(ordning), **extra}
+            cols = {"amne_kod": kod, NAMN[table]: namn, "ordning": int(ordning), **extra}
             return db.execute(f"INSERT INTO {table} ({', '.join(cols)}) VALUES ({', '.join('?' * len(cols))})", list(cols.values())).lastrowid
-        cols = {"namn": namn, **extra}
+        cols = {NAMN[table]: namn, **extra}
         if b.get("ordning") is not None:
             cols["ordning"] = int(b["ordning"])
         if not db.execute(f"UPDATE {table} SET {', '.join(k + ' = ?' for k in cols)} WHERE id = ?", [*cols.values(), id_]).rowcount:
@@ -279,13 +314,16 @@ def export(db, kod):
     fr = list_fragor(db, {"amne": [kod]})
     tn = {t["id"]: t["namn"] for t in a["teman"]}
     sn = {s["id"]: s["namn"] for s in a["samlingar"]}
+    mn = {m["id"]: m["rubrik"] for m in a["material"]}
     return {"format": "plugga-fragor-v1", "amne_kod": kod, "amne": a["namn"],
             "teman": [t["namn"] for t in a["teman"]],
             "samlingar": [{"namn": s["namn"], "beskrivning": s["beskrivning"]} for s in a["samlingar"]],
+            "material": [{"rubrik": m["rubrik"], "text": m["text"], "kalla": m["kalla"]} for m in a["material"]],
             "fragor": [{"fraga": f["fraga"], "svar": f["svar"], **({"svar_kort": f["svar_kort"]} if f["svar_kort"] else {}),
                         "niva": f["niva"], "tema": tn.get(f["tema_id"]),
                         "samling": sn.get(f["samling_id"]), "kalla": f["kalla"], "granskad": bool(f["granskad"]),
-                        "aktiv": bool(f["aktiv"]), "ci": [c["nyckel"] for c in f["ci"]]} for f in fr]}
+                        "aktiv": bool(f["aktiv"]), "ci": [c["nyckel"] for c in f["ci"]],
+                        **({"material": [mn[m] for m in f["material"]]} if f["material"] else {})} for f in fr]}
 
 
 def import_data(db, d, ersatt=False):
@@ -301,6 +339,10 @@ def import_data(db, d, ersatt=False):
         group_id("samling", s["namn"], s.get("beskrivning", ""))
     for t in d.get("teman", []):
         group_id("tema", t)
+    mats = {}
+    for m in d.get("material", []):   # material med samma rubrik skrivs över
+        r = db.execute("SELECT id FROM material WHERE amne_kod = ? AND rubrik = ?", (kod, m["rubrik"])).fetchone()
+        mats[m["rubrik"]] = save_group(db, "material", {**m, "amne_kod": kod}, r["id"] if r else None)
     known = {r[0] for r in db.execute("SELECT nyckel FROM centralt_innehall WHERE amne_kod = ?", (kod,))}
     n = dup = 0
     for f in d.get("fragor", []):
@@ -310,7 +352,8 @@ def import_data(db, d, ersatt=False):
             continue
         create_fraga(db, {**f, "amne_kod": kod, "tema_id": group_id("tema", f.get("tema")),
                           "samling_id": group_id("samling", f.get("samling")),
-                          "ci": [c for c in f.get("ci", []) if c in known]})
+                          "ci": [c for c in f.get("ci", []) if c in known],
+                          "material": [mats[m] for m in f.get("material", []) if m in mats]})
         n += 1
     return {"importerade": n, "dubbletter": dup}
 
@@ -404,8 +447,8 @@ class Handler(SimpleHTTPRequestHandler):
                 update_fraga(db, rid, self.body()); return {"id": rid}
             if m == "DELETE" and rid:
                 db.execute("DELETE FROM fraga WHERE id = ?", (rid,)); return {"id": rid}
-        elif head in ("teman", "samlingar"):
-            table = "tema" if head == "teman" else "samling"
+        elif head in ("teman", "samlingar", "material"):
+            table = {"teman": "tema", "samlingar": "samling", "material": "material"}[head]
             if m == "POST" and not rest:
                 return {"id": save_group(db, table, self.body())}
             if m == "PUT" and rid:
