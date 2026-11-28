@@ -92,7 +92,7 @@ def need_amne(db, kod):
 # ---------------------------------------------------------------- läsning
 def list_amnen(db):
     return rows(db.execute("""
-      SELECT a.kod, a.namn, a.beteckning,
+      SELECT a.kod, a.namn, a.beteckning, a.ci_arskurs, a.kr_arskurs,
         count(f.id) AS antal,
         sum(f.niva = 'E') AS E, sum(f.niva = 'C') AS C, sum(f.niva = 'A') AS A,
         sum(f.granskad = 0) AS ogranskade
@@ -102,7 +102,7 @@ def list_amnen(db):
 
 def get_amne(db, kod):
     need_amne(db, kod)
-    a = dict(db.execute("SELECT kod, namn, beteckning, beskrivning, syfte FROM amne WHERE kod = ?", (kod,)).fetchone())
+    a = dict(db.execute("SELECT kod, namn, beteckning, ci_arskurs, kr_arskurs, beskrivning, syfte FROM amne WHERE kod = ?", (kod,)).fetchone())
     a["mal"] = [r["text"] for r in db.execute("SELECT text FROM amne_mal WHERE amne_kod = ? ORDER BY ordning", (kod,))]
     a["ci"] = rows(db.execute("""
       SELECT c.nyckel, c.variant, c.variant_namn, c.arskurs, c.omrade, c.ordning, c.text,

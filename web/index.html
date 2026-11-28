@@ -171,7 +171,7 @@ section.view{padding-top:26px}
 <!-- START -->
 <section class="view" id="v-start" hidden>
   <div class="hero">
-    <p class="eyebrow">Lgr22 · årskurs 7–9</p>
+    <p class="eyebrow">Lgr22 · grundskolan</p>
     <h1>Vad ska du plugga?</h1>
     <p class="lead">Öva med flashcards och markera rött, gult eller grönt. Förhör dig på det du inte kan. Frågorna har nivå <b>E</b>, <b>C</b> eller <b>A</b> efter läroplanens betygskriterier. Det du kan sparas i den här webbläsaren.</p>
     <div class="row" style="margin-top:18px"><a class="btn primary" href="#kort">Öva med flashcards</a><a class="btn" href="#forhor">Starta förhör</a></div>
@@ -388,7 +388,7 @@ function svarChips(el, after) { chips(el, SVAR_CHIPS, S.utforlig ? 'lang' : 'kor
 function renderFilters() {
   if (!D()) return;
   const A = D().amne, FR = F(), b = base();
-  $('#kort-eyebrow').textContent = `${A.namn} · Lgr22 åk 7–9`;
+  $('#kort-eyebrow').textContent = `${A.namn} · Lgr22 åk ${A.ci_arskurs}`;
   const sh = $('#v-kort .sec-head'), bild = BILD[S.amne]; sh.classList.toggle('bild', !!bild); sh.style.setProperty('--bild', bild ? `url('${bild}')` : '');
   chips($('#f-niva'), ['E', 'C', 'A'].map(n => [n, `${n} <span class="small" style="font-weight:400">${NIVA[n].kort}</span>`, FR.filter(f => inScope(f) && f.niva === n).length, 'lvchip lv' + n]), S.niva, id => {
     S.niva = S.niva.includes(id) ? S.niva.filter(x => x !== id) : [...S.niva, id].sort((a, c) => 'ECA'.indexOf(a) - 'ECA'.indexOf(c));
@@ -597,11 +597,11 @@ function renderLaroplan() {
   el.innerHTML = `
     <div><p class="eyebrow">Läroplanen · Lgr22</p><h1>${esc(A.namn)}</h1></div>
     ${A.mal.length ? `<div><h3>Det här ska du utveckla</h3><p class="muted small" style="margin-top:4px">Ämnets långsiktiga mål. Genom undervisningen ska du ges förutsättningar att utveckla</p><ol>${A.mal.map(m => `<li>${esc(m)}</li>`).join('')}</ol></div>` : ''}
-    <div><h3>Vad krävs för betyget?</h3>
+    <div><h3>Vad krävs för betyget i åk ${esc(A.kr_arskurs)}?</h3>
       <div class="row" style="margin:10px 0"><div class="seg" id="lp-seg">${['E', 'C', 'A'].map(n => `<button class="${n}" data-n="${n}" aria-pressed="${n === lpNiva}">${n}<small>${NIVA[n].kort}</small></button>`).join('')}</div></div>
       <div class="gradebox">${bt.map(b => `${variants.length > 1 ? `<p class="eyebrow">${esc(b.variant_namn || 'Ordinarie')}</p>` : ''}${esc(b.text).split('\n').map(p => `<p>${p}</p>`).join('')}`).join('<hr style="border:0;border-top:1px solid var(--line);width:100%">') || '<p class="muted">Inga betygskriterier.</p>'}</div>
     </div>
-    <div><h3>Centralt innehåll åk 7–9</h3><p class="muted small" style="margin-top:4px">Siffrorna visar hur många frågor som övar på varje punkt.</p>
+    <div><h3>Centralt innehåll åk ${esc(A.ci_arskurs)}</h3><p class="muted small" style="margin-top:4px">Siffrorna visar hur många frågor som övar på varje punkt.</p>
       ${Object.entries(groups).map(([g, cs]) => `<div class="ci-group"><h4 style="margin-top:14px">${esc(g)}</h4>${cs.map(c => `<div class="ci"><span>${esc(c.text)}</span><span class="cnt">${c.antal ? ['E', 'C', 'A'].map(n => c[n] ? `${lv(n)}${c[n]}` : '').join(' ') : '–'}</span></div>`).join('')}</div>`).join('')}
     </div>`;
   $('#lp-seg').onclick = e => { const b = e.target.closest('[data-n]'); if (b) { lpNiva = b.dataset.n; renderLaroplan(); } };

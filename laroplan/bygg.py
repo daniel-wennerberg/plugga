@@ -18,6 +18,9 @@ HERE = Path(__file__).resolve().parent
 DB = HERE / "laroplan.db"
 YEARS_CC = {"7-9", "4-9"}          # centralt innehåll som gäller åk 7–9
 YEARS_KR = {"9"}                   # betygskriterier i slutet av åk 9
+# Ämnen som också läggs in för en lägre årskurs, som ett eget ämne med egen kod:
+# kod -> (suffix på koden, tillägg i namnet, centralt innehåll, betygskriterier)
+EXTRA = {"GRGRREL01": ("AK6", "åk 6", {"4-6"}, {"6"})}
 
 
 def get(path):
@@ -74,8 +77,10 @@ OWN_TABLES = ["sok", "laroplan_underavsnitt", "laroplan_avsnitt", "betygskriteri
 SCHEMA = """
 CREATE TABLE metadata (nyckel TEXT PRIMARY KEY, varde TEXT);
 CREATE TABLE amne (
-  kod TEXT PRIMARY KEY,            -- t.ex. GRGRKEM01
+  kod TEXT PRIMARY KEY,            -- t.ex. GRGRKEM01 (GRGRREL01AK6 = religionskunskap åk 6)
   namn TEXT NOT NULL,              -- t.ex. Kemi
+  ci_arskurs TEXT NOT NULL DEFAULT '7–9',   -- årskurserna för centralt innehåll
+  kr_arskurs TEXT NOT NULL DEFAULT '9',     -- betygskriterier i slutet av årskurs
   beteckning TEXT,                 -- t.ex. KE
   typ TEXT,                        -- COURSE_SYLLABUS / OTHER_COURSE_SYLLABUS
   version INTEGER, andrad TEXT, startdatum TEXT, skolfs TEXT, versionsinfo TEXT,
@@ -87,7 +92,7 @@ CREATE TABLE amne (
 CREATE TABLE amne_mal (            -- de långsiktiga målen (förmågorna) i syftet
   id INTEGER PRIMARY KEY, amne_kod TEXT REFERENCES amne(kod), ordning INTEGER, text TEXT
 );
-CREATE TABLE centralt_innehall (   -- en rad per punkt i centralt innehåll åk 7–9
+CREATE TABLE centralt_innehall (   -- en rad per punkt i centralt innehåll åk 7–9 (4–6 för EXTRA)
   id INTEGER PRIMARY KEY, amne_kod TEXT REFERENCES amne(kod),
   nyckel TEXT UNIQUE,              -- stabil nyckel: amne_kod:variant:arskurs:ordning (frågor kopplas hit)
   variant TEXT,                    -- t.ex. WITHIN_LANGUAGE_CHOICE, FIN_LANGUAGE_FIRST, tom = ordinarie
@@ -100,7 +105,7 @@ CREATE TABLE centralt_innehall_block (
   id INTEGER PRIMARY KEY, amne_kod TEXT REFERENCES amne(kod), variant TEXT, variant_namn TEXT,
   arskurs TEXT, rubrik TEXT, text TEXT, html TEXT
 );
-CREATE TABLE betygskriterier (     -- slutet av åk 9, betyg E–A
+CREATE TABLE betygskriterier (     -- slutet av åk 9 (åk 6 för EXTRA), betyg E–A
   id INTEGER PRIMARY KEY, amne_kod TEXT REFERENCES amne(kod),
   variant TEXT, variant_namn TEXT, arskurs TEXT, betyg TEXT, text TEXT, html TEXT
 );
@@ -130,6 +135,43 @@ CREATE VIEW v_oversikt AS
 """
 
 
+def add_subject(db, fts, x, kod, name, years_cc, years_kr):
+    span = lambda ys: "–".join(sorted({p for y in ys for p in y.split("-")}, key=int))
+    ci_ak = "7–9" if years_cc == YEARS_CC else span(years_cc)
+    db.execute("INSERT INTO amne VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
+        kod, name, ci_ak, span(years_kr), x.get("designation"), x.get("typeOfSyllabus"), x.get("version"),
+        x.get("modifiedDate"), x.get("startDate"),
+        f"SKOLFS {x.get('skolfsGrund')}" + (f", ändrad {x['skolfsAndring']}" if x.get("skolfsAndring") else ""),
+        x.get("versionInfo"), clean(x.get("description")), clean(x.get("purpose")), x.get("purpose"),
+        f"{API}/subjects/{x['code']}"))
+    fts(name, "syfte", "Syfte", clean(x.get("purpose")))
+    for i, g in enumerate(purpose_goals(x.get("purpose")), 1):
+        db.execute("INSERT INTO amne_mal (amne_kod, ordning, text) VALUES (?,?,?)", (kod, i, g))
+
+    for cc in x.get("centralContents", []):
+        if cc["year"] not in years_cc:
+            continue
+        var = cc.get("typeOfCentralContent") or ""
+        vn = variant_name(cc["text"], "")
+        db.execute("INSERT INTO centralt_innehall_block (amne_kod, variant, variant_namn, arskurs, rubrik, text, html) VALUES (?,?,?,?,?,?,?)",
+                   (kod, var, vn, cc["year"], heading(cc["text"], "h3"), clean(cc["text"]), cc["text"]))
+        for i, (area, txt) in enumerate(bullets_by_h4(cc["text"]), 1):
+            db.execute("INSERT INTO centralt_innehall (amne_kod, nyckel, variant, variant_namn, arskurs, omrade, ordning, text) VALUES (?,?,?,?,?,?,?,?)",
+                       (kod, f"{kod}:{var}:{cc['year']}:{i}", var, vn, cc["year"], area, i, txt))
+            fts(name, "centralt innehåll" + (f" ({vn})" if vn else ""), area, txt)
+
+    for kr in x.get("knowledgeRequirements", []):
+        if kr.get("year") not in years_kr:
+            continue
+        var = kr.get("typeOfRequirement") or ""
+        vn = variant_name(kr["text"], "") if kr["text"].lstrip().startswith("<h3>Inom") else ""
+        body = re.sub(r"^\s*<h3>Inom ramen[^<]*</h3>", "", kr["text"])
+        body = re.sub(r"^\s*<h3>[^<]*</h3>", "", body)
+        db.execute("INSERT INTO betygskriterier (amne_kod, variant, variant_namn, arskurs, betyg, text, html) VALUES (?,?,?,?,?,?,?)",
+                   (kod, var, vn, kr["year"], kr.get("gradeStep"), clean(body), kr["text"]))
+        fts(name, f"betyg {kr.get('gradeStep')} åk {kr['year']}", vn, clean(body))
+
+
 def main():
     db = sqlite3.connect(DB)
     db.execute("PRAGMA foreign_keys = OFF")
@@ -146,40 +188,12 @@ def main():
     subjects = get("/subjects?schooltype=GR&timespan=LATEST")["subjects"]
     for s in subjects:
         x = get(f"/subjects/{s['code']}?timespan=LATEST")["subject"]
-        name = x["name"]
-        print(f"  {name}", file=sys.stderr)
-        db.execute("INSERT INTO amne VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)", (
-            x["code"], name, x.get("designation"), x.get("typeOfSyllabus"), x.get("version"),
-            x.get("modifiedDate"), x.get("startDate"),
-            f"SKOLFS {x.get('skolfsGrund')}" + (f", ändrad {x['skolfsAndring']}" if x.get("skolfsAndring") else ""),
-            x.get("versionInfo"), clean(x.get("description")), clean(x.get("purpose")), x.get("purpose"),
-            f"{API}/subjects/{x['code']}"))
-        fts(name, "syfte", "Syfte", clean(x.get("purpose")))
-        for i, g in enumerate(purpose_goals(x.get("purpose")), 1):
-            db.execute("INSERT INTO amne_mal (amne_kod, ordning, text) VALUES (?,?,?)", (x["code"], i, g))
-
-        for cc in x.get("centralContents", []):
-            if cc["year"] not in YEARS_CC:
-                continue
-            var = cc.get("typeOfCentralContent") or ""
-            vn = variant_name(cc["text"], "")
-            db.execute("INSERT INTO centralt_innehall_block (amne_kod, variant, variant_namn, arskurs, rubrik, text, html) VALUES (?,?,?,?,?,?,?)",
-                       (x["code"], var, vn, cc["year"], heading(cc["text"], "h3"), clean(cc["text"]), cc["text"]))
-            for i, (area, txt) in enumerate(bullets_by_h4(cc["text"]), 1):
-                db.execute("INSERT INTO centralt_innehall (amne_kod, nyckel, variant, variant_namn, arskurs, omrade, ordning, text) VALUES (?,?,?,?,?,?,?,?)",
-                           (x["code"], f"{x['code']}:{var}:{cc['year']}:{i}", var, vn, cc["year"], area, i, txt))
-                fts(name, "centralt innehåll" + (f" ({vn})" if vn else ""), area, txt)
-
-        for kr in x.get("knowledgeRequirements", []):
-            if kr.get("year") not in YEARS_KR:
-                continue
-            var = kr.get("typeOfRequirement") or ""
-            vn = variant_name(kr["text"], "") if kr["text"].lstrip().startswith("<h3>Inom") else ""
-            body = re.sub(r"^\s*<h3>Inom ramen[^<]*</h3>", "", kr["text"])
-            body = re.sub(r"^\s*<h3>[^<]*</h3>", "", body)
-            db.execute("INSERT INTO betygskriterier (amne_kod, variant, variant_namn, arskurs, betyg, text, html) VALUES (?,?,?,?,?,?,?)",
-                       (x["code"], var, vn, kr["year"], kr.get("gradeStep"), clean(body), kr["text"]))
-            fts(name, f"betyg {kr.get('gradeStep')} åk 9", vn, clean(body))
+        print(f"  {x['name']}", file=sys.stderr)
+        add_subject(db, fts, x, x["code"], x["name"], YEARS_CC, YEARS_KR)
+        if x["code"] in EXTRA:
+            suf, namn, ycc, ykr = EXTRA[x["code"]]
+            print(f"  {x['name']} {namn}", file=sys.stderr)
+            add_subject(db, fts, x, x["code"] + suf, f"{x['name']} {namn}", ycc, ykr)
 
     # variant_namn för betygskriterier: fyll från centralt innehåll med samma variant
     db.execute("""UPDATE betygskriterier SET variant_namn = (
@@ -206,7 +220,8 @@ def main():
     meta = {"kalla": "Skolverket, Syllabus API", "api": API, "laroplan": cur["name"],
             "laroplan_kod": cur["code"], "laroplan_version": str(cur.get("version")),
             "laroplan_andrad": cur.get("modifiedDate"), "skolform": "Grundskolan (GR)",
-            "arskurser": "7–9 (centralt innehåll 7–9 samt 4–9 för skolans val; betygskriterier slutet av åk 9)",
+            "arskurser": "7–9 (centralt innehåll 7–9 samt 4–9 för skolans val; betygskriterier slutet av åk 9). "
+                         "Religionskunskap även som eget ämne för åk 6 (GRGRREL01AK6: centralt innehåll 4–6, betygskriterier åk 6)",
             "hamtad": date.today().isoformat()}
     db.executemany("INSERT INTO metadata VALUES (?,?)", meta.items())
     db.commit()

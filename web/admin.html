@@ -191,7 +191,7 @@ function filtered() {
     (!q || (f.fraga + ' ' + f.svar + ' ' + (f.svar_kort || '') + ' ' + f.kalla).toLowerCase().includes(q)));
 }
 function renderFragor() {
-  $('#f-eyebrow').textContent = 'Lgr22 · åk 7–9';
+  $('#f-eyebrow').textContent = `Lgr22 · åk ${A.ci_arskurs}`;
   $('#f-title').textContent = A.namn;
   const n = { E: 0, C: 0, A: 0 }; Q.forEach(f => n[f.niva]++);
   const og = Q.filter(f => !f.granskad).length, utan = Q.filter(f => !f.ci.length).length;
@@ -315,7 +315,7 @@ function ciChecklist() {
   A.ci.forEach(c => { const g = (c.variant_namn ? c.variant_namn + ' · ' : '') + (c.omrade || 'Centralt innehåll'); let G = groups.find(x => x.g === g); if (!G) groups.push(G = { g, cs: [] }); G.cs.push(c); });
   const stale = (DRAFT._ci || []).filter(c => c.status !== 'ok');
   return `${stale.length ? `<p class="hint" style="color:var(--bad)">${stale.length} koppling(ar) pekar på text som Skolverket har ändrat eller tagit bort. Spara för att uppdatera.</p>` : ''}
-    <div class="cilist">${groups.map(G => `<h5>${esc(G.g)}</h5>${G.cs.map(c => `<label class="${sel.has(c.nyckel) ? 'on' : ''}"><input type="checkbox" value="${esc(c.nyckel)}" ${sel.has(c.nyckel) ? 'checked' : ''}><span>${esc(c.text)}</span></label>`).join('')}`).join('') || '<p class="hint">Ämnet har inget centralt innehåll för åk 7–9.</p>'}</div>`;
+    <div class="cilist">${groups.map(G => `<h5>${esc(G.g)}</h5>${G.cs.map(c => `<label class="${sel.has(c.nyckel) ? 'on' : ''}"><input type="checkbox" value="${esc(c.nyckel)}" ${sel.has(c.nyckel) ? 'checked' : ''}><span>${esc(c.text)}</span></label>`).join('')}`).join('') || '<p class="hint">Ämnet har inget centralt innehåll.</p>'}</div>`;
 }
 function critFor(n) {
   const bs = A.betyg.filter(b => b.betyg === n);
@@ -414,12 +414,12 @@ function renderTackning() {
     <div class="head" style="margin:0"><div><p class="eyebrow">Läroplan &amp; täckning</p><h2>${esc(A.namn)}</h2></div>
       <div class="stats"><span><b>${covered}</b> av <b>${A.ci.length}</b> punkter i centralt innehåll har frågor</span></div></div>
     ${A.mal.length ? `<div><h3>Långsiktiga mål</h3><ol style="margin:8px 0 0;padding-left:1.3em;display:grid;gap:4px">${A.mal.map(m => `<li>${esc(m)}</li>`).join('')}</ol></div>` : ''}
-    <div style="display:grid;gap:12px"><h3>Centralt innehåll åk 7–9</h3><p class="muted small" style="margin-top:-6px">Orange rader saknar frågor. Klicka för att se frågorna eller skriva en ny direkt kopplad till punkten.</p>
+    <div style="display:grid;gap:12px"><h3>Centralt innehåll åk ${esc(A.ci_arskurs)}</h3><p class="muted small" style="margin-top:-6px">Orange rader saknar frågor. Klicka för att se frågorna eller skriva en ny direkt kopplad till punkten.</p>
       ${groups.map(G => `<div class="covbox"><h4>${esc(G.g)}</h4>${G.cs.map(c => `<div class="covrow${c.antal ? '' : ' gap'}"><span>${esc(c.text)}</span>
         <span class="cnt">${['E', 'C', 'A'].map(n => `${lv(n)}<b style="min-width:18px">${c[n] || 0}</b>`).join(' ')}</span>
         <span class="row" style="gap:6px"><button class="btn sm" data-show="${esc(c.nyckel)}" ${c.antal ? '' : 'disabled'}>Visa frågor</button><button class="btn sm primary" data-new="${esc(c.nyckel)}">+ Fråga</button></span></div>`).join('')}</div>`).join('')}
     </div>
-    <div style="display:grid;gap:12px"><h3>Betygskriterier i slutet av åk 9</h3>
+    <div style="display:grid;gap:12px"><h3>Betygskriterier i slutet av åk ${esc(A.kr_arskurs)}</h3>
       <div class="grades">${['E', 'C', 'A'].map(n => `<div><h4>${lv(n)} ${NIVA[n].namn} <span class="muted small" style="font-weight:400">${NIVA[n].kort}</span></h4>${critFor(n)}</div>`).join('')}</div></div>`;
 }
 $('#cov').addEventListener('click', e => {

@@ -1,6 +1,6 @@
 # Plugga
 
-Flashcards för alla ämnen i grundskolan åk 7–9, kopplade till läroplanen Lgr22.
+Flashcards för alla ämnen i grundskolan åk 7–9 (och religionskunskap åk 6), kopplade till läroplanen Lgr22.
 Frågorna ligger i samma SQLite-databas som läroplanen (`laroplan/laroplan.db`) och administreras i ett webbgränssnitt.
 
 Fristående från kemiappen *Kolets kemi* (eget repo `kolets-kemi`). Inga filer, ingen databas och ingen localStorage-nyckel delas (`plugga-v1` här, `kolets-kemi-v1` där).
@@ -40,6 +40,7 @@ Markeringar (röd/gul/grön), ignorerade kort och bästa förhör sparas i webbl
 | Kemi – Kolets kemi | `kemi-kolets-kemi.json` | 189 (80 instuderingsfrågor + 109 ur Stella KEMI 7–9 s. 100–141) |
 | Historia – Prov: Revolutioner förändrar världen | `historia-revolutioner.json` | 74 (amerikanska, franska och industriella revolutionen, analysmodell, KEPS, jämförelser) |
 | Historia – Historia - Revolution (Bok) | `historia-revolutioner-bok.json` | 49 (samma frågor som provområdet med svar ur läroboken SOL NOVA Historia s. 20–62; industriella revolutionen saknas i bokutdraget) |
+| Religionskunskap åk 6 – Prov: Världsreligionerna (häftet) | `religion-ak6.json` | 71 (64 ur lärarens häfte om kristendom, judendom, islam, hinduism och buddhism, foton i `ämnen/religion/åk6/`; 7 extra om läroplanen åk 4–6) |
 
 Läs in en fil: `python3 server.py --import seed/<fil>.json` (dubbletter hoppas över).
 
@@ -73,6 +74,8 @@ Nivåerna E/C/A är satta efter frågans formulering och **inte granskade** – 
 | `fraga` | fråga, svar, `svar_kort` (förenklat svar, valfritt), `niva` (E/C/A), tema, samling, källa, granskad, aktiv (visas i flashcards) |
 | `fraga_ci` | koppling fråga ↔ `centralt_innehall.nyckel`, plus texten vid kopplingen så att ändringar från Skolverket upptäcks |
 | `tema`, `samling` | per ämne |
+
+Religionskunskap åk 6 är ett eget ämne med koden `GRGRREL01AK6` (centralt innehåll åk 4–6, betygskriterier åk 6). Det läggs in av `EXTRA` i `laroplan/bygg.py`, och `amne.ci_arskurs`/`kr_arskurs` styr vilken årskurs appen visar.
 
 Frågor kopplas till ämnen via `amne_kod` (t.ex. `GRGRKEM01`) och till läroplanen via den stabila nyckeln `amne_kod:variant:årskurs:ordning`.
 
