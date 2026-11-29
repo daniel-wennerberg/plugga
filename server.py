@@ -54,6 +54,7 @@ CREATE TABLE IF NOT EXISTS material (           -- läsmaterial (t.ex. ett avsni
   rubrik TEXT NOT NULL,                         -- t.ex. 'Islam – högtider'
   text TEXT NOT NULL DEFAULT '',                -- samma textformat som svaren
   kalla TEXT NOT NULL DEFAULT '',               -- t.ex. 'Häftet s. 5'
+  grupp TEXT NOT NULL DEFAULT '',               -- rubrik som avsnitten grupperas under i fliken Läs mer
   ordning INTEGER NOT NULL DEFAULT 0, UNIQUE (amne_kod, rubrik));
 CREATE TABLE IF NOT EXISTS fraga_material (     -- koppling fråga <-> material
   fraga_id INTEGER NOT NULL REFERENCES fraga(id) ON DELETE CASCADE,
@@ -85,6 +86,8 @@ def init_db(path):
     db.executescript(SCHEMA)
     if "svar_kort" not in {r[1] for r in db.execute("PRAGMA table_info(fraga)")}:
         db.execute("ALTER TABLE fraga ADD COLUMN svar_kort TEXT NOT NULL DEFAULT ''")
+    if "grupp" not in {r[1] for r in db.execute("PRAGMA table_info(material)")}:
+        db.execute("ALTER TABLE material ADD COLUMN grupp TEXT NOT NULL DEFAULT ''")
     db.commit()
     db.close()
 
@@ -127,7 +130,7 @@ def get_amne(db, kod):
       LEFT JOIN fraga f ON f.tema_id = t.id WHERE t.amne_kod = ? GROUP BY t.id ORDER BY t.ordning, t.namn""", (kod,)))
     a["samlingar"] = rows(db.execute("""SELECT s.id, s.namn, s.beskrivning, s.ordning, count(f.id) AS antal FROM samling s
       LEFT JOIN fraga f ON f.samling_id = s.id WHERE s.amne_kod = ? GROUP BY s.id ORDER BY s.ordning, s.namn""", (kod,)))
-    a["material"] = rows(db.execute("""SELECT id, rubrik, text, kalla, ordning FROM material
+    a["material"] = rows(db.execute("""SELECT id, rubrik, text, kalla, grupp, ordning FROM material
       WHERE amne_kod = ? ORDER BY ordning, id""", (kod,)))
     return a
 
@@ -290,6 +293,8 @@ def save_group(db, table, b, id_=None):
     extra = {"beskrivning": (b.get("beskrivning") or "").strip()} if table == "samling" else {}
     if table == "material":
         extra = {"text": (b.get("text") or "").strip(), "kalla": (b.get("kalla") or "").strip()}
+        if id_ is None or "grupp" in b:
+            extra["grupp"] = (b.get("grupp") or "").strip()
     try:
         if id_ is None:
             kod = need_amne(db, b.get("amne_kod", ""))
@@ -318,7 +323,7 @@ def export(db, kod):
     return {"format": "plugga-fragor-v1", "amne_kod": kod, "amne": a["namn"],
             "teman": [t["namn"] for t in a["teman"]],
             "samlingar": [{"namn": s["namn"], "beskrivning": s["beskrivning"]} for s in a["samlingar"]],
-            "material": [{"rubrik": m["rubrik"], "text": m["text"], "kalla": m["kalla"]} for m in a["material"]],
+            "material": [{"rubrik": m["rubrik"], "text": m["text"], "kalla": m["kalla"], "grupp": m["grupp"], "ordning": m["ordning"]} for m in a["material"]],
             "fragor": [{"fraga": f["fraga"], "svar": f["svar"], **({"svar_kort": f["svar_kort"]} if f["svar_kort"] else {}),
                         "niva": f["niva"], "tema": tn.get(f["tema_id"]),
                         "samling": sn.get(f["samling_id"]), "kalla": f["kalla"], "granskad": bool(f["granskad"]),

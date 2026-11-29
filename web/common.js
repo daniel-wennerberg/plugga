@@ -30,9 +30,9 @@ async function api(path, { method = 'GET', body } = {}) {
   return j;
 }
 
-/* Text i frågor/svar: tillåten HTML (strong, em, sub, sup, br, listor, span.nb),
+/* Text i frågor/svar: tillåten HTML (strong, em, sub, sup, br, listor, tabeller, span.nb),
    **fetstil**, radbrytningar och kemiska formler i klamrar: {H2O} -> H₂O */
-const ALLOWED = new Set(['STRONG', 'B', 'EM', 'I', 'U', 'SUB', 'SUP', 'BR', 'UL', 'OL', 'LI', 'P', 'SPAN', 'CODE']);
+const ALLOWED = new Set(['STRONG', 'B', 'EM', 'I', 'U', 'SUB', 'SUP', 'BR', 'UL', 'OL', 'LI', 'P', 'SPAN', 'CODE', 'TABLE', 'THEAD', 'TBODY', 'TR', 'TH', 'TD']);
 function render(src) {
   let s = String(src ?? '');
   s = s.replace(/\{([^{}<>]+)\}/g, (_, x) => x.replace(/([A-Za-z\)\]])(\d+)/g, '$1<sub>$2</sub>'));

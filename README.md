@@ -28,7 +28,7 @@ Markeringar (röd/gul/grön), ignorerade kort och bästa förhör sparas i webbl
 - **Start** – sammanställning per ämne och tema med staplar, provområdets beskrivning, förhör på röda/gula kort per tema, ämne eller allt.
 - **Flashcards** – filter på nivå, samling, tema och färg; pluppar under kortet (en per kort, klicka för att hoppa); ignorera kort; inställningar (visa ignorerade, blanda, rensa färger, ta tillbaka ignorerade). Tangenter: mellanslag, ← →, 1 2 3, 0, I.
 - **Förenklade eller utförliga svar** – frågor kan ha ett kort svar (`svar_kort`) utöver det vanliga. Välj *Svar: Förenklade/Utförliga* i flashcards eller förhör (förenklade är förvalt); på varje kort kan man också visa den andra varianten. Valet syns bara i ämnen där minst en fråga har ett förenklat svar (just nu Historia). Fältet *Förenklat svar* finns i admin.
-- **Läs mer** – frågor kan kopplas till avsnitt ur läsmaterialet (t.ex. lärarens häfte). Knappen *Läs mer* (tangent L) på kortets baksida och i förhöret öppnar avsnitten, med *Visa allt material* för hela materialet. Kopplingen görs i admin (frågeeditorn) och materialet läggs in med import (fältet `material`).
+- **Läs mer** – frågor kan kopplas till avsnitt ur läsmaterialet (t.ex. lärarens häfte). Knappen *Läs mer* (tangent L) på kortets baksida och i förhöret öppnar avsnitten, med *Visa allt material* för hela materialet. Kopplingen görs i admin (frågeeditorn) och materialet läggs in med import (fältet `material`). Fliken **Läs mer** visar allt material för ämnet, grupperat efter `grupp`, med innehållsförteckning och *Förhör på frågorna* per avsnitt. Texten får innehålla tabeller (`<table>`), t.ex. jämförelserna i `seed/religion-ak6-jamforelser.json`.
 - **Förhör** – välj ämne, teman, nivå och vilka kort; visa svaret och bedöm dig själv, bedömningen blir kortets färg.
 - **Tidslinje** (`tidslinje.html`, länk i menyn och under Historia) – revolutionernas tidslinje med fri panorering och zoom: fyra fält (upplysningen & idéer, amerikanska, franska, industriella), pratbubblor (stora = viktiga händelser, små = mindre), personer med porträtt, perioder som staplar och viktiga årtal markerade. Händelserna ligger i `ITEMS` i filen. Bilderna kommer från Wikimedia Commons (`web/img/tl/`, källor och licenser i `credits.json`, visas under *Bildkällor*).
 - **Dela** – resultatlänk (visar färger, röda/gula frågor och bläddringsbara kort för mottagaren) och flyttlänk med QR-kod för att fortsätta på en annan enhet (ersätt eller slå ihop).
@@ -75,7 +75,7 @@ Nivåerna E/C/A är satta efter frågans formulering och **inte granskade** – 
 | `fraga` | fråga, svar, `svar_kort` (förenklat svar, valfritt), `niva` (E/C/A), tema, samling, källa, granskad, aktiv (visas i flashcards) |
 | `fraga_ci` | koppling fråga ↔ `centralt_innehall.nyckel`, plus texten vid kopplingen så att ändringar från Skolverket upptäcks |
 | `tema`, `samling` | per ämne |
-| `material`, `fraga_material` | läsmaterial per ämne (rubrik, text, källa) och koppling fråga ↔ avsnitt, visas under *Läs mer* |
+| `material`, `fraga_material` | läsmaterial per ämne (rubrik, text, källa, grupp) och koppling fråga ↔ avsnitt, visas under *Läs mer* |
 
 Religionskunskap åk 6 är ett eget ämne med koden `GRGRREL01AK6` (centralt innehåll åk 4–6, betygskriterier åk 6). Det läggs in av `EXTRA` i `laroplan/bygg.py`, och `amne.ci_arskurs`/`kr_arskurs` styr vilken årskurs appen visar.
 

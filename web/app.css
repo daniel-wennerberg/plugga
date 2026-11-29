@@ -110,6 +110,12 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none}
 .rich strong,.rich b{color:var(--accent)}
 .rich .nb{display:block;margin-top:10px;font-size:.85rem;color:var(--muted);border-left:3px solid var(--flame);padding-left:10px}
 .rich ul,.rich ol{margin:6px 0;padding-left:1.3em}
+/* tabeller (jämförelser i Läs mer): rullar i sidled på smala skärmar */
+.rich table{display:block;overflow-x:auto;border-collapse:collapse;margin:0 0 4px;font-size:.92rem;line-height:1.45;max-width:100%}
+.rich th,.rich td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;min-width:9em}
+.rich thead th{background:var(--accent-soft);color:var(--ink);font-family:var(--display)}
+.rich tbody th{background:var(--paper);min-width:7em}
+.rich thead th:first-child{background:transparent;border-top-color:transparent;border-left-color:transparent}
 
 /* toast */
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:11px 18px;border-radius:12px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:100;max-width:calc(100vw - 32px)}
