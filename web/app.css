@@ -3,6 +3,7 @@
   --paper:#f2f5f7; --card:#ffffff; --ink:#16202a; --muted:#566573; --line:#d3dce3; --hover:#e8eef2;
   --accent:#2350c8; --accent-soft:#e2e9fb; --flame:#c96f00; --flame-soft:#fcefd6;
   --ok:#1b7f47; --ok-soft:#dcf1e4; --bad:#c03526; --bad-soft:#f8e0dc; --warn:#9a6a00; --warn-soft:#fbf0cc;
+  --mid:#f2c230; --mid-ink:#6f6200; --mid-soft:#fdf6cf; --on-mid:#2e2900;
   --lv-e:#566573; --lv-e-soft:#e6ebef; --lv-c:#2350c8; --lv-c-soft:#e2e9fb; --lv-a:#8a3fb8; --lv-a-soft:#f1e4f8;
   --display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
   --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
@@ -12,6 +13,7 @@
   --paper:#0e141a; --card:#16202a; --ink:#e5ecf2; --muted:#94a4b3; --line:#2a3743; --hover:#1d2934;
   --accent:#7d9cff; --accent-soft:#1d2a4d; --flame:#f3a93a; --flame-soft:#3a2a10;
   --ok:#4cc483; --ok-soft:#163626; --bad:#ff7a6a; --bad-soft:#3d1c18; --warn:#f2c84b; --warn-soft:#3a3010;
+  --mid:#f5d34f; --mid-ink:#f5d34f; --mid-soft:#34300f; --on-mid:#2e2900;
   --lv-e:#a9b6c2; --lv-e-soft:#24303b; --lv-c:#7d9cff; --lv-c-soft:#1d2a4d; --lv-a:#d29bf5; --lv-a-soft:#33213f;
   color-scheme:dark;
 }}
@@ -19,6 +21,7 @@
   --paper:#0e141a; --card:#16202a; --ink:#e5ecf2; --muted:#94a4b3; --line:#2a3743; --hover:#1d2934;
   --accent:#7d9cff; --accent-soft:#1d2a4d; --flame:#f3a93a; --flame-soft:#3a2a10;
   --ok:#4cc483; --ok-soft:#163626; --bad:#ff7a6a; --bad-soft:#3d1c18; --warn:#f2c84b; --warn-soft:#3a3010;
+  --mid:#f5d34f; --mid-ink:#f5d34f; --mid-soft:#34300f; --on-mid:#2e2900;
   --lv-e:#a9b6c2; --lv-e-soft:#24303b; --lv-c:#7d9cff; --lv-c-soft:#1d2a4d; --lv-a:#d29bf5; --lv-a-soft:#33213f;
   color-scheme:dark;
 }

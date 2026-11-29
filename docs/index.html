@@ -61,7 +61,7 @@ section.view{padding-top:26px}
 .badge i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:var(--card);font-style:normal}
 .badge i svg{width:14px;height:14px}
 .badge.red{color:var(--bad)} .badge.red i{background:var(--bad)}
-.badge.yellow{color:var(--warn)} .badge.yellow i{background:var(--warn)}
+.badge.yellow{color:var(--mid-ink)} .badge.yellow i{background:var(--mid);color:var(--on-mid)}
 .badge.green{color:var(--ok)} .badge.green i{background:var(--ok)}
 .badge.ignored{color:var(--muted)} .badge.ignored i{background:var(--muted)}
 .badge.none{color:var(--muted);font-weight:400}
@@ -86,7 +86,7 @@ section.view{padding-top:26px}
 .dots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
 .dots button{width:16px;height:16px;border-radius:50%;border:1.5px solid var(--ink);background:var(--ink);padding:0}
 .dots button.red{background:var(--bad);border-color:var(--bad)}
-.dots button.yellow{background:var(--warn);border-color:var(--warn)}
+.dots button.yellow{background:var(--mid);border-color:var(--mid)}
 .dots button.green{background:var(--ok);border-color:var(--ok)}
 .dots button.ignored{background:var(--line);border-color:var(--line)}
 .dots button.cur{outline:2.5px solid var(--accent);outline-offset:2px}
@@ -151,7 +151,7 @@ section.view{padding-top:26px}
 @media (max-width:560px){.res-topic{grid-template-columns:1fr auto}.res-topic .stack{grid-column:1/-1;grid-row:2}}
 .res-list{display:grid;gap:8px}
 .res-list details{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 14px}
-.res-list details.red{border-left:5px solid var(--bad)} .res-list details.yellow{border-left:5px solid var(--warn)}
+.res-list details.red{border-left:5px solid var(--bad)} .res-list details.yellow{border-left:5px solid var(--mid)}
 .res-list summary{cursor:pointer;font-weight:700}
 .res-list details>.rich{margin-top:8px}
 /* läroplan */
@@ -192,7 +192,7 @@ section.view{padding-top:26px}
     <div id="weak"></div>
   </div>
   <div id="start-amnen"></div>
-  <p class="muted small" style="margin-top:18px">Stapeln visar hur du har markerat korten: grönt = kan, gult = kan lite, rött = kan inte. Ignorerade kort räknas inte med.
+  <p class="muted small" style="margin-top:18px">Stapeln visar hur du har markerat korten: grönt = kan, gult = kan nästan, rött = kan inte. Ignorerade kort räknas inte med.
     <button class="chiplink" id="reset-progress" type="button">Nollställ allt</button>
     <span id="reset-confirm" hidden> Säker? Alla färger och bästa förhör tas bort. <button class="chiplink" id="reset-yes" type="button">Ja, nollställ</button> <button class="chiplink" id="reset-no" type="button">Avbryt</button></span></p>
 </section>
@@ -274,13 +274,13 @@ const ICON = {
   yellow: '<svg viewBox="0 0 16 16"><path d="M3.5 8h9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>',
   green: '<svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 };
-const STATUS = { red: { namn: 'Kan inte', hint: 'Inte alls' }, yellow: { namn: 'Kan lite', hint: 'Ungefär' }, green: { namn: 'Kan', hint: 'Helt säkert' } };
+const STATUS = { red: { namn: 'Kan inte', hint: 'Inte alls' }, yellow: { namn: 'Kan nästan', hint: 'Nästan där' }, green: { namn: 'Kan', hint: 'Helt säkert' } };
 const badge = (st, ign) => ign ? `<span class="badge ignored"><i>${ICON.yellow}</i>Ignoreras</span>`
   : st ? `<span class="badge ${st}"><i>${ICON[st]}</i>${STATUS[st].namn}</span>` : '<span class="badge none">Ej markerad</span>';
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const tallyOf = (fs, st = S.status, ign = S.ignored) => { const r = { red: 0, yellow: 0, green: 0, none: 0, ignored: 0, n: 0 }; fs.forEach(f => { if (ign[f.id]) { r.ignored++; return; } r.n++; r[st[f.id] || 'none']++; }); return r; };
-const stackBar = r => { const n = r.n || 1; return `<div class="stack" title="${r.green} gröna, ${r.yellow} gula, ${r.red} röda"><i style="width:${r.green / n * 100}%;background:var(--ok)"></i><i style="width:${r.yellow / n * 100}%;background:var(--warn)"></i><i style="width:${r.red / n * 100}%;background:var(--bad)"></i></div>`; };
-const tallyLine = r => `<div class="tally"><span><i style="background:var(--ok)"></i>${r.green} gröna</span><span><i style="background:var(--warn)"></i>${r.yellow} gula</span><span><i style="background:var(--bad)"></i>${r.red} röda</span><span>${r.none} omarkerade</span>${r.ignored ? `<span>${r.ignored} ignoreras</span>` : ''}</div>`;
+const stackBar = r => { const n = r.n || 1; return `<div class="stack" title="${r.green} gröna, ${r.yellow} gula, ${r.red} röda"><i style="width:${r.green / n * 100}%;background:var(--ok)"></i><i style="width:${r.yellow / n * 100}%;background:var(--mid)"></i><i style="width:${r.red / n * 100}%;background:var(--bad)"></i></div>`; };
+const tallyLine = r => `<div class="tally"><span><i style="background:var(--ok)"></i>${r.green} gröna</span><span><i style="background:var(--mid)"></i>${r.yellow} gula</span><span><i style="background:var(--bad)"></i>${r.red} röda</span><span>${r.none} omarkerade</span>${r.ignored ? `<span>${r.ignored} ignoreras</span>` : ''}</div>`;
 const lvCounts = fs => ['E', 'C', 'A'].map(n => { const k = fs.filter(f => f.niva === n).length; return k ? `${lv(n)}${k}` : ''; }).join(' ');
 const pct = b => b ? (+b.split('/')[0]) / (+b.split('/')[1]) : -1;
 const fmtWhen = t => isNaN(t) ? '' : new Date(t).toLocaleString('sv-SE', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
@@ -452,7 +452,7 @@ function renderCard() {
   }
   const f = fc.list[fc.i], st = S.status[f.id], ign = !!S.ignored[f.id], n = fc.list.length, r = tallyOf(fc.list);
   el.innerHTML = `
-    <div class="deck-meta"><span>${esc(temaOf(f))}</span><span class="tally"><span><i style="background:var(--ok)"></i>${r.green}</span><span><i style="background:var(--warn)"></i>${r.yellow}</span><span><i style="background:var(--bad)"></i>${r.red}</span>${r.ignored ? `<span><i style="background:var(--line)"></i>${r.ignored}</span>` : ''}</span></div>
+    <div class="deck-meta"><span>${esc(temaOf(f))}</span><span class="tally"><span><i style="background:var(--ok)"></i>${r.green}</span><span><i style="background:var(--mid)"></i>${r.yellow}</span><span><i style="background:var(--bad)"></i>${r.red}</span>${r.ignored ? `<span><i style="background:var(--line)"></i>${r.ignored}</span>` : ''}</span></div>
     <div class="flip${fc.flipped ? ' on' : ''}${ign ? ' ign' : ''}" id="flip" role="button" tabindex="0" aria-label="Vänd kortet">
       <div class="flip-in">
         <div class="face front"><div class="face-head"><span>${lv(f.niva)} Fråga</span>${badge(st, ign)}</div>
@@ -742,12 +742,12 @@ function renderResult() {
    <div><p class="eyebrow">Plugga · flashcards</p><h1 style="font-size:clamp(2rem,5vw,2.8rem);margin-top:4px">${esc(whose)}</h1>${when ? `<p class="muted" style="margin-top:6px">Delat ${when}</p>` : ''}</div>
    ${AMNEN.length > 1 ? `<div><h3>Alla ämnen</h3>${total}</div>` : ''}
    <div class="row"><label for="res-amne" class="eyebrow">Ämne</label><select id="res-amne">${AMNEN.map(a => `<option value="${a.kod}"${a.kod === sv.amne ? ' selected' : ''}>${esc(a.namn)}</option>`).join('')}</select></div>
-   <div class="res-big"><div><b style="color:var(--ok)">${r.green}</b><span>Kan (gröna)</span></div><div><b style="color:var(--warn)">${r.yellow}</b><span>Kan lite (gula)</span></div><div><b style="color:var(--bad)">${r.red}</b><span>Kan inte (röda)</span></div><div><b>${r.none}</b><span>Inte övade</span></div></div>
+   <div class="res-big"><div><b style="color:var(--ok)">${r.green}</b><span>Kan (gröna)</span></div><div><b style="color:var(--mid-ink)">${r.yellow}</b><span>Kan nästan (gula)</span></div><div><b style="color:var(--bad)">${r.red}</b><span>Kan inte (röda)</span></div><div><b>${r.none}</b><span>Inte övade</span></div></div>
    <div style="display:grid;gap:8px">${stackBar(r)}<p class="muted small">${Math.round(r.green / (n || 1) * 100)} % av ${n} aktuella kort i ${esc(A.namn)} är gröna${r.ignored ? ` · ${r.ignored} kort ignoreras` : ''}${best[sv.amne] ? ` · bästa förhör ${esc(best[sv.amne])}` : ''}</p></div>
    <div style="display:grid;gap:12px"><h3>Bläddra bland korten</h3><p class="muted small" style="margin-top:-6px">Varje kort visar hur ${esc(name || 'personen')} har markerat det. Vänd kortet för att se svaret.</p><div class="chips" id="sv-filter"></div><div class="deck" id="sv-deck" style="margin:0;max-width:none"></div></div>
    <div><h3>Per tema</h3>${A.teman.filter(tm => tm.antal).map(tm => { const x = tallyOf(FR.filter(f => f.tema_id === tm.id), st, ig); return `<div class="res-topic"><span><b>${esc(tm.namn)}</b></span>${stackBar(x)}<span class="nums">${x.green}/${x.n} gröna</span></div>`; }).join('')}</div>
    ${r.red ? `<div class="res-list"><h3>Röda kort – öva på dessa först</h3><p class="muted small">Klicka på en fråga för att se svaret. Bra att förhöra på.</p>${list('red')}</div>` : ''}
-   ${r.yellow ? `<div class="res-list"><h3>Gula kort – kan lite</h3>${list('yellow')}</div>` : ''}
+   ${r.yellow ? `<div class="res-list"><h3>Gula kort – kan nästan</h3>${list('yellow')}</div>` : ''}
    ${!r.red && !r.yellow ? '<p>Inga röda eller gula kort.</p>' : ''}
   </div>`;
   $('#res-amne').onchange = e => { sv.amne = e.target.value; sv.tema = 'alla'; sv.filter = 'alla'; renderResult(); };
