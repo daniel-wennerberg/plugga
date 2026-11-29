@@ -344,7 +344,8 @@ def import_data(db, d, ersatt=False):
         group_id("samling", s["namn"], s.get("beskrivning", ""))
     for t in d.get("teman", []):
         group_id("tema", t)
-    mats = {}
+    # frågor får kopplas till material som redan finns i ämnet, inte bara till det som står i filen
+    mats = {r["rubrik"]: r["id"] for r in db.execute("SELECT id, rubrik FROM material WHERE amne_kod = ?", (kod,))}
     for m in d.get("material", []):   # material med samma rubrik skrivs över
         r = db.execute("SELECT id FROM material WHERE amne_kod = ? AND rubrik = ?", (kod, m["rubrik"])).fetchone()
         mats[m["rubrik"]] = save_group(db, "material", {**m, "amne_kod": kod}, r["id"] if r else None)

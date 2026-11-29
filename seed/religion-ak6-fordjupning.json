@@ -1,0 +1,1114 @@
+{
+ "format": "plugga-fragor-v1",
+ "amne_kod": "GRGRREL01AK6",
+ "teman": [
+  "Judendom, kristendom och islam",
+  "Hinduism och buddhism",
+  "Alla fem religionerna"
+ ],
+ "samlingar": [
+  {
+   "namn": "Fördjupning: likheter och skillnader",
+   "beskrivning": "Likheter och skillnader mellan religionerna. Bygger på jämförelserna under Läs mer och på häftet."
+  }
+ ],
+ "material": [],
+ "fragor": [
+  {
+   "fraga": "Varför kallas judendom, kristendom och islam för **abrahamitiska** religioner?",
+   "svar": "Alla tre räknar **Abraham** som en av sina första och viktigaste personer. De har vuxit fram i samma del av världen, **Mellanöstern**, och bygger på samma gamla berättelser.",
+   "svar_kort": "Alla tre har Abraham som en viktig förfader.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Det gemensamma: tre abrahamitiska religioner",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Det gemensamma: tre abrahamitiska religioner"
+   ]
+  },
+  {
+   "fraga": "Nämn tre saker som judendom, kristendom och islam har **gemensamt**.",
+   "svar": "• De tror på **en enda Gud** (monoteism).\n• Berättelserna i **Gamla testamentet** finns i alla tre, t.ex. Adam och Eva, Abraham och Mose.\n• De har **profeter**, en **helig bok** och en **helig byggnad**.\n• **Jerusalem** är en helig stad för alla tre.",
+   "svar_kort": "En Gud, samma gamla berättelser, profeter. Jerusalem är heligt för alla.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Det gemensamma: tre abrahamitiska religioner",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Det gemensamma: tre abrahamitiska religioner"
+   ]
+  },
+  {
+   "fraga": "Vad är den **största skillnaden** mellan judendom, kristendom och islam?",
+   "svar": "Hur man ser på **Jesus**:\n• Judendom: en judisk lärare, **inte Messias**. Judar väntar fortfarande på Messias.\n• Kristendom: **Guds son** och Messias.\n• Islam: en stor **profet** (Isa), men inte Guds son. Den sista profeten är **Mohammed**.",
+   "svar_kort": "Synen på Jesus: lärare (judendom), Guds son (kristendom), profet (islam).",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Jesus",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Jesus",
+    "Det gemensamma: tre abrahamitiska religioner"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **monoteism**, och vilka religioner är monoteistiska?",
+   "svar": "Monoteism betyder att man tror på **en enda Gud**. Judendom, kristendom och islam är monoteistiska.",
+   "svar_kort": "Tro på en Gud: judendom, kristendom, islam.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Gud",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Gud"
+   ]
+  },
+  {
+   "fraga": "Hur skiljer sig kristendomens syn på Gud från judendomens och islams?",
+   "svar": "Kristna tror på en Gud i tre delar: **Fadern, Sonen (Jesus) och den heliga Anden**. Det kallas **treenigheten**.\nI judendom och islam är Gud **en**, utan delar, och Gud har ingen son.",
+   "svar_kort": "Kristendom: treenigheten. Judendom och islam: Gud är en, utan son.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Gud",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Gud"
+   ]
+  },
+  {
+   "fraga": "Vad kallas Gud i islam?",
+   "svar": "**Allah**, som betyder Gud på arabiska.",
+   "svar_kort": "Allah.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Gud",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Gud",
+    "Islam – moskén, Koranen och bönen"
+   ]
+  },
+  {
+   "fraga": "I vilka religioner gör man inga bilder av Gud, och hur syns det i den heliga byggnaden?",
+   "svar": "I **judendom** och **islam** gör man inga bilder av Gud. I moskén finns i stället mönster och skrift.\nI **kristendomen** finns ofta bilder av Jesus och helgon i kyrkan.",
+   "svar_kort": "Judendom och islam: inga bilder. Kyrkor har bilder av Jesus och helgon.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Gud",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Gud",
+    "Heliga byggnader och vem som leder"
+   ]
+  },
+  {
+   "fraga": "Vad tror judar om **Messias**?",
+   "svar": "Judar **väntar fortfarande** på Messias. Därför tror de inte att Jesus är Guds son eller Messias.",
+   "svar_kort": "Messias har inte kommit än.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Jesus",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Jesus",
+    "Judendom – synagogan, Toran och kosher"
+   ]
+  },
+  {
+   "fraga": "Vad säger islam om Jesus?",
+   "svar": "Jesus kallas **Isa** och är en stor **profet**. Han föddes av Maria, men är **inte Guds son**. Enligt Koranen dog han inte på korset, utan Gud tog honom till sig.",
+   "svar_kort": "Isa: en stor profet, inte Guds son.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Jesus",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Jesus"
+   ]
+  },
+  {
+   "fraga": "Vem är den viktigaste personen i judendomen, kristendomen och islam?",
+   "svar": "Judendom – **Mose**, som ledde judarna ut ur Egypten och fick de tio budorden.\nKristendom – **Jesus**.\nIslam – **Mohammed**, profeten.",
+   "svar_kort": "Mose, Jesus, Mohammed.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Profeter och grundare",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Profeter och grundare"
+   ]
+  },
+  {
+   "fraga": "Vad är en **profet**? Ge exempel på en profet som finns i alla tre religionerna.",
+   "svar": "En profet är en person som **förmedlar Guds ord** till människorna. **Abraham** och **Mose** finns i alla tre religionerna.",
+   "svar_kort": "Någon som för fram Guds ord. T.ex. Abraham och Mose.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Profeter och grundare",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Profeter och grundare"
+   ]
+  },
+  {
+   "fraga": "Vem räknas som **den sista profeten** i islam?",
+   "svar": "**Mohammed**. Muslimer tror att Gud talade till honom på **arabiska**, och det han fick höra skrevs ner i **Koranen**.",
+   "svar_kort": "Mohammed.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Profeter och grundare",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Profeter och grundare",
+    "Islam – moskén, Koranen och bönen"
+   ]
+  },
+  {
+   "fraga": "Hur hänger Toran och Bibeln ihop?",
+   "svar": "Toran innehåller **samma text som Gamla testamentet** i Bibeln. Kristna har dessutom **Nya testamentet**, som handlar om Jesus. Det har inte judar.",
+   "svar_kort": "Toran = Gamla testamentet. Kristna har också Nya testamentet.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Heliga böcker",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Heliga böcker",
+    "Judendom – synagogan, Toran och kosher"
+   ]
+  },
+  {
+   "fraga": "Varför är Koranen skriven på arabiska?",
+   "svar": "Därför att det var det språk som Gud talade med **Mohammed** på, enligt islam.",
+   "svar_kort": "Gud talade arabiska med Mohammed.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Heliga böcker",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Heliga böcker",
+    "Islam – moskén, Koranen och bönen"
+   ]
+  },
+  {
+   "fraga": "Vilken är veckans heliga dag i judendom, kristendom och islam?",
+   "svar": "Judendom – **sabbat**, från fredag kväll till lördag kväll.\nKristendom – **söndag**.\nIslam – **fredag**, då man har den gemensamma middagsbönen.",
+   "svar_kort": "Sabbat (lördag), söndag, fredag.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Heliga byggnader och vem som leder",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Heliga byggnader och vem som leder"
+   ]
+  },
+  {
+   "fraga": "Vad heter ledaren i synagogan, kyrkan och moskén?",
+   "svar": "Synagoga – **rabbin**\nKyrka – **präst**\nMoské – **imam**",
+   "svar_kort": "Rabbin, präst, imam.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Heliga byggnader och vem som leder",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Heliga byggnader och vem som leder"
+   ]
+  },
+  {
+   "fraga": "Jämför hur man ber i judendom, kristendom och islam.",
+   "svar": "• Judendom: **tre gånger om dagen**, vänd mot **Jerusalem**. Män bär ofta **kippa**.\n• Kristendom: **när man vill** och i gudstjänsten, sittandes eller på knä. Många ber **Fader vår**.\n• Islam: **fem gånger om dagen**, vänd mot **Mecka**. Man tvättar sig först och ber på knä på en matta.",
+   "svar_kort": "3 gånger mot Jerusalem / när man vill / 5 gånger mot Mecka.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Bön",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Bön",
+    "Islam – moskén, Koranen och bönen"
+   ]
+  },
+  {
+   "fraga": "Åt vilket håll vänder sig muslimer när de ber?",
+   "svar": "Mot staden **Mecka**.",
+   "svar_kort": "Mot Mecka.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Bön",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Bön",
+    "Islam – moskén, Koranen och bönen"
+   ]
+  },
+  {
+   "fraga": "Vad heter matreglerna i judendomen och i islam?",
+   "svar": "Judendom – **kosher**\nIslam – **halal** (betyder tillåten)",
+   "svar_kort": "Kosher och halal.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Mat och matregler",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Mat och matregler"
+   ]
+  },
+  {
+   "fraga": "Vad är **lika** och vad **skiljer** i matreglerna mellan judendom och islam? Hur är det i kristendomen?",
+   "svar": "**Lika:** varken judar eller muslimer äter **griskött**, och båda har regler för hur djuret ska slaktas.\n**Skillnad:** judar får inte **blanda kött och mjölk** och inte äta havsdjur utan fjäll. Muslimer äter inte **blodmat** och dricker inte **alkohol**.\n**Kristendom** har nästan inga matregler.",
+   "svar_kort": "Båda: inget griskött. Judendom: inte kött + mjölk. Islam: ingen blodmat. Kristendom: inga regler.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Mat och matregler",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Mat och matregler",
+    "Judendom – synagogan, Toran och kosher",
+    "Islam – moskén, Koranen och bönen"
+   ]
+  },
+  {
+   "fraga": "Vilka högtider i judendom, kristendom och islam hör ihop med samma berättelser eller personer?",
+   "svar": "• **Judisk påsk** och **kristen påsk** firas på våren. Jesus korsfästes under den judiska påsken.\n• **Offerhögtiden** i islam handlar om **Abraham**, som också finns i Gamla testamentet.",
+   "svar_kort": "Judisk och kristen påsk. Offerhögtiden handlar om Abraham.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Högtider",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Högtider",
+    "Judendom – högtider",
+    "Islam – högtider"
+   ]
+  },
+  {
+   "fraga": "Jämför den judiska påsken och den kristna påsken.",
+   "svar": "**Judisk påsk:** man minns hur judarna med **Mose flydde ur Egypten**. Man äter osyrat bröd.\n**Kristen påsk:** man minns att **Jesus korsfästes och återuppstod**.\nBåda firas på våren.",
+   "svar_kort": "Judisk påsk: flykten ur Egypten. Kristen påsk: Jesus uppstod.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Högtider",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Högtider",
+    "Judendom – högtider",
+    "Kristendom – högtider"
+   ]
+  },
+  {
+   "fraga": "Vilka religioner har **fasta**, och hur?",
+   "svar": "• Islam: under **ramadan** fastar man en månad när solen är uppe. Sedan firas **Fastebrytandets högtid**.\n• Judendom: man fastar på **Försoningsdagen**.\n• Kristendom: vissa fastar före påsk.",
+   "svar_kort": "Islam: ramadan. Judendom: Försoningsdagen. Vissa kristna före påsk.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Högtider",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Högtider",
+    "Islam – högtider",
+    "Judendom – högtider"
+   ]
+  },
+  {
+   "fraga": "Hur firar man att ett barn blir vuxen i judendomen och kristendomen?",
+   "svar": "Judendom – **bar mitzva** för pojkar vid 13 år och **bat mitzva** för flickor vid 12 år.\nKristendom – **konfirmation** vid 13–14 år, när man bekräftar att man vill tillhöra den kristna gemenskapen.",
+   "svar_kort": "Bar/bat mitzva. Konfirmation.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Ceremonier genom livet",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Ceremonier genom livet",
+    "Judendom – ceremonier",
+    "Kristendom – ceremonier"
+   ]
+  },
+  {
+   "fraga": "Vad är lika och olika med begravningar i judendom, kristendom och islam?",
+   "svar": "**Lika för judar och muslimer:** man begraver den döda **så snabbt som möjligt** och kroppen **kremeras inte**.\n**Kristendom:** prästen leder, och kroppen kan begravas eller **kremeras**.\nI islam kremerar man inte eftersom två änglar förhör den döda, som då behöver sin kropp.",
+   "svar_kort": "Judar och muslimer: snabbt, ingen kremering. Kristna: kan kremeras.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Ceremonier genom livet",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Ceremonier genom livet",
+    "Islam – ceremonier",
+    "Judendom – ceremonier"
+   ]
+  },
+  {
+   "fraga": "Jämför bröllopen i judendom, kristendom och islam.",
+   "svar": "• Judendom: leds av rabbin eller kantor, minst **tio män** måste vara med och mannen **krossar ett vinglas**.\n• Kristendom: **prästen viger** paret och välsignar dem.\n• Islam: **imamen** leder och förklarar vem som ansvarar för vad i äktenskapet.",
+   "svar_kort": "Vinglaset krossas / prästen viger / imamen förklarar ansvaret.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Ceremonier genom livet",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Ceremonier genom livet",
+    "Judendom – ceremonier",
+    "Kristendom – ceremonier",
+    "Islam – ceremonier"
+   ]
+  },
+  {
+   "fraga": "Hur skiljer sig skapelseberättelsen i islam från den judiska och kristna?",
+   "svar": "Grunden är densamma: Gud skapar världen, **Adam och Eva** äter av **kunskapens träd** och kastas ut.\nI islam skapas Adam av **lera**, djävulen **Iblis** vägrar godkänna Adam och lurar dem, och **Adam ber om förlåtelse**. Då lovar Gud att livet blir lättare om de tror och ber.",
+   "svar_kort": "Samma grund. I islam: Iblis lurar dem och Adam ber om förlåtelse.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Berättelser",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Berättelser",
+    "Islam – berättelser",
+    "Judendom – berättelser"
+   ]
+  },
+  {
+   "fraga": "Abraham ska offra sin son. Vad skiljer berättelsen mellan religionerna, och vad betyder den?",
+   "svar": "I judendom och kristendom heter sonen **Isak**, i islam **Ismael**.\nI alla tre stoppar Gud Abraham i sista stund. Berättelsen visar att Abraham var **lojal mot Gud**. I islam firas den på **Offerhögtiden**.",
+   "svar_kort": "Isak (judendom, kristendom) eller Ismael (islam). Visar lojalitet mot Gud.",
+   "niva": "A",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Berättelser",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Berättelser",
+    "Islam – berättelser",
+    "Islam – högtider"
+   ]
+  },
+  {
+   "fraga": "Hur syns **förlåtelse** i berättelser från judendom, kristendom och islam?",
+   "svar": "• Judendom: **Josef** förlåter sina bröder som sålt honom som slav.\n• Kristendom: fadern förlåter **den förlorade sonen**.\n• Islam: Gud förlåter **Adam** när han ber om förlåtelse.\nI judendomen har man också **Försoningsdagen**, då man ber Gud om förlåtelse.",
+   "svar_kort": "Josef, den förlorade sonen, Adam. Förlåtelse är viktigt i alla tre.",
+   "niva": "A",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Berättelser",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5",
+    "GRGRREL01AK6::4-6:10"
+   ],
+   "material": [
+    "Berättelser",
+    "Judendom – berättelser",
+    "Kristendom – två berättelser",
+    "Islam – berättelser"
+   ]
+  },
+  {
+   "fraga": "Vilken stad är helig för judar, kristna och muslimer?",
+   "svar": "**Jerusalem**. För judar särskilt Västra muren, för kristna platserna där Jesus levde och dog. För muslimer är Mecka allra heligast, men Jerusalem är också heligt.",
+   "svar_kort": "Jerusalem.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Heliga platser och riktningar",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Heliga platser och riktningar"
+   ]
+  },
+  {
+   "fraga": "Vilken är islams heligaste plats, och vad finns där?",
+   "svar": "**Mecka**. Där finns **Kaba** med den **svarta stenen**. Alla muslimer som kan ska vallfärda dit en gång i livet.",
+   "svar_kort": "Mecka med Kaba.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Heliga platser och riktningar",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Heliga platser och riktningar",
+    "Islam – berättelser"
+   ]
+  },
+  {
+   "fraga": "Det finns olika riktningar inom religionerna. Ge exempel från kristendomen och islam.",
+   "svar": "Kristendom: **katoliker, protestanter och ortodoxa**. Kyrkorna ser olika ut inuti.\nIslam: **sunni** och **shia**.\nJudendom: t.ex. ortodoxa och liberala judar.",
+   "svar_kort": "Katoliker, protestanter, ortodoxa. Sunni och shia.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Heliga platser och riktningar",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Heliga platser och riktningar",
+    "Kristendom – kyrkan, Bibeln och Jesus"
+   ]
+  },
+  {
+   "fraga": "Para ihop religion med symbol: judendom, kristendom, islam.",
+   "svar": "Judendom – **Davidsstjärnan** (och ljusstaken menoran)\nKristendom – **korset**\nIslam – **halvmånen och stjärnan**",
+   "svar_kort": "Davidsstjärnan, korset, halvmånen.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Heliga platser och riktningar",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Heliga platser och riktningar"
+   ]
+  },
+  {
+   "fraga": "Jämför synen på livet efter döden i judendom, kristendom och islam.",
+   "svar": "Alla tre tror att man lever **ett liv** och att Gud dömer hur man har levt. **Ingen återfödelse.**\n• Judendom: livet här och nu är viktigast.\n• Kristendom: man kommer till **himlen**, till Gud.\n• Islam: på **domens dag** dömer Gud alla till **paradiset** eller helvetet.",
+   "svar_kort": "Ett liv. Himlen (kristendom), paradiset (islam). Judendom: livet nu är viktigast.",
+   "niva": "C",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Livet efter döden",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5",
+    "GRGRREL01AK6::4-6:11"
+   ],
+   "material": [
+    "Livet efter döden",
+    "Kristendom – ceremonier",
+    "Islam – ceremonier"
+   ]
+  },
+  {
+   "fraga": "Vilka regler följer både judar och kristna, och vem fick dem enligt berättelsen?",
+   "svar": "**De tio budorden**. **Mose** fick dem på stentavlor av Gud när han ledde ut sitt folk från Egypten.",
+   "svar_kort": "De tio budorden, som Mose fick.",
+   "niva": "E",
+   "tema": "Judendom, kristendom och islam",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: De tio budorden",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "De tio budorden",
+    "Det gemensamma: tre abrahamitiska religioner"
+   ]
+  },
+  {
+   "fraga": "Nämn tre saker som hinduism och buddhism har **gemensamt**.",
+   "svar": "• Båda kommer från **Indien**.\n• **Samsara**: allt går i ett evigt kretslopp.\n• **Återfödelse** och **karma**.\n• Målet är att **komma ur kretsloppet**.\n• Man går till **tempel** och offrar eller ber.",
+   "svar_kort": "Indien, samsara, återfödelse och karma.",
+   "niva": "E",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Det gemensamma: österländska religioner",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Det gemensamma: österländska religioner"
+   ]
+  },
+  {
+   "fraga": "Varför har hinduism och buddhism så mycket gemensamt?",
+   "svar": "Buddhismen har **vuxit fram ur hinduismen**. Buddha (Siddharta) föddes som hindu i Indien, så tankar som samsara, karma och återfödelse fanns redan.",
+   "svar_kort": "Buddhismen kommer ur hinduismen. Buddha var hindu.",
+   "niva": "C",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Det gemensamma: österländska religioner",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Det gemensamma: österländska religioner"
+   ]
+  },
+  {
+   "fraga": "Vad är den största skillnaden mellan hinduism och buddhism?",
+   "svar": "**Gudarna.** Hinduer tror på **många gudar** (polyteism). Många buddhister tror **inte på någon gud**, utan ser Buddha som en människa som blev upplyst. Andra buddhister ser Buddha som en gud.",
+   "svar_kort": "Hinduism: många gudar. Buddhism: ofta ingen gud.",
+   "niva": "C",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Skillnader mellan hinduism och buddhism",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Skillnader mellan hinduism och buddhism",
+    "Buddhism – templet och Tripitaka"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **polyteism**? Vilken religion är polyteistisk?",
+   "svar": "Polyteism betyder att man tror på **många gudar**. Hinduismen är polyteistisk, med gudar som Krishna, Lakshmi och Hanuman.",
+   "svar_kort": "Många gudar: hinduism.",
+   "niva": "E",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Skillnader mellan hinduism och buddhism",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Skillnader mellan hinduism och buddhism",
+    "Hinduism – templet, Vedaböckerna och offer"
+   ]
+  },
+  {
+   "fraga": "Vilken religion har en grundare: hinduismen eller buddhismen?",
+   "svar": "**Buddhismen**. Den grundades av prinsen **Siddharta**, som blev **Buddha**, den upplyste. Hinduismen har ingen grundare utan har vuxit fram under mycket lång tid.",
+   "svar_kort": "Buddhismen (Siddharta/Buddha).",
+   "niva": "E",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Skillnader mellan hinduism och buddhism",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Skillnader mellan hinduism och buddhism",
+    "Buddhism – hur Siddharta blev Buddha"
+   ]
+  },
+  {
+   "fraga": "Para ihop: Vedaböckerna och Tripitaka.",
+   "svar": "Hinduism – **Vedaböckerna** (fyra böcker)\nBuddhism – **Tripitaka** (de tre korgarna)",
+   "svar_kort": "Hinduism: Vedaböckerna. Buddhism: Tripitaka.",
+   "niva": "E",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Skillnader mellan hinduism och buddhism",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Skillnader mellan hinduism och buddhism"
+   ]
+  },
+  {
+   "fraga": "Vad är målet i hinduismen och i buddhismen?",
+   "svar": "I båda vill man **komma ur kretsloppet** av återfödelser.\n• Hinduism: bli en del av något större och gudomligt.\n• Buddhism: nå **Nirvana**, genom meditation och Buddhas läror och genom att bli av med sitt begär.",
+   "svar_kort": "Komma ur kretsloppet. I buddhismen kallas det Nirvana.",
+   "niva": "C",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Skillnader mellan hinduism och buddhism",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Skillnader mellan hinduism och buddhism",
+    "Buddhism – viktiga tankar",
+    "Hinduism – viktiga tankar"
+   ]
+  },
+  {
+   "fraga": "Jämför ljushögtiderna Diwali och Vesak.",
+   "svar": "**Diwali** (hinduism, hösten): det goda (ljuset) ska vinna över det onda (mörkret). Man tänder ljus, skjuter fyrverkerier och städar.\n**Vesak** (buddhism, maj): man minns att Buddha föddes, blev upplyst och dog. Man tänder ljus och ger till de fattiga.",
+   "svar_kort": "Diwali: ljuset vinner över mörkret. Vesak: Buddhas liv. Båda: ljus.",
+   "niva": "C",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Skillnader mellan hinduism och buddhism",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Skillnader mellan hinduism och buddhism",
+    "Hinduism – högtider",
+    "Buddhism – högtider"
+   ]
+  },
+  {
+   "fraga": "Hur får barnet sitt namn i hinduismen och i buddhismen?",
+   "svar": "Hinduism: man tar hjälp av **horoskop** för att hitta rätt namn.\nBuddhism: föräldrarna väljer ett namn, och sedan får barnet ett **religiöst namn av munkarna** i templet.",
+   "svar_kort": "Horoskop / munkarna ger ett religiöst namn.",
+   "niva": "C",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Skillnader mellan hinduism och buddhism",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Skillnader mellan hinduism och buddhism",
+    "Hinduism – ceremonier",
+    "Buddhism – ceremonier"
+   ]
+  },
+  {
+   "fraga": "Jämför begravningar i hinduismen och buddhismen.",
+   "svar": "Hinduism: kroppen **kremeras** och askan ska helst hamna i floden **Ganges**.\nBuddhism: man **läser för den döda** så att den får hjälp på vägen. Ibland begravs man i kista, ibland kremeras man.",
+   "svar_kort": "Hinduism: kremering, Ganges. Buddhism: läser för den döda, begravning eller kremering.",
+   "niva": "C",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Skillnader mellan hinduism och buddhism",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Skillnader mellan hinduism och buddhism",
+    "Hinduism – ceremonier",
+    "Buddhism – ceremonier"
+   ]
+  },
+  {
+   "fraga": "Varför är många hinduer vegetarianer?",
+   "svar": "Därför att de tror på **återfödelse**. Djuret man äter kan vara en släkting som har blivit återfödd.",
+   "svar_kort": "Återfödelse: djuret kan vara en återfödd släkting.",
+   "niva": "C",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Skillnader mellan hinduism och buddhism",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Skillnader mellan hinduism och buddhism",
+    "Hinduism – viktiga tankar"
+   ]
+  },
+  {
+   "fraga": "Förklara skillnaden mellan hur **österländska** och **abrahamitiska** religioner ser på tiden och döden.",
+   "svar": "**Abrahamitiska** (judendom, kristendom, islam): tiden går **framåt**, världen har en början och ett slut. Man lever **ett liv** och sedan väntar himlen/paradiset eller helvetet.\n**Österländska** (hinduism, buddhism): tiden går i **cirklar** (samsara). Man **återföds** många gånger, och karman avgör vad man blir, tills man kommer ur kretsloppet.",
+   "svar_kort": "Framåt och ett liv / i cirklar och återfödelse.",
+   "niva": "A",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Österländska och abrahamitiska religioner",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5",
+    "GRGRREL01AK6::4-6:11"
+   ],
+   "material": [
+    "Österländska och abrahamitiska religioner"
+   ]
+  },
+  {
+   "fraga": "Var kommer de abrahamitiska och de österländska religionerna ifrån?",
+   "svar": "Abrahamitiska (judendom, kristendom, islam) – **Mellanöstern**.\nÖsterländska (hinduism, buddhism) – **Indien**.",
+   "svar_kort": "Mellanöstern / Indien.",
+   "niva": "C",
+   "tema": "Hinduism och buddhism",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Österländska och abrahamitiska religioner",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Österländska och abrahamitiska religioner"
+   ]
+  },
+  {
+   "fraga": "Vilka två religioner har **tempel** som helig byggnad?",
+   "svar": "**Hinduism** och **buddhism**.",
+   "svar_kort": "Hinduism och buddhism.",
+   "niva": "E",
+   "tema": "Alla fem religionerna",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Alla fem religionerna i en tabell",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Alla fem religionerna i en tabell"
+   ]
+  },
+  {
+   "fraga": "Vilka religioner tror på **återfödelse**?",
+   "svar": "**Hinduism** och **buddhism**. Judendom, kristendom och islam tror att man lever ett liv.",
+   "svar_kort": "Hinduism och buddhism.",
+   "niva": "E",
+   "tema": "Alla fem religionerna",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Alla fem religionerna i en tabell",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5",
+    "GRGRREL01AK6::4-6:11"
+   ],
+   "material": [
+    "Alla fem religionerna i en tabell",
+    "Österländska och abrahamitiska religioner"
+   ]
+  },
+  {
+   "fraga": "I vilka religioner **kremerar** man den döda, och i vilka gör man inte det?",
+   "svar": "**Kremerar:** hinduism (alltid), buddhism och kristendom (ibland).\n**Kremerar inte:** judendom och islam. Där begraver man den döda så snabbt som möjligt.",
+   "svar_kort": "Kremering: hinduism, ibland buddhism och kristendom. Inte: judendom, islam.",
+   "niva": "C",
+   "tema": "Alla fem religionerna",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Alla fem religionerna i en tabell",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Alla fem religionerna i en tabell",
+    "Ceremonier genom livet"
+   ]
+  },
+  {
+   "fraga": "Vilka religioner har **matregler**, och vad heter de?",
+   "svar": "Judendom – **kosher**\nIslam – **halal**\nHinduism – många är **vegetarianer**\nKristendom och buddhism – inga särskilda regler i häftet.",
+   "svar_kort": "Kosher, halal, vegetarianer (hinduism).",
+   "niva": "C",
+   "tema": "Alla fem religionerna",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Alla fem religionerna i en tabell",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Alla fem religionerna i en tabell",
+    "Mat och matregler"
+   ]
+  },
+  {
+   "fraga": "Flera religioner har ljushögtider. Ge exempel från tre religioner.",
+   "svar": "Hinduism – **Diwali**, ljushögtiden.\nBuddhism – **Vesak**, där man tänder ljus, och **Loi Krathong** med ljus i båtar.\nKristendom – **jul och advent**, när man väntar på Jesus födelse och tänder ljus.",
+   "svar_kort": "Diwali, Vesak/Loi Krathong, jul/advent.",
+   "niva": "C",
+   "tema": "Alla fem religionerna",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Alla fem religionerna i en tabell",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Alla fem religionerna i en tabell",
+    "Hinduism – högtider",
+    "Buddhism – högtider",
+    "Kristendom – högtider"
+   ]
+  },
+  {
+   "fraga": "Para ihop religion med symbol: judendom, kristendom, islam, hinduism, buddhism.",
+   "svar": "Judendom – **Davidsstjärnan**\nKristendom – **korset**\nIslam – **halvmånen**\nHinduism – **Om-tecknet**\nBuddhism – **Dharmahjulet**",
+   "svar_kort": "Davidsstjärnan, korset, halvmånen, Om, Dharmahjulet.",
+   "niva": "E",
+   "tema": "Alla fem religionerna",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Alla fem religionerna i en tabell",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Alla fem religionerna i en tabell"
+   ]
+  },
+  {
+   "fraga": "Para ihop religion med viktig person: judendom, kristendom, islam, buddhism.",
+   "svar": "Judendom – **Abraham och Mose**\nKristendom – **Jesus**\nIslam – **Mohammed**\nBuddhism – **Buddha (Siddharta)**",
+   "svar_kort": "Mose, Jesus, Mohammed, Buddha.",
+   "niva": "E",
+   "tema": "Alla fem religionerna",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Alla fem religionerna i en tabell",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5"
+   ],
+   "material": [
+    "Alla fem religionerna i en tabell",
+    "Profeter och grundare"
+   ]
+  },
+  {
+   "fraga": "Välj **två** religioner och jämför dem utifrån gud, helig bok, helig byggnad och synen på döden.",
+   "svar": "Exempel – **kristendom och hinduism**:\n• Gud: kristna tror på **en Gud** (treenigheten), hinduer på **många gudar**.\n• Helig bok: **Bibeln** / **Vedaböckerna**.\n• Byggnad: **kyrka** med präst / **tempel**, men många hinduer ber hemma.\n• Döden: kristna tror på **himlen** efter ett liv, hinduer på **återfödelse** styrd av karma.\nFör A: förklara också **varför** de skiljer sig, t.ex. att de kommer från olika delar av världen och ser olika på tiden.",
+   "svar_kort": "Jämför gud, bok, byggnad och döden – och förklara varför de skiljer sig.",
+   "niva": "A",
+   "tema": "Alla fem religionerna",
+   "samling": "Fördjupning: likheter och skillnader",
+   "kalla": "Läs mer: Alla fem religionerna i en tabell",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRREL01AK6::4-6:2",
+    "GRGRREL01AK6::4-6:3",
+    "GRGRREL01AK6::4-6:4",
+    "GRGRREL01AK6::4-6:5",
+    "GRGRREL01AK6::4-6:11"
+   ],
+   "material": [
+    "Alla fem religionerna i en tabell",
+    "Österländska och abrahamitiska religioner"
+   ]
+  }
+ ]
+}
