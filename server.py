@@ -481,13 +481,19 @@ def bygg_sida(ut):
         shutil.rmtree(ut)
     (ut / "data" / "amne").mkdir(parents=True)
     (ut / "data" / "fragor").mkdir()
-    for f in ("app.css", "common.js", "tidslinje.html"):
+    import hashlib
+    ver = hashlib.sha1((WEB / "app.css").read_bytes() + (WEB / "common.js").read_bytes()).hexdigest()[:8]
+    # Versionsnummer på css/js så att Safari på iPad inte kör en gammal app.css från cachen
+    bust = lambda h: h.replace('href="app.css"', f'href="app.css?v={ver}"').replace('src="common.js"', f'src="common.js?v={ver}"')
+    for f in ("app.css", "common.js"):
         shutil.copy(WEB / f, ut / f)
+    (ut / "tidslinje.html").write_text(bust((WEB / "tidslinje.html").read_text()))
     if (WEB / "img").exists():
         shutil.copytree(WEB / "img", ut / "img")
     html = (WEB / "index.html").read_text()
     tag = '<script src="common.js"></script>'
     assert tag in html
+    html = bust(html); tag = f'<script src="common.js?v={ver}"></script>'
     (ut / "index.html").write_text(html.replace(tag, '<script>window.PLUGGA_STATISK = true</script>\n' + tag))
     (ut / ".nojekyll").touch()
     w = lambda path, obj: path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
