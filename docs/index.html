@@ -648,7 +648,7 @@ function renderLas() {
   if (!ms.length) { el.innerHTML = head + `<div class="empty">Det finns inget läsmaterial för ${esc(A.namn)} än.</div>`; return; }
   const grupper = []; ms.forEach(m => { const g = m.grupp || 'Läsmaterial'; let x = grupper.find(y => y.namn === g); if (!x) grupper.push(x = { namn: g, ms: [] }); x.ms.push(m); });
   const fragor = id => F().filter(f => (f.material || []).includes(id));
-  el.innerHTML = head + `<p class="muted" style="margin-top:-10px">Texter att läsa inför provet. Jämförelserna visar vad religionerna har gemensamt och vad som skiljer dem åt. Under varje avsnitt kan du förhöra dig på frågorna som hör till det.</p>
+  el.innerHTML = head + `<p class="muted" style="margin-top:-10px">Texter att läsa inför provet. Klicka på en rubrik för att hoppa dit. Under varje avsnitt kan du förhöra dig på frågorna som hör till det.</p>
     <nav class="las-toc" aria-label="Innehåll">${grupper.map(g => `<div><p class="eyebrow">${esc(g.namn)}</p><div class="chips">${g.ms.map(m => `<button type="button" data-to="${m.id}">${esc(m.rubrik)}</button>`).join('')}</div></div>`).join('')}</nav>
     ${grupper.map(g => `<h2 class="las-g">${esc(g.namn)}</h2>${g.ms.map(m => { const n = fragor(m.id).length; return `<article class="las-sec" id="las-${m.id}"><h3>${esc(m.rubrik)}</h3><div class="rich">${render(m.text)}</div>
       <div class="las-foot"><span>${esc(m.kalla || '')}</span>${n ? `<button type="button" class="btn sm" data-lq="${m.id}">Förhör på frågorna (${n})</button>` : ''}</div></article>`; }).join('')}`).join('')}`;

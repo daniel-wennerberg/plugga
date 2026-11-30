@@ -1,0 +1,2472 @@
+{
+ "format": "plugga-fragor-v1",
+ "amne_kod": "GRGRGEO01",
+ "teman": [
+  "Produktion",
+  "Handel och kommunikation",
+  "Globalisering",
+  "Transporter",
+  "Hållbar utveckling",
+  "Analysmodellen och KEPS",
+  "Begrepp"
+ ],
+ "samlingar": [
+  {
+   "namn": "Prov: Produktion, handel & transporter",
+   "beskrivning": "Provområde åk 8: produktion av varor och tjänster, handel och kommunikation, globalisering, transporter och hållbar utveckling. Bygger på boken (s. 58–91), lärarens genomgångar (KEPS och analysmodellen) och begreppslistan."
+  }
+ ],
+ "material": [
+  {
+   "rubrik": "Det här ska du kunna",
+   "text": "**Produktion av varor och tjänster**\nVad behövs? Var sker produktionen? Varför just där?\n\n**Handel och kommunikation**\nImport och export, specialisering, BNP, höginkomstland, medelinkomstland och låginkomstland.\n\n**Globalisering**\nVärldshandeln ökar: ekonomisk utveckling, teknisk utveckling, frihandel, EU.\n\n**Transporter**\nHur transporteras varor? Infrastruktur.\n\n**Hållbar utveckling**\nHållbara lösningar.\n\n**Begrepp:** handel, EU, tull, globalisering, transport, arbetskraft, löner, kostnader, teknik, multinationella företag, produktion, konsumtion, infrastruktur, råvaror, förädling, bistånd, BNP/invånare, höginkomstland, medelinkomstland, låginkomstland, import, export, handelsbalans, HDI, korruption, jordbruksnäring, industrinäring, tjänstenäring, ekonomisk utveckling, frihandel, hållbar utveckling, kommunikation, handelsmönster, varor, tjänster.\n\nSe **Begreppen förklarade** för vad orden betyder.",
+   "kalla": "Lärarens instruktioner inför provet",
+   "grupp": "Inför provet",
+   "ordning": 1
+  },
+  {
+   "rubrik": "Begreppen förklarade",
+   "text": "Alla begrepp från lärarens lista.\n\n<table><thead><tr><th>Begrepp</th><th>Betyder</th></tr></thead><tbody><tr><td>Varor</td><td>Saker som är tillverkade av en eller flera råvaror. Man kan ta på dem, lagra och transportera dem, t.ex. en mobil eller en tröja.</td></tr><tr><td>Tjänster</td><td>Ett arbete som någon utför åt en kund, t.ex. frisör, utbildning, sjukvård eller IT. Kan inte lagras eller transporteras.</td></tr><tr><td>Produktion</td><td>Att tillverka varor eller utföra tjänster.</td></tr><tr><td>Konsumtion</td><td>Att köpa eller använda en vara eller tjänst.</td></tr><tr><td>Råvaror</td><td>Material som används för att tillverka varor, t.ex. trä, bomull, metaller och olja.</td></tr><tr><td>Förädling</td><td>När en råvara förändras och förbättras i flera steg till en vara. Värdet ökar i varje steg, t.ex. träd → virke → bord.</td></tr><tr><td>Arbetskraft</td><td>Människorna som arbetar i produktionen.</td></tr><tr><td>Löner</td><td>Betalningen som de anställda får för sitt arbete. Låga löner gör produktionen billigare, därför flyttar viss tillverkning till låginkomstländer.</td></tr><tr><td>Kostnader</td><td>Det som produktionen kostar: råvaror, energi, löner, lokaler, maskiner och transporter. Företag vill hålla kostnaderna låga.</td></tr><tr><td>Teknik</td><td>Maskiner, datorer och kunskap som gör produktion, transporter och kommunikation effektivare.</td></tr><tr><td>Multinationella företag</td><td>Stora företag med tillverkning och verksamhet i flera länder, t.ex. IKEA och AstraZeneca.</td></tr><tr><td>Handel</td><td>När länder och företag köper och säljer varor och tjänster till varandra.</td></tr><tr><td>Import</td><td>När ett land köper varor eller tjänster från ett annat land.</td></tr><tr><td>Export</td><td>När ett land säljer varor eller tjänster till ett annat land.</td></tr><tr><td>Handelsbalans</td><td>Skillnaden mellan värdet av ett lands export och import. Exporterar landet mer än det importerar är handelsbalansen positiv (överskott).</td></tr><tr><td>Handelsmönster</td><td>Hur handeln går mellan länder och regioner: vem som säljer vad till vem, t.ex. att Västafrika säljer kakao till Europa.</td></tr><tr><td>Specialisering</td><td>När ett land satsar på att producera och exportera det som det är bäst på.</td></tr><tr><td>Tull</td><td>En avgift som måste betalas för att föra in en vara i ett land. Ett handelshinder som skyddar landets egen produktion.</td></tr><tr><td>Frihandel</td><td>Handel mellan länder utan tullar och andra handelshinder.</td></tr><tr><td>EU</td><td>Europeiska unionen: ett samarbete mellan europeiska länder. En tullunion med gemensam marknad utan tullar mellan länderna och gemensamma tullar mot andra.</td></tr><tr><td>Globalisering</td><td>När allt mer sker över landsgränser: varor, tjänster, människor, idéer och kultur sprids. Länderna blir mer beroende av och har mer kontakt med varandra.</td></tr><tr><td>Kommunikation</td><td>Att skicka information, t.ex. med datorer, mobiler och internet. Behövs för att handel och produktion ska fungera.</td></tr><tr><td>Transport</td><td>Att frakta varor och människor, t.ex. med båt, tåg, lastbil eller flyg.</td></tr><tr><td>Infrastruktur</td><td>Det som behövs för transporter och kommunikation: vägar, järnvägar, hamnar, flygplatser, mobilnät och elförsörjning.</td></tr><tr><td>Ekonomisk utveckling</td><td>När ett lands ekonomi växer så att människor får det bättre och har råd att köpa mer.</td></tr><tr><td>BNP/invånare</td><td>Bruttonationalprodukt per invånare: värdet av allt ett land producerar under ett år delat med antalet invånare. Ett mått på hur rikt landet är.</td></tr><tr><td>Höginkomstland</td><td>Land där invånarna i genomsnitt tjänar mer än 12 500 US-dollar per år. De flesta arbetar med tjänster. Exempel: Sverige, USA.</td></tr><tr><td>Medelinkomstland</td><td>Land med en genomsnittlig inkomst på 1 000–12 500 US-dollar per år. Många arbetar i industrin eller i stora jordbruk. Exempel: Kina, Indien.</td></tr><tr><td>Låginkomstland</td><td>Land där invånarna i genomsnitt tjänar under 1 000 US-dollar per år. De flesta lever av småskaligt jordbruk.</td></tr><tr><td>HDI</td><td>Human Development Index: ett mått på hur bra människor lever. Det bygger på livslängd, utbildning och inkomst.</td></tr><tr><td>Bistånd</td><td>Hjälp i form av pengar, varor eller kunskap från rikare länder och organisationer till fattigare länder.</td></tr><tr><td>Korruption</td><td>När någon missbrukar sin makt för egen vinning, t.ex. tar mutor. Det gör att länder utvecklas långsammare.</td></tr><tr><td>Jordbruksnäring</td><td>Jordbruk, skogsbruk och fiske: att ta råvaror direkt ur naturen. Den största näringen i låginkomstländer.</td></tr><tr><td>Industrinäring</td><td>Tillverkning av varor i fabriker där råvaror förädlas. Vanlig i medelinkomstländer.</td></tr><tr><td>Tjänstenäring</td><td>Arbeten med tjänster, t.ex. handel, vård, utbildning och IT. Där arbetar de flesta i höginkomstländer.</td></tr><tr><td>Hållbar utveckling</td><td>Utveckling som inte förstör för framtiden. Tre delar: ekologisk (miljön), social (människor) och ekonomisk hållbarhet.</td></tr></tbody></table>",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "grupp": "Inför provet",
+   "ordning": 2
+  },
+  {
+   "rubrik": "Globalisering – lärarens genomgång",
+   "text": "Ordet kommer från **\"globe\"**, jordklotet. Globalisering är ett **utbyte av varor och tjänster globalt**, alltså **handel**.\n\nGlobalisering är en process där **allt mer sker över landsgränser**. Hinder (barriärer) tas bort, så att varor, tjänster, människor, kultur, musik, trender, mode och traditioner sprids över gränser.\n→ **utbyte av idéer**: en idé som utvecklas i ett land kan snabbt spridas över världen.\n→ länderna blir mer **beroende av varandra** och får mer **kontakt** med varandra.\n\n**Exempel:** skorna du har på dig har tillverkats i tre olika länder. Dina skor har alltså påverkat många liv. Vem har gjort dem? Hur ser den personens liv ut? Vilka arbetsvillkor har hen?",
+   "kalla": "Genomgång: Produktion, handel & transporter (intro + globalisering)",
+   "grupp": "Lärarens genomgångar",
+   "ordning": 3
+  },
+  {
+   "rubrik": "KEPS – fyra perspektiv på globalisering",
+   "text": "Med **KEPS** kan man undersöka globaliseringen från fyra håll:\n\n<table><thead><tr><th>Perspektiv</th><th>Handlar om</th></tr></thead><tbody><tr><td><b>K – Kulturellt</b></td><td>Historia, traditioner, mode, idrott, musik. Vad som är \"inne\": <b>vill-ha-faktorn</b>, alltså <b>preferens</b>.</td></tr><tr><td><b>E – Ekonomiskt</b></td><td><b>Handel</b>, <b>import/export</b>, <b>BNP</b>, <b>handelsmönster</b>, <b>frihandel</b> jämfört med <b>handelshinder</b>, t.ex. <b>tull</b>.</td></tr><tr><td><b>P – Politiskt</b></td><td>Politiskt system (hur styrs landet?), demokrati eller diktatur, lagar och <b>infrastruktur</b> (vägar, järnvägar, hamnar, flygplatser, mobilnät, elförsörjning).</td></tr><tr><td><b>S – Socialt</b></td><td>Hur människor lever: förutsättningar och livsvillkor. <b>Know-how</b> och utbildning. <b>HDI</b>. Skillnader mellan män och kvinnor och mellan rika och fattiga.</td></tr></tbody></table>",
+   "kalla": "Genomgång: KEPS globalisering",
+   "grupp": "Lärarens genomgångar",
+   "ordning": 4
+  },
+  {
+   "rubrik": "Exempel: Att köpa ett par skor",
+   "text": "Samma par skor kan ses med KEPS från två håll.\n\n<table><thead><tr><th>Del 1: vi i Sverige som köper</th><th>Del 2: den som tillverkat skorna</th></tr></thead><tbody><tr><td><b>K:</b> Vad anses åtråvärt och coolt? Vill-ha-faktor (preferens).</td><td><b>K:</b> Gemenskap.</td></tr><tr><td><b>E:</b> Vi har olika förutsättningar och gör medvetna val på en <b>marknad</b>.</td><td><b>E:</b> Dagavlönad industriarbetare i ett <b>låginkomstland</b> eller lägre <b>medelinkomstland</b>.</td></tr><tr><td><b>P:</b> Lagar, utsläpp, infrastruktur, politiskt system.</td><td><b>P:</b> Bristfällig demokrati.</td></tr><tr><td><b>S:</b> Beteende och anpassning: köper vi nytt eller second hand? Know-how.</td><td><b>S:</b> Brist på utbildning och dåliga arbetsvillkor.</td></tr></tbody></table>",
+   "kalla": "Genomgång: KEPS globalisering",
+   "grupp": "Lärarens genomgångar",
+   "ordning": 5
+  },
+  {
+   "rubrik": "Analysmodellen – att utveckla resonemang",
+   "text": "Analysmodellen hjälper dig att resonera om en händelse, till exempel produktion, handel, transporter eller globalisering.\n\n**1. Orsaker**: **direkta** och **indirekta**. Exempel på orsaker: globalisering, kolonialism, politiska system, konsumtion, handelsmönster, import/export och specialisering.\n**2. Händelse**: beskriv med **fakta**, **begrepp** och **jämförelser**. Ta upp både **plus och minus**.\n**3. Konsekvenser**: **kortsiktiga** (nu) och **långsiktiga** (om 10 år eller mer).\n**4. Lösningar**\n**5. Anpassning**: **beteende** och **medvetna val**.\n\n**Exempel från genomgången:** vindkraft och kärnkraft. Vad är bra på kort sikt och vad är bra på lång sikt? Fossila bränslen ska fasas ut. Anpassning är ett beteende: när elen blir dyr (inflation) sparar hushållen energi, och 6–7 % energisparande i hushållen motsvarar två kärnkraftverk. Hur hänger det ihop med handel och konsumtion?",
+   "kalla": "Genomgång: Analysmodellen – intro globalisering",
+   "grupp": "Lärarens genomgångar",
+   "ordning": 6
+  },
+  {
+   "rubrik": "Varor, tjänster och konsumtion",
+   "text": "Varje dag använder du **varor** (kläder, mat, mobil) och **tjänster** (bussresan, appar, undervisningen). Att köpa och använda varor och tjänster kallas att **konsumera**. Aldrig tidigare har så mycket producerats och konsumerats som i dag. En stor del av det vi köper i Sverige kommer från andra länder.\n\n• **Vara:** en sak av en eller flera **råvaror**. Den kan tas på, transporteras och lagras.\n• **Tjänst:** ett arbete någon gör åt en kund. Den kan inte lagras eller transporteras.\n\nInnan du kan köpa en sak har den **tillverkats** någonstans i världen, **transporterats** och hamnat i en **butik**.",
+   "kalla": "Boken s. 58–60",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 7
+  },
+  {
+   "rubrik": "Från produktion till konsumtion",
+   "text": "Fyra delar hänger ihop:\n• **Produktion:** företag tillverkar varor och tjänster som människor vill betala för. Staten ser till att samhället har t.ex. vägar, sjukvård och räddningstjänst.\n• **Handel:** när företag och länder köper och säljer till varandra. Handeln kräver **kommunikation**, alltså sätt att skicka information, t.ex. datorer och mobiler.\n• **Transporter:** råvaror och varor måste fraktas med båt, tåg, lastbil eller flyg. Transporter och kommunikation kräver **infrastruktur**: vägar, järnvägar, hamnar, flygplatser och mobilnät.\n• **Hållbara lösningar:** vi använder mer naturresurser än jorden hinner återskapa, och utsläppen påverkar klimatet. Produktion, handel och transporter måste förändras mot en **hållbar utveckling**.",
+   "kalla": "Boken s. 61",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 8
+  },
+  {
+   "rubrik": "Vad behövs för att producera?",
+   "text": "Människor behöver mat, kläder, bostad och utbildning, och samhället behöver vatten, energi och vägar. Därför tjänar företag pengar på **varuproduktion** (t.ex. möbler, bilar) och **tjänsteproduktion** (t.ex. IT-support, resor, utbildning). Produktionen hjälper också länder att utvecklas.\n\nVaror tillverkas i **industrier** (fabriker). Alla industrier behöver:\n• **Råvaror**, t.ex. trä, metall och bomull\n• **Lokaler och maskiner**\n• **Energi**, för att driva maskiner och datorer\n• **Arbetskraft** med **kunskaper**, t.ex. inom teknik, ekonomi och marknadsföring\n• **Kapital**: pengar för att bygga, underhålla och betala löner\n\nTjänster kräver också energi, lokaler, arbetskraft, kunskap och kapital, men inga råvaror på samma sätt.",
+   "kalla": "Boken s. 62–63",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 9
+  },
+  {
+   "rubrik": "Förädlingsprocessen",
+   "text": "I industrin **förädlas** råvaror. De förändras och förbättras i flera steg (**led**) till varor som människor vill köpa. Det kallas **förädlingsprocess**.\n\n**Exempel, från skog till bord:**\nskog (råvara) → avverkning → sågverk (virke) → möbelfabrik (bord) → butik\n\nTjänsteföretag hjälper till på vägen med ekonomi, marknadsföring och hemsidor.\n**Värdet ökar i varje steg:** trädet kostar 400 kr, men bordet säljs för 5 000 kr. Värdeökningen används bland annat för att betala dem som arbetar.",
+   "kalla": "Boken s. 63",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 10
+  },
+  {
+   "rubrik": "Produktion i många länder",
+   "text": "Många varor består av delar (**komponenter**) från många länder. Stora företag med verksamhet i flera länder kallas **multinationella företag**, t.ex. IKEA och AstraZeneca. De tillverkar där det finns rätt kunskap och teknik, eller där det är **billigast**. Därför sker mycket tillverkning, t.ex. av kläder, i **låg- och medelinkomstländer** med låga löner, och varorna säljs sedan i **höginkomstländer**.\n\n**Förenklat:**\n• Låg- och medelinkomstländer: enklare arbete som inte kräver lång utbildning, t.ex. att sy kläder.\n• Höginkomstländer: avancerade varor och tjänster som kräver mycket kunskap. De flesta arbetar med tjänster: handel, ekonomi, utbildning.\n\n<table><thead><tr><th></th><th>Inkomst per invånare och år</th><th>Vad människor arbetar med</th></tr></thead><tbody><tr><th><b>Låginkomstland</b></th><td>under 1 000 $</td><td>De flesta lever av småskaligt jordbruk. Det finns också tillverkningsindustri.</td></tr><tr><th><b>Medelinkomstland</b></th><td>1 000–12 500 $ (låg-medel 1 000–4 000 $, hög-medel 4 000–12 500 $)</td><td>Många arbetar i tillverkningsindustrin eller i stora jordbruk.</td></tr><tr><th><b>Höginkomstland</b></th><td>över 12 500 $</td><td>De flesta arbetar med service, handel och tjänster. Högteknologisk produktion som kräver hög utbildning.</td></tr></tbody></table>\n\n**På kartan:** låginkomstländer finns främst i Afrika söder om Sahara (och t.ex. Afghanistan och Haiti). Medelinkomstländer är t.ex. Latinamerika, Kina, Indien och Ryssland. Höginkomstländer är t.ex. Europa, USA, Kanada, Japan och Australien.",
+   "kalla": "Boken s. 64–65",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 11
+  },
+  {
+   "rubrik": "Lokalisering – var ska industrin ligga?",
+   "text": "Det som avgör var en industri placeras kallas **lokaliseringsfaktorer**. Industrier väljer att ligga nära något av tre saker:\n\n<table><thead><tr><th></th><th>Varför</th><th>Exempel</th></tr></thead><tbody><tr><th><b>Nära råvarorna</b> (råvaruorienterad)</th><td>Råvaran är tung, svår att transportera eller färskvara.</td><td>Sågverk och pappersbruk nära skogen, fiskindustri, vattenkraftverk vid en älv, vindkraft på blåsiga platser.</td></tr><tr><th><b>Nära arbetskraften</b> (arbetskraftsorienterad)</th><td>Industrin behöver en viss sorts arbetskraft: välutbildad eller billig.</td><td>Data- och robotföretag nära universitet i storstäder. Klädindustri i låginkomstländer med billig arbetskraft.</td></tr><tr><th><b>Nära kunderna/marknaden</b> (marknadsorienterad)</th><td>Varan måste snabbt nå kunderna.</td><td>Bagerier (färskt bröd), betongindustri (betongen stelnar). Ligger ofta nära städer.</td></tr></tbody></table>",
+   "kalla": "Boken s. 66–67",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 12
+  },
+  {
+   "rubrik": "Import och export",
+   "text": "Handel uppstår när länder vill köpa och sälja varor och tjänster till varandra. Tack vare handel, datorer och mobiler flödar pengar, varor, tjänster och information allt snabbare mellan länder.\n\n• **Import:** ett land köper från ett annat land. Sverige importerar t.ex. **bananer** från Costa Rica. Vi äter nästan mest bananer i världen, men de kan inte odlas här.\n• **Export:** ett land säljer till andra länder. Costa Rica exporterar bananer. Sverige har mycket skog och en industri som förädlar den, så vi exporterar **papper och trävaror**.",
+   "kalla": "Boken s. 68",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 13
+  },
+  {
+   "rubrik": "Vad handlar vi med och varför?",
+   "text": "Vad ett land handlar med beror på:\n• **Läge och naturresurser:** länder med olja, mineraler eller skog kan sälja råvarorna eller varor gjorda av dem. Länder med fina stränder kan tjäna pengar på **turism**, som är en tjänst.\n• **Utvecklingsnivå:** höginkomstländer har länge satsat på utbildning, forskning och teknik. Med välutbildad arbetskraft och kapital kan de producera och sälja många olika varor och tjänster. Invånarna har höga löner och vill köpa mycket, men inget land kan tillverka allt själv. Därför handlar man.\n\nNär varor och tjänster flyttar mellan länder uppstår **handelsflöden**, t.ex. elektronik från Asien till Europa eller olja från Persiska viken till Kina.",
+   "kalla": "Boken s. 69",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 14
+  },
+  {
+   "rubrik": "Specialisering och handelsmönster – exemplet kakao",
+   "text": "För att tjäna på handel måste ett land sälja något som andra vill köpa, och tjäna pengar på exporten för att kunna betala för importen. Därför **specialiserar** sig länder på det de är bäst på. Det förklarar skillnaderna i **handelsmönster** mellan låg-, medel- och höginkomstländer.\n\n**Förenklat:** låginkomstländer har ofta lägre utbildning och mindre kapital och energi. Därför exporterar de oftare **råvaror** till medel- och höginkomstländer, där råvarorna **förädlas** och kan säljas dyrare.\n\n**Exempel: choklad**\n• **Elfenbenskusten** i Västafrika (medelinkomstland) odlar kakao och står för ungefär **40 %** av världens kakaobönor.\n• **Belgien** (höginkomstland) importerar kakaobönorna och gör exklusiv choklad.\n• De belgiska företagen tjänar mycket mer än odlarna, som bara får en liten del av slutpriset. Arbetet är tungt, lönerna låga och odlarna är beroende av världsmarknadspriset.\n• Handelsmönstret: Västafrika exporterar kakao till Europa, Nordamerika och Asien.\n\n**Komplicerade handelsmönster:** allt fler länder deltar, och multinationella företag står för det mesta av världens export. En bil kan innehålla delar från 40 länder.",
+   "kalla": "Boken s. 70–71",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 15
+  },
+  {
+   "rubrik": "Sverige är beroende av handel",
+   "text": "Sverige är ett litet land med få invånare och kan inte själv tillverka allt vi behöver. Därför är vi **beroende av import och export**.\n• **Vi exporterar** t.ex. fordon, maskiner och pappersmassa, och tjänster som rådgivning, marknadsföring och teknisk service.\n• **Vi importerar** t.ex. livsmedel, kläder och elektronik.\n• Ungefär **60 %** av varorna på den svenska marknaden och ungefär **40 %** av livsmedlen kommer från andra länder.\n\n**År 2020:** export 1 428 miljarder kr, import 1 374 miljarder kr. Sverige sålde alltså mer än vi köpte, en positiv **handelsbalans**.\n\n<table><thead><tr><th></th><th>Export</th><th>Import</th></tr></thead><tbody><tr><th>Maskiner, transportmedel</th><td>40,5 %</td><td>38,4 %</td></tr><tr><th>Bearbetade varor</th><td>16,8 %</td><td>13,5 %</td></tr><tr><th>Kemiska produkter</th><td>13,5 %</td><td>11,2 %</td></tr><tr><th>Bränslen, el</th><td>6,8 %</td><td>10,5 %</td></tr><tr><th>Råvaror (utom bränslen)</th><td>6,6 %</td><td>2,8 %</td></tr><tr><th>Livsmedel, djur, drycker</th><td>6,2 %</td><td>10,4 %</td></tr></tbody></table>",
+   "kalla": "Boken s. 72",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 16
+  },
+  {
+   "rubrik": "Mönster mellan export och BNP",
+   "text": "**BNP per person** är ett mått på ett lands ekonomiska utveckling. Jämför vad länder exporterar med hur hög BNP de har:\n\n<table><thead><tr><th></th><th>Exporterar bl.a.</th><th>BNP/person 2019 ($)</th></tr></thead><tbody><tr><th>USA</th><td>Fordon, flygplan, maskiner, fossila bränslen, livsmedel</td><td>65 298</td></tr><tr><th>Sverige</th><td>Fordon, maskiner, läkemedel, papper, trävaror, järn och stål</td><td>51 615</td></tr><tr><th>Belgien</th><td>Fordon, maskiner, choklad, läkemedel, medicinsk utrustning</td><td>46 421</td></tr><tr><th>Förenade Arabemiraten</th><td>Fossila bränslen, kaffe, kakao, fisk, dadlar</td><td>43 103</td></tr><tr><th>Ryssland</th><td>Fossila bränslen, trävaror, järn och stål</td><td>11 585</td></tr><tr><th>Elfenbenskusten</th><td>Fossila bränslen, gummi, trävaror, kaffe, bomull, kakao</td><td>2 276</td></tr><tr><th>Indien</th><td>Fordon, läkemedel, järn och stål, kläder</td><td>2 100</td></tr><tr><th>Haiti</th><td>Kläder, skor, kakao, frukt, kaffe</td><td>1 273</td></tr><tr><th>Kongo Kinshasa</th><td>Ädelstenar, guld, koppar, kobolt, råolja, kakao</td><td>581</td></tr></tbody></table>\n\n**Mönstret:** länder med **hög BNP** exporterar mest **förädlade varor** (fordon, maskiner, läkemedel). Länder med **låg BNP** exporterar mest **råvaror** (metaller, kaffe, kakao).\n**Undantag:** Förenade Arabemiraten har hög BNP fast de säljer råvaror, eftersom **olja** är mycket värdefull.",
+   "kalla": "Boken s. 73",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 17
+  },
+  {
+   "rubrik": "Världshandeln ökar",
+   "text": "De senaste 50 åren har världshandeln ökat kraftigt. Sedan 1950 har handeln med jordbruksprodukter femdubblats och handeln med olja åttadubblats, och handeln med tillverkade varor är 500 gånger större. Ökningen tog fart efter 1950.\n\n**Fyra orsaker:**\n1. **Ekonomisk utveckling:** fler länder och människor får bättre ekonomi och kan köpa mer.\n2. **Effektivare transporter:** båt, tåg, lastbil och flyg har blivit billigare och snabbare.\n3. **Teknik och kommunikation:** digital teknik och IT gör det lätt att nå företag, kunder och myndigheter.\n4. **Frihandel:** färre tullar och handelshinder.",
+   "kalla": "Boken s. 74–75",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 18
+  },
+  {
+   "rubrik": "Frihandel, tullar och protektionism",
+   "text": "För att skydda sin egen produktion kan ett land införa **handelshinder**:\n• **Tull:** en avgift för att föra in en vara. Exempel: skor från Kina för 1 000 kr + 200 kr i tull = 1 200 kr.\n• **Importkvot:** bara en viss mängd av en vara får importeras.\n\nHöga tullar och importkvoter kallas **protektionism** (protekt = skydda) och leder till **mindre handel**.\n\n**Frihandel** är motsatsen: handel **utan tullar** och handelshinder. Det ökar handeln, men kan **slå ut** produktion. Om Sverige köpte nästan allt kött och all mjölk utomlands skulle svenska bönder bli arbetslösa, Sverige skulle få svårare att försörja sig självt, och hagar och ängar skulle växa igen.",
+   "kalla": "Boken s. 75",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 19
+  },
+  {
+   "rubrik": "Frihandelsområden och EU",
+   "text": "Allt fler länder har bildat **frihandelsområden**, där de tar bort tullar på vissa varor mellan varandra. Exempel:\n• **USMCA:** USA, Mexiko och Kanada\n• **MERCOSUR:** de flesta av Sydamerikas länder\n• I Afrika är målet att alla 55 länder ska bilda ett frihandelsområde.\n\n**EU** är en **tullunion**:\n• En **gemensam marknad**: varor och tjänster säljs fritt mellan länderna, utan tullar.\n• **Gemensamma tullar** mot länder utanför. Till exempel skyddas EU:s jordbruk med tullar på jordbruksvaror från andra länder.\n\nEU är **världens största frihandelsområde** och står för en stor del av världshandeln. Därefter kommer USA och Kina. Sydamerika och Afrika står för en mindre del.",
+   "kalla": "Boken s. 76",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 20
+  },
+  {
+   "rubrik": "Globalisering knyter samman världen",
+   "text": "Världshandeln och utbytet av idéer och information gör att världens länder blir allt mer **sammanlänkade**. Det kallas **globalisering**. Det har blivit möjligt tack vare **tekniska framsteg** inom transporter, kommunikation och digitala medier.\n\n**Informationstekniken (IT)** är ett av 1900-talets största framsteg. För hundra år sedan tog ett brev till USA flera veckor, men i dag tar ett sms eller mejl en sekund. Satelliter, optiska kablar och datorer skickar information över hela världen via internet. Därför kan vi arbeta hemifrån, handla och betala på nätet, och företag kan lättare producera och sälja över hela världen. Mobiltelefoner har förändrat livet för människor även i t.ex. Amazonas regnskog.",
+   "kalla": "Boken s. 76–77",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 21
+  },
+  {
+   "rubrik": "Globala handels- och transportmönster",
+   "text": "De största handelsflödena går mellan **Nordamerika, Europa och Östasien**:\n• över **Atlanten** mellan Nordamerika och Europa\n• från Europa genom **Suezkanalen** och Indiska oceanen till **Singapore** och Östasien\n• över **Stilla havet** mellan Östasien och Nordamerika\n\n**Stora handelsnav:** Rotterdam, Shanghai och Singapore.\n**Viktiga kanaler:** Panamakanalen och Suezkanalen.\n**Stora industriområden:** östra och västra USA, Nordvästeuropa, Kinas östkust, Japan och Sydkorea.\n**Mindre delaktiga i världshandeln:** stora delar av Afrika och Sydamerika, där handelsvägarna är smalare.",
+   "kalla": "Boken s. 78–79",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 22
+  },
+  {
+   "rubrik": "Transporter och infrastruktur",
+   "text": "Varor måste nå rätt plats i rätt tid. Det kräver effektiva **transportsystem** och kommunikation.\n\n**Vi har kommit närmare varandra.** Fram till 1850-talet reste man med häst och vagn eller segelfartyg. Det tog flera dagar från Stockholm till Göteborg och månader att frakta varor från Kina. I dag tar snabbtåget under tre timmar, och billiga flyg gör att Europas huvudstäder bara ligger några timmar bort. Det har ändrat hur vi arbetar, semestrar, handlar och ser på världen.\n\n**Infrastruktur** är vägar, järnvägar, hamnar, flygplatser och mobilnät.\n• **Höginkomstländer** som Sverige har haft kapital och kunskap att bygga en bra infrastruktur.\n• Många **låginkomstländer** har sämre vägar och järnvägar. Det gör det svårt att starta industrier, eftersom råvaror och varor inte kan fraktas. Det är en orsak till att de har färre industrier.\n• Men mobilnät och internet byggs ut snabbt även där.",
+   "kalla": "Boken s. 80–81",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 23
+  },
+  {
+   "rubrik": "Fyra sätt att transportera varor",
+   "text": "<table><thead><tr><th></th><th>Fördelar</th><th>Nackdelar</th><th>Passar för</th></tr></thead><tbody><tr><th><b>Sjöfart (fartyg)</b></th><td>Billigt, särskilt långa sträckor. Haven förbinder världsdelarna. Ungefär <b>90 %</b> av världshandeln går med fartyg.</td><td>Långsamt. Varorna måste lastas om i hamnen. Fartyg drivs med olja och släpper ut koldioxid, sot och partiklar.</td><td>Tunga varor långt: råolja, spannmål, järnmalm, kol. Även containrar med elektronik, bilar och kläder.</td></tr><tr><th><b>Järnväg (tåg)</b></th><td>Energisnålt och miljövänligt med förnybar el. Tar tung last, ganska snabbt.</td><td>Når främst större städer, så varor måste lastas om till lastbil. Mindre flexibelt. Saknas i stora delar av världen.</td><td>Tunga varor långa sträckor över land, t.ex. stål och järnmalm.</td></tr><tr><th><b>Väg (lastbil)</b></th><td>Når överallt där det finns vägar. Flexibelt: lätt att ändra när och vart.</td><td>Dyrare än tåg och båt, mindre last. Utsläpp, buller, trängsel och luftföroreningar.</td><td>Lättare varor kortare sträckor, sista biten till butiken, t.ex. frukt och grönsaker.</td></tr><tr><th><b>Flyg</b></th><td><b>Snabbast</b> långa sträckor.</td><td><b>Dyrast</b>. Kan inte ta tunga, stora varor. Stora utsläpp, särskilt på hög höjd. Omlastning.</td><td>Dyra och ömtåliga varor: färsk exotisk frukt, snittblommor, elektronik. Bara cirka 1 % av världshandeln räknat i vikt.</td></tr></tbody></table>\n\n**Kanalerna:** **Panamakanalen** binder ihop Atlanten och Stilla havet, så fartygen slipper åka runt Sydamerika. **Suezkanalen** binder ihop Medelhavet och Röda havet, så fartygen mellan Europa och Asien slipper åka runt Afrika.\n**Järnvägen** byggdes ut på 1800-talet och var viktig för den industriella revolutionen. **Flyget** byggdes ut på 1950-talet och har ökat mest de senaste 30 åren, eftersom biljetterna blivit billigare.",
+   "kalla": "Boken s. 82–85",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 24
+  },
+  {
+   "rubrik": "Hållbar utveckling och rättvis handel",
+   "text": "**Hållbar utveckling** har tre delar:\n• **Ekologisk:** värna miljön\n• **Social:** människor ska kunna försörja sig och leva trygga liv\n• **Ekonomisk:** ekonomin ska växa utan att förstöra miljön eller utnyttja människor\n\nDetta är grunden för FN:s **Agenda 2030**. Länder, företag, organisationer och konsumenter måste samarbeta.\n\n**Problem:** industrier kan släppa ut gifter i luft, mark och vatten. De använder mycket energi, vilket ger koldioxid och förstärker växthuseffekten.\n**Lösningar:** använd resurser effektivare, med rena och miljövänliga tekniker och utan giftiga utsläpp.\n\n**Hållbar konsumtion:** för att nå klimatmålen får varje person släppa ut högst **2 ton** växthusgaser per år. En svensk släpper i dag ut ungefär **fyra gånger så mycket**. Vi behöver köpa varor med mindre klimatpåverkan och **minska konsumtionen**. Länder kan stifta lagar och göra överenskommelser, och konsumenternas val påverkar.\n\n**Rättvis handel (Fairtrade):** arbetare i länder med låga löner ska få rättvisa villkor och en lön de kan leva på. Inget barnarbete, och miljöhänsyn. Exempel: Zahida i Pakistan som syr Fairtrade-fotbollar.",
+   "kalla": "Boken s. 86–87",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 25
+  },
+  {
+   "rubrik": "Hållbara transporter",
+   "text": "De flesta fordon går på **fossila bränslen**. Världens transporter står för ungefär **15 %** av utsläppen. Sverige har en **klimatlag**: inga nettoutsläpp av växthusgaser senast **2045**. Då måste trafikens utsläpp minska med **70 %** mellan 2010 och 2030, alltså ungefär 10 % per år.\n\n**Lösningar:**\n• **Förnybara drivmedel:** biogas, etanol, biodiesel, och el från förnybara källor. Staten kan bygga laddstationer och ge bidrag.\n• **Effektivare transporter:** åk tåg, cykla eller gå i stället för bil. Flytta gods från lastbil till järnväg. Köp **lokalt producerat**.\n• **Logistik:** att varan är på rätt plats vid rätt tid. Datorer, GPS och digitala kartor minskar onödiga transporter.\n• **Ny teknik:** t.ex. **Oceanbird**, lastfartyg med segel som kan minska utsläppen med 90 %.\n• **Planera infrastrukturen** så att kollektivtrafik, cykel, järnväg och sjöfart gynnas.",
+   "kalla": "Boken s. 88–89",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 26
+  },
+  {
+   "rubrik": "Sammanfattning av kapitlet",
+   "text": "• Vi behöver **varor** och **tjänster**. I **industrier** **förädlas** råvaror i flera steg till varor. Produktionen kräver också energi, arbetskraft och kapital, och sker ofta i många länder.\n• **Handel** uppstår när länder köper (**import**) och säljer (**export**). Handeln bildar **handelsmönster**, t.ex. mellan Europa, Asien och Nordamerika.\n• Världshandeln **ökar**, tack vare bättre ekonomi, effektivare transporter och teknik, samarbete och **frihandel**.\n• Handel kräver **infrastruktur** och **transportsystem**. Det mesta går med **fartyg**. **Tåg** är miljövänligt för tunga varor, **lastbilar** når överallt och **flyg** är snabbt men dyrt.\n• Produktion, handel och transporter påverkar klimatet. Hållbara transporter kräver t.ex. el, vätgas eller biobränsle i stället för fossila bränslen.\n\n**Sambandsord att använda när du resonerar:** till exempel, därför att, på grund av, vilket innebär, jämfört med, detta beror på.",
+   "kalla": "Boken s. 90–91",
+   "grupp": "Boken: Produktion, handel och transporter",
+   "ordning": 27
+  }
+ ],
+ "fragor": [
+  {
+   "fraga": "Vad betyder **varor**?",
+   "svar": "Saker som är tillverkade av en eller flera råvaror. Man kan ta på dem, lagra och transportera dem, t.ex. en mobil eller en tröja.",
+   "svar_kort": "Saker som är tillverkade av en eller flera råvaror.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **tjänster**?",
+   "svar": "Ett arbete som någon utför åt en kund, t.ex. frisör, utbildning, sjukvård eller IT. Kan inte lagras eller transporteras.",
+   "svar_kort": "Ett arbete som någon utför åt en kund, t.ex.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **produktion**?",
+   "svar": "Att tillverka varor eller utföra tjänster.",
+   "svar_kort": "Att tillverka varor eller utföra tjänster.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **konsumtion**?",
+   "svar": "Att köpa eller använda en vara eller tjänst.",
+   "svar_kort": "Att köpa eller använda en vara eller tjänst.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **råvaror**?",
+   "svar": "Material som används för att tillverka varor, t.ex. trä, bomull, metaller och olja.",
+   "svar_kort": "Material som används för att tillverka varor, t.ex.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:7"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **förädling**?",
+   "svar": "När en råvara förändras och förbättras i flera steg till en vara. Värdet ökar i varje steg, t.ex. träd → virke → bord.",
+   "svar_kort": "När en råvara förändras och förbättras i flera steg till en vara.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **arbetskraft**?",
+   "svar": "Människorna som arbetar i produktionen.",
+   "svar_kort": "Människorna som arbetar i produktionen.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **löner**?",
+   "svar": "Betalningen som de anställda får för sitt arbete. Låga löner gör produktionen billigare, därför flyttar viss tillverkning till låginkomstländer.",
+   "svar_kort": "Betalningen som de anställda får för sitt arbete.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **kostnader**?",
+   "svar": "Det som produktionen kostar: råvaror, energi, löner, lokaler, maskiner och transporter. Företag vill hålla kostnaderna låga.",
+   "svar_kort": "Det som produktionen kostar: råvaror, energi, löner, lokaler, maskiner och transporter.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **teknik**?",
+   "svar": "Maskiner, datorer och kunskap som gör produktion, transporter och kommunikation effektivare.",
+   "svar_kort": "Maskiner, datorer och kunskap som gör produktion, transporter och kommunikation effektivare.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **multinationella företag**?",
+   "svar": "Stora företag med tillverkning och verksamhet i flera länder, t.ex. IKEA och AstraZeneca.",
+   "svar_kort": "Stora företag med tillverkning och verksamhet i flera länder, t.ex.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **handel**?",
+   "svar": "När länder och företag köper och säljer varor och tjänster till varandra.",
+   "svar_kort": "När länder och företag köper och säljer varor och tjänster till varandra.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **import**?",
+   "svar": "När ett land köper varor eller tjänster från ett annat land.",
+   "svar_kort": "När ett land köper varor eller tjänster från ett annat land.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **export**?",
+   "svar": "När ett land säljer varor eller tjänster till ett annat land.",
+   "svar_kort": "När ett land säljer varor eller tjänster till ett annat land.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **handelsbalans**?",
+   "svar": "Skillnaden mellan värdet av ett lands export och import. Exporterar landet mer än det importerar är handelsbalansen positiv (överskott).",
+   "svar_kort": "Skillnaden mellan värdet av ett lands export och import.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **handelsmönster**?",
+   "svar": "Hur handeln går mellan länder och regioner: vem som säljer vad till vem, t.ex. att Västafrika säljer kakao till Europa.",
+   "svar_kort": "Hur handeln går mellan länder och regioner: vem som säljer vad till vem, t.ex.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **specialisering**?",
+   "svar": "När ett land satsar på att producera och exportera det som det är bäst på.",
+   "svar_kort": "När ett land satsar på att producera och exportera det som det är bäst på.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **tull**?",
+   "svar": "En avgift som måste betalas för att föra in en vara i ett land. Ett handelshinder som skyddar landets egen produktion.",
+   "svar_kort": "En avgift som måste betalas för att föra in en vara i ett land.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **frihandel**?",
+   "svar": "Handel mellan länder utan tullar och andra handelshinder.",
+   "svar_kort": "Handel mellan länder utan tullar och andra handelshinder.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **EU**?",
+   "svar": "Europeiska unionen: ett samarbete mellan europeiska länder. En tullunion med gemensam marknad utan tullar mellan länderna och gemensamma tullar mot andra.",
+   "svar_kort": "Europeiska unionen: ett samarbete mellan europeiska länder.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **globalisering**?",
+   "svar": "När allt mer sker över landsgränser: varor, tjänster, människor, idéer och kultur sprids. Länderna blir mer beroende av och har mer kontakt med varandra.",
+   "svar_kort": "När allt mer sker över landsgränser: varor, tjänster, människor, idéer och kultur sprids.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **kommunikation**?",
+   "svar": "Att skicka information, t.ex. med datorer, mobiler och internet. Behövs för att handel och produktion ska fungera.",
+   "svar_kort": "Att skicka information, t.ex.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **transport**?",
+   "svar": "Att frakta varor och människor, t.ex. med båt, tåg, lastbil eller flyg.",
+   "svar_kort": "Att frakta varor och människor, t.ex.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **infrastruktur**?",
+   "svar": "Det som behövs för transporter och kommunikation: vägar, järnvägar, hamnar, flygplatser, mobilnät och elförsörjning.",
+   "svar_kort": "Det som behövs för transporter och kommunikation: vägar, järnvägar, hamnar, flygplatser, mobilnät och elförsörjning.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **ekonomisk utveckling**?",
+   "svar": "När ett lands ekonomi växer så att människor får det bättre och har råd att köpa mer.",
+   "svar_kort": "När ett lands ekonomi växer så att människor får det bättre och har råd att köpa mer.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **BNP/invånare**?",
+   "svar": "Bruttonationalprodukt per invånare: värdet av allt ett land producerar under ett år delat med antalet invånare. Ett mått på hur rikt landet är.",
+   "svar_kort": "Bruttonationalprodukt per invånare: värdet av allt ett land producerar under ett år delat med antalet invånare.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **höginkomstland**?",
+   "svar": "Land där invånarna i genomsnitt tjänar mer än 12 500 US-dollar per år. De flesta arbetar med tjänster. Exempel: Sverige, USA.",
+   "svar_kort": "Land där invånarna i genomsnitt tjänar mer än 12 500 US-dollar per år.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **medelinkomstland**?",
+   "svar": "Land med en genomsnittlig inkomst på 1 000–12 500 US-dollar per år. Många arbetar i industrin eller i stora jordbruk. Exempel: Kina, Indien.",
+   "svar_kort": "Land med en genomsnittlig inkomst på 1 000–12 500 US-dollar per år.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **låginkomstland**?",
+   "svar": "Land där invånarna i genomsnitt tjänar under 1 000 US-dollar per år. De flesta lever av småskaligt jordbruk.",
+   "svar_kort": "Land där invånarna i genomsnitt tjänar under 1 000 US-dollar per år.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **HDI**?",
+   "svar": "Human Development Index: ett mått på hur bra människor lever. Det bygger på livslängd, utbildning och inkomst.",
+   "svar_kort": "Human Development Index: ett mått på hur bra människor lever.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **bistånd**?",
+   "svar": "Hjälp i form av pengar, varor eller kunskap från rikare länder och organisationer till fattigare länder.",
+   "svar_kort": "Hjälp i form av pengar, varor eller kunskap från rikare länder och organisationer till fattigare länder.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:8",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **korruption**?",
+   "svar": "När någon missbrukar sin makt för egen vinning, t.ex. tar mutor. Det gör att länder utvecklas långsammare.",
+   "svar_kort": "När någon missbrukar sin makt för egen vinning, t.ex.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **jordbruksnäring**?",
+   "svar": "Jordbruk, skogsbruk och fiske: att ta råvaror direkt ur naturen. Den största näringen i låginkomstländer.",
+   "svar_kort": "Jordbruk, skogsbruk och fiske: att ta råvaror direkt ur naturen.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **industrinäring**?",
+   "svar": "Tillverkning av varor i fabriker där råvaror förädlas. Vanlig i medelinkomstländer.",
+   "svar_kort": "Tillverkning av varor i fabriker där råvaror förädlas.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **tjänstenäring**?",
+   "svar": "Arbeten med tjänster, t.ex. handel, vård, utbildning och IT. Där arbetar de flesta i höginkomstländer.",
+   "svar_kort": "Arbeten med tjänster, t.ex.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **hållbar utveckling**?",
+   "svar": "Utveckling som inte förstör för framtiden. Tre delar: ekologisk (miljön), social (människor) och ekonomisk hållbarhet.",
+   "svar_kort": "Utveckling som inte förstör för framtiden.",
+   "niva": "E",
+   "tema": "Begrepp",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Bokens s. 58–91 och lärarens begreppslista",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad är skillnaden mellan en **vara** och en **tjänst**? Ge exempel.",
+   "svar": "En **vara** är en sak tillverkad av råvaror. Den går att ta på, lagra och transportera, t.ex. en mobil eller en tröja.\nEn **tjänst** är ett arbete någon gör åt en kund. Den kan inte lagras eller transporteras, t.ex. en klippning, undervisning eller en bussresa.",
+   "svar_kort": "Vara = sak (tröja). Tjänst = arbete (frisör).",
+   "niva": "E",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 58–60",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Varor, tjänster och konsumtion"
+   ]
+  },
+  {
+   "fraga": "Vad behövs för att producera en vara i en industri?",
+   "svar": "• **Råvaror**\n• **Lokaler och maskiner**\n• **Energi**\n• **Arbetskraft** med kunskaper\n• **Kapital** (pengar för att bygga och betala löner)",
+   "svar_kort": "Råvaror, maskiner, energi, arbetskraft, kapital.",
+   "niva": "E",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 62–63",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Vad behövs för att producera?"
+   ]
+  },
+  {
+   "fraga": "Förklara vad **kapital** är och varför det behövs i produktionen.",
+   "svar": "Kapital är **pengar** som behövs för att bygga fabriker, köpa maskiner, sköta underhållet och betala **löner** till de anställda. Utan kapital kan man inte starta eller utveckla en produktion.",
+   "svar_kort": "Pengar för byggnader, maskiner och löner.",
+   "niva": "C",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 62–63",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Vad behövs för att producera?"
+   ]
+  },
+  {
+   "fraga": "Vad är skillnaden mellan **varuproduktion** och **tjänsteproduktion**?",
+   "svar": "**Varuproduktion:** tillverkning av saker, t.ex. möbler, kläder och bilar.\n**Tjänsteproduktion:** produktion av tjänster, t.ex. IT-support, resor, turism och utbildning.",
+   "svar_kort": "Saker / tjänster (t.ex. turism).",
+   "niva": "E",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 62–63",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Vad behövs för att producera?"
+   ]
+  },
+  {
+   "fraga": "Beskriv förädlingsprocessen från skog till bord.",
+   "svar": "1. Skogen (**råvaran**) avverkas.\n2. Stockarna fraktas till ett **sågverk** och blir virke.\n3. En **möbelfabrik** gör ett bord av virket.\n4. Bordet säljs i en **butik**.\n**Värdet ökar i varje steg:** trädet kostar 400 kr och bordet 5 000 kr.",
+   "svar_kort": "Skog → sågverk → möbelfabrik → butik. Värdet ökar varje steg.",
+   "niva": "C",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 63",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:7"
+   ],
+   "material": [
+    "Förädlingsprocessen"
+   ]
+  },
+  {
+   "fraga": "Varför är förädling viktig för ett lands ekonomi?",
+   "svar": "Råvaran blir **mer värd** för varje steg i förädlingen. Den som förädlar tjänar mer pengar och kan betala löner. Ett land som säljer **förädlade varor** tjänar därför mer än ett land som bara säljer råvaror.",
+   "svar_kort": "Värdet ökar. Förädlade varor ger mer pengar än råvaror.",
+   "niva": "C",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 63",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Förädlingsprocessen",
+    "Specialisering och handelsmönster – exemplet kakao"
+   ]
+  },
+  {
+   "fraga": "Vad är ett **multinationellt företag**? Ge ett exempel.",
+   "svar": "Ett stort företag som har tillverkning och verksamhet i **flera länder**, t.ex. **IKEA** eller **AstraZeneca**.",
+   "svar_kort": "Företag i många länder, t.ex. IKEA.",
+   "niva": "E",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 64–65",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Produktion i många länder"
+   ]
+  },
+  {
+   "fraga": "Varför tillverkas de flesta kläder i låg- och medelinkomstländer?",
+   "svar": "Där är **lönerna låga**, så det blir **billigare** att producera. Att sy kläder kräver ingen lång utbildning. Företagen kan sedan sälja kläderna billigare i höginkomstländer. I Sverige skulle tillverkningen bli mycket dyrare.",
+   "svar_kort": "Låga löner gör produktionen billig.",
+   "niva": "C",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 64–65",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Produktion i många länder"
+   ]
+  },
+  {
+   "fraga": "Vilken skillnad i produktion finns mellan låg-/medelinkomstländer och höginkomstländer?",
+   "svar": "**Låg- och medelinkomstländer:** ofta enklare arbete som kräver lite utbildning, t.ex. att sy kläder, och mycket jordbruk.\n**Höginkomstländer:** avancerade varor och tjänster som kräver mycket kunskap och teknik. De flesta arbetar med **tjänster**.",
+   "svar_kort": "Enkel tillverkning och jordbruk / avancerad teknik och tjänster.",
+   "niva": "C",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 64–65",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Produktion i många länder"
+   ]
+  },
+  {
+   "fraga": "Vad skiljer låg-, medel- och höginkomstländer åt i inkomst?",
+   "svar": "Inkomst per invånare och år:\n• **Låginkomstland:** under 1 000 US-dollar\n• **Medelinkomstland:** 1 000–12 500 US-dollar\n• **Höginkomstland:** över 12 500 US-dollar",
+   "svar_kort": "<1 000 $, 1 000–12 500 $, >12 500 $.",
+   "niva": "E",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 64–65",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Produktion i många länder"
+   ]
+  },
+  {
+   "fraga": "Var i världen finns de flesta låginkomstländerna?",
+   "svar": "I **Afrika söder om Sahara**. Det finns också några i Asien, t.ex. Afghanistan, och i Amerika, t.ex. Haiti.",
+   "svar_kort": "Afrika söder om Sahara.",
+   "niva": "E",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 64–65",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:5",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Produktion i många länder"
+   ]
+  },
+  {
+   "fraga": "Vad arbetar de flesta med i låg-, medel- och höginkomstländer? Koppla till näringarna.",
+   "svar": "• **Låginkomstland:** småskaligt jordbruk, alltså **jordbruksnäring**.\n• **Medelinkomstland:** tillverkning i fabriker och stora jordbruk, alltså **industrinäring**.\n• **Höginkomstland:** service, handel och tjänster, alltså **tjänstenäring**.",
+   "svar_kort": "Jordbruk / industri / tjänster.",
+   "niva": "C",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 64–65",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Produktion i många länder",
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad är **lokaliseringsfaktorer**?",
+   "svar": "Det som avgör **var** en industri placeras. Industrin kan vilja ligga nära **råvarorna**, **arbetskraften** eller **kunderna/marknaden**.",
+   "svar_kort": "Det som avgör var industrin ligger.",
+   "niva": "E",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 66–67",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:11"
+   ],
+   "material": [
+    "Lokalisering – var ska industrin ligga?"
+   ]
+  },
+  {
+   "fraga": "Varför ligger sågverk och pappersbruk ofta nära skogen?",
+   "svar": "De är **råvaruorienterade**. Trä är **tungt och besvärligt** att frakta långt, så det är billigare att förädla det nära skogen.",
+   "svar_kort": "Råvaran är tung att frakta.",
+   "niva": "C",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 66–67",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:11"
+   ],
+   "material": [
+    "Lokalisering – var ska industrin ligga?"
+   ]
+  },
+  {
+   "fraga": "Varför ligger bagerier och betongfabriker nära städer?",
+   "svar": "De är **marknadsorienterade**. Varan måste **snabbt** nå kunderna: brödet ska vara färskt och betongen får inte stelna. Kunderna finns i städerna.",
+   "svar_kort": "Varan måste snabbt nå kunderna.",
+   "niva": "C",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 66–67",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:11"
+   ],
+   "material": [
+    "Lokalisering – var ska industrin ligga?"
+   ]
+  },
+  {
+   "fraga": "Varför ligger IT- och robotföretag ofta i storstäder nära universitet?",
+   "svar": "De är **arbetskraftsorienterade**. De behöver **välutbildad arbetskraft**, och den finns i storstäder med universitet och högskolor.",
+   "svar_kort": "Behöver välutbildad arbetskraft.",
+   "niva": "C",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 66–67",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:11"
+   ],
+   "material": [
+    "Lokalisering – var ska industrin ligga?"
+   ]
+  },
+  {
+   "fraga": "Var skulle du placera ett stålverk, ett vattenkraftverk, en vindkraftspark och ett spelföretag? Motivera.",
+   "svar": "• **Stålverk:** nära råvaran (järnmalm) och gärna vid järnväg eller hamn, eftersom råvaran och stålet är tunga.\n• **Vattenkraftverk:** vid en **älv** med fallhöjd, eftersom det måste ligga vid råvaran.\n• **Vindkraftspark:** på en **blåsig** plats, t.ex. vid kusten, till havs eller på berg.\n• **Spelföretag:** i en **storstad** nära universitet, där den utbildade arbetskraften finns.",
+   "svar_kort": "Stålverk vid råvara/järnväg, vattenkraft vid älv, vindkraft där det blåser, spelföretag i storstad.",
+   "niva": "A",
+   "tema": "Produktion",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 66–67",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:7",
+    "GRGRGEO01::7-9:11"
+   ],
+   "material": [
+    "Lokalisering – var ska industrin ligga?"
+   ]
+  },
+  {
+   "fraga": "Vad är **import** och **export**? Ge exempel från Sverige.",
+   "svar": "**Import:** ett land köper från ett annat land. Sverige importerar t.ex. **bananer** från Costa Rica.\n**Export:** ett land säljer till andra länder. Sverige exporterar t.ex. **papper, trävaror, fordon och maskiner**.",
+   "svar_kort": "Import = köpa (bananer). Export = sälja (papper, bilar).",
+   "niva": "E",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 68",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Import och export"
+   ]
+  },
+  {
+   "fraga": "Varför importerar Sverige bananer?",
+   "svar": "Det går inte att odla bananer i Sveriges **klimat**. Costa Rica har ett klimat som passar bananodling, så vi köper bananer därifrån.",
+   "svar_kort": "Klimatet passar inte – de odlas i t.ex. Costa Rica.",
+   "niva": "E",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 68",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Import och export"
+   ]
+  },
+  {
+   "fraga": "Vad avgör vad ett land exporterar?",
+   "svar": "• **Naturresurser och läge:** t.ex. olja, mineraler, skog eller stränder för turism.\n• **Utvecklingsnivå:** utbildning, teknik och kapital gör att man kan tillverka avancerade varor.\n• **Specialisering:** landet säljer det det är bäst på.",
+   "svar_kort": "Naturresurser, utvecklingsnivå och specialisering.",
+   "niva": "C",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 69",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:7",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Vad handlar vi med och varför?"
+   ]
+  },
+  {
+   "fraga": "Varför handlar länder med varandra?",
+   "svar": "Inget land kan tillverka **allt** som invånarna vill ha. Länder har olika naturresurser, klimat och kunskaper. Genom att **specialisera sig** och sälja det de är bäst på kan de köpa det de saknar.",
+   "svar_kort": "Inget land kan göra allt själv. Man säljer det man är bäst på.",
+   "niva": "C",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 69",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Vad handlar vi med och varför?",
+    "Specialisering och handelsmönster – exemplet kakao"
+   ]
+  },
+  {
+   "fraga": "Vad är ett **handelsflöde**? Ge exempel.",
+   "svar": "När varor och tjänster flyttar mellan länder. Exempel: elektronik från **Asien till Europa**, eller olja från **Persiska viken till Kina**.",
+   "svar_kort": "Varor som flyttar mellan länder, t.ex. elektronik Asien → Europa.",
+   "niva": "E",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 69",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Vad handlar vi med och varför?"
+   ]
+  },
+  {
+   "fraga": "Vad betyder det att ett land **specialiserar** sig?",
+   "svar": "Att landet satsar på att producera och exportera det som det är **bäst på** jämfört med andra länder. Med pengarna från exporten kan det betala för importen.",
+   "svar_kort": "Satsar på det man är bäst på.",
+   "niva": "E",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 70–71",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Specialisering och handelsmönster – exemplet kakao"
+   ]
+  },
+  {
+   "fraga": "Varför exporterar låginkomstländer oftare råvaror än förädlade varor?",
+   "svar": "De har ofta **lägre utbildningsnivå** och sämre tillgång till **kapital och energi**. Därför säljs råvarorna till medel- och höginkomstländer, där de förädlas och kan säljas för ett högre pris.",
+   "svar_kort": "Saknar utbildning, kapital och energi för att förädla.",
+   "niva": "C",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 70–71",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Specialisering och handelsmönster – exemplet kakao"
+   ]
+  },
+  {
+   "fraga": "Förklara handelsmönstret för kakao och choklad. Vem tjänar mest?",
+   "svar": "**Elfenbenskusten** i Västafrika odlar ungefär **40 %** av världens kakao och exporterar bönorna. **Belgien** importerar dem och förädlar dem till exklusiv choklad.\nDe belgiska chokladföretagen tjänar **mest**. Odlarna får bara en liten del av slutpriset, har låga löner och är beroende av världsmarknadspriset.",
+   "svar_kort": "Elfenbenskusten odlar, Belgien förädlar. Belgien tjänar mest.",
+   "niva": "C",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 70–71",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Specialisering och handelsmönster – exemplet kakao"
+   ]
+  },
+  {
+   "fraga": "Varför har handelsmönstren blivit mer komplicerade?",
+   "svar": "• Allt **fler länder** deltar i världshandeln.\n• **Multinationella företag** har produktion i många länder och står för det mesta av exporten.\n• Varor består av **delar från många länder**. En bil kan ha delar från 40 länder.\nDärför är det svårt att säga var en vara egentligen är gjord.",
+   "svar_kort": "Fler länder, multinationella företag, delar från många länder.",
+   "niva": "A",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 70–71",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Specialisering och handelsmönster – exemplet kakao",
+    "Produktion i många länder"
+   ]
+  },
+  {
+   "fraga": "Varför är Sverige beroende av handel?",
+   "svar": "Sverige är ett **litet land med få invånare** och kan inte tillverka allt vi behöver. Vi **exporterar** t.ex. fordon, maskiner och pappersmassa, och får då råd att **importera** t.ex. livsmedel, kläder och elektronik. Ungefär **60 %** av varorna och **40 %** av maten i Sverige är importerade.",
+   "svar_kort": "Litet land, kan inte göra allt. 60 % av varorna importeras.",
+   "niva": "C",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 72",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Sverige är beroende av handel"
+   ]
+  },
+  {
+   "fraga": "Vad exporterar och importerar Sverige mest?",
+   "svar": "Båda: mest **maskiner och transportmedel** (ungefär 40 %).\nExporten har mer **råvaror** och bearbetade varor, t.ex. trä och papper.\nImporten har mer **livsmedel** och **bränslen**.",
+   "svar_kort": "Mest maskiner och fordon åt båda hållen.",
+   "niva": "E",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 72",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Sverige är beroende av handel"
+   ]
+  },
+  {
+   "fraga": "Vad är **handelsbalans**, och hur var Sveriges handelsbalans år 2020?",
+   "svar": "Handelsbalans är skillnaden mellan ett lands **export och import**.\nÅr 2020 exporterade Sverige för **1 428 miljarder kr** och importerade för **1 374 miljarder kr**. Sverige hade alltså ett **överskott**, en positiv handelsbalans.",
+   "svar_kort": "Export minus import. Sverige 2020: överskott.",
+   "niva": "C",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 72",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Sverige är beroende av handel",
+    "Begreppen förklarade"
+   ]
+  },
+  {
+   "fraga": "Vad är **BNP per invånare** ett mått på?",
+   "svar": "Det är värdet av allt ett land producerar under ett år delat med antalet invånare. Det är ett mått på landets **ekonomiska utveckling**, alltså hur rikt det är.",
+   "svar_kort": "Hur rikt ett land är.",
+   "niva": "E",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 73",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Mönster mellan export och BNP"
+   ]
+  },
+  {
+   "fraga": "Vilket mönster finns mellan ländernas BNP och vad de exporterar?",
+   "svar": "Länder med **hög BNP per person** (USA, Sverige, Belgien) exporterar mest **förädlade varor** som fordon, maskiner och läkemedel.\nLänder med **låg BNP per person** (Kongo Kinshasa, Haiti, Indien) exporterar mest **råvaror** som metaller, kaffe och kakao, eller enkla varor som kläder.",
+   "svar_kort": "Hög BNP: förädlade varor. Låg BNP: råvaror.",
+   "niva": "C",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 73",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Mönster mellan export och BNP"
+   ]
+  },
+  {
+   "fraga": "Förenade Arabemiraten exporterar mest råvaror men har hög BNP. Hur kan det förklaras?",
+   "svar": "Landet exporterar **olja**, en råvara som är **mycket värdefull** och efterfrågad i hela världen. Landet har dessutom få invånare. Därför blir BNP per person hög, trots att det inte är förädlade varor. Det är ett **undantag** från mönstret.",
+   "svar_kort": "Olja är mycket värdefull. Ett undantag.",
+   "niva": "A",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 73",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:7",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Mönster mellan export och BNP"
+   ]
+  },
+  {
+   "fraga": "Hur skulle ett land med låg BNP kunna stärka sin ekonomi genom handel?",
+   "svar": "Genom att **förädla sina råvaror** själv i stället för att sälja dem billigt, t.ex. göra choklad av kakaon eller möbler av skogen. Då stannar mer av **värdeökningen** i landet. Det kräver **utbildning, kapital, energi och infrastruktur**. Bistånd, frihandel och mindre korruption kan hjälpa.",
+   "svar_kort": "Förädla råvarorna själv. Kräver utbildning, kapital och infrastruktur.",
+   "niva": "A",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 73",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Mönster mellan export och BNP",
+    "Förädlingsprocessen"
+   ]
+  },
+  {
+   "fraga": "Vad är **kommunikation**, och varför behövs det för handel?",
+   "svar": "Kommunikation är sätt att **skicka information**, t.ex. med datorer, mobiler och internet. Företag, kunder och myndigheter måste kunna nå varandra snabbt för att handel och transporter ska fungera.",
+   "svar_kort": "Att skicka information. Behövs för att handeln ska fungera.",
+   "niva": "E",
+   "tema": "Handel och kommunikation",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 61",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Från produktion till konsumtion",
+    "Världshandeln ökar"
+   ]
+  },
+  {
+   "fraga": "Vad är **globalisering**?",
+   "svar": "En process där **allt mer sker över landsgränser**. Varor, tjänster, människor, idéer, kultur, musik och mode sprids över hela världen. Länderna blir mer **beroende av** och får mer **kontakt med** varandra.",
+   "svar_kort": "Allt mer sker över gränser. Länder blir beroende av varandra.",
+   "niva": "E",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: Produktion, handel & transporter (intro + globalisering)",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Globalisering – lärarens genomgång",
+    "Globalisering knyter samman världen"
+   ]
+  },
+  {
+   "fraga": "Varifrån kommer ordet globalisering?",
+   "svar": "Från engelskans **globe**, jordklotet. Det handlar om utbyte av varor och tjänster **globalt**, över hela jorden.",
+   "svar_kort": "Globe = jordklotet.",
+   "niva": "E",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: Produktion, handel & transporter (intro + globalisering)",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Globalisering – lärarens genomgång"
+   ]
+  },
+  {
+   "fraga": "Ge ett exempel på globalisering från ditt eget liv.",
+   "svar": "Exempel: **skorna** jag har på mig har tillverkats i **tre olika länder**, av råvaror från andra länder, och fraktats hit. Min musik, mina appar och mina kläder kommer också från hela världen. Det jag köper påverkar livet för den som tillverkat det.",
+   "svar_kort": "T.ex. skor gjorda i tre länder.",
+   "niva": "C",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: Produktion, handel & transporter (intro + globalisering)",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Globalisering – lärarens genomgång",
+    "Exempel: Att köpa ett par skor"
+   ]
+  },
+  {
+   "fraga": "Nämn fyra orsaker till att världshandeln ökar.",
+   "svar": "1. **Ekonomisk utveckling**: fler har råd att köpa.\n2. **Effektivare transporter**: billigare och snabbare.\n3. **Teknisk utveckling** inom IT och kommunikation.\n4. **Frihandel**: färre tullar.",
+   "svar_kort": "Ekonomi, transporter, teknik, frihandel.",
+   "niva": "E",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 74–75",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Världshandeln ökar"
+   ]
+  },
+  {
+   "fraga": "Hur har den ekonomiska utvecklingen ökat världshandeln?",
+   "svar": "När fler länder får bättre ekonomi får fler människor **pengar** att köpa varor och tjänster. Människor i höginkomstländer konsumerar mer än någonsin, och det finns mycket att välja på. Då ökar efterfrågan och handeln.",
+   "svar_kort": "Fler har pengar att köpa mer.",
+   "niva": "C",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 74–75",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Världshandeln ökar"
+   ]
+  },
+  {
+   "fraga": "Hur har den tekniska utvecklingen ökat världshandeln?",
+   "svar": "**IT, internet och mobiler** gör att information når företag, kunder och myndigheter direkt. Satelliter och optiska kablar skickar enorma mängder data. Det gör det lättare att producera, sälja och transportera över hela världen.",
+   "svar_kort": "IT och internet gör det lätt att handla över gränser.",
+   "niva": "C",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 74–75",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Världshandeln ökar",
+    "Globalisering knyter samman världen"
+   ]
+  },
+  {
+   "fraga": "När började världshandeln öka kraftigt?",
+   "svar": "Efter **1950**. Sedan dess har handeln med jordbruksprodukter femdubblats, handeln med olja åttadubblats, och handeln med tillverkade varor är 500 gånger större.",
+   "svar_kort": "Efter 1950.",
+   "niva": "E",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 74–75",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Världshandeln ökar"
+   ]
+  },
+  {
+   "fraga": "Vad är en **tull**? Ge ett exempel.",
+   "svar": "En **avgift** som måste betalas för att föra in en vara i ett land. Exempel: skor från Kina kostar 1 000 kr, och med 200 kr i tull kostar de **1 200 kr**.",
+   "svar_kort": "Avgift på importerade varor.",
+   "niva": "E",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 75",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Frihandel, tullar och protektionism"
+   ]
+  },
+  {
+   "fraga": "Vad är **protektionism**, och vad händer med handeln då?",
+   "svar": "När ett land har **höga tullar** och **importkvoter** för att skydda sin egen produktion (protekt = skydda). Det leder till **mindre handel**.",
+   "svar_kort": "Höga tullar som skyddar landets egen produktion. Mindre handel.",
+   "niva": "C",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 75",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Frihandel, tullar och protektionism"
+   ]
+  },
+  {
+   "fraga": "Vad är en **importkvot**?",
+   "svar": "En regel om att bara en **viss mängd** av en vara får importeras. Det är ett handelshinder.",
+   "svar_kort": "Bara en viss mängd får importeras.",
+   "niva": "E",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 75",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Frihandel, tullar och protektionism"
+   ]
+  },
+  {
+   "fraga": "Vad är **frihandel**?",
+   "svar": "Handel mellan länder **utan tullar** och andra handelshinder. Motsatsen till protektionism.",
+   "svar_kort": "Handel utan tullar.",
+   "niva": "E",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 75",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Frihandel, tullar och protektionism"
+   ]
+  },
+  {
+   "fraga": "Vilka för- och nackdelar har frihandel? Använd exemplet med svenska bönder.",
+   "svar": "**Fördelar:** mer handel, billigare varor och större utbud. Länder kan specialisera sig.\n**Nackdelar:** inhemsk produktion kan **slås ut**. Om Sverige köpte nästan allt kött och all mjölk från andra länder skulle **svenska bönder bli arbetslösa**, Sverige skulle få svårare att **försörja sig självt**, och **hagar och ängar skulle växa igen**, så landskapet förändras.",
+   "svar_kort": "Plus: billigare och mer handel. Minus: bönder slås ut, landskapet växer igen.",
+   "niva": "A",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 75",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Frihandel, tullar och protektionism"
+   ]
+  },
+  {
+   "fraga": "Vad är ett **frihandelsområde**? Ge exempel.",
+   "svar": "Ett område där länder har kommit överens om att ta bort tullar mellan sig. Exempel: **EU**, **USMCA** (USA, Mexiko, Kanada) och **MERCOSUR** (Sydamerika).",
+   "svar_kort": "Länder utan tullar sinsemellan, t.ex. EU.",
+   "niva": "E",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 76",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:5"
+   ],
+   "material": [
+    "Frihandelsområden och EU"
+   ]
+  },
+  {
+   "fraga": "Varför kallas EU en **tullunion**?",
+   "svar": "Länderna i EU har en **gemensam marknad** utan tullar mellan sig, och dessutom **gemensamma tullar** mot länder utanför EU. EU skyddar t.ex. sitt jordbruk med tullar på jordbruksvaror utifrån.",
+   "svar_kort": "Inga tullar inom EU, gemensamma tullar utåt.",
+   "niva": "C",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 76",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Frihandelsområden och EU"
+   ]
+  },
+  {
+   "fraga": "Vilket är världens största frihandelsområde?",
+   "svar": "**EU**. En stor del av världshandeln sker inom EU. Därefter kommer USA och Kina.",
+   "svar_kort": "EU.",
+   "niva": "E",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 76",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Frihandelsområden och EU"
+   ]
+  },
+  {
+   "fraga": "Hur har informationstekniken (IT) förändrat världen?",
+   "svar": "För hundra år sedan tog ett brev till USA veckor, men i dag tar ett meddelande en sekund. Vi kan **arbeta hemifrån**, **handla och betala på nätet** och hålla kontakten med vänner. Företag kan lättare producera och sälja över hela världen. Mobiler har förändrat livet även för människor i t.ex. Amazonas.",
+   "svar_kort": "Snabb kommunikation: jobba, handla och hålla kontakt över hela världen.",
+   "niva": "C",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 76–77",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Globalisering knyter samman världen"
+   ]
+  },
+  {
+   "fraga": "Mellan vilka områden sker det mesta av världshandeln?",
+   "svar": "Mellan **Nordamerika, Europa och Östasien** (Kina, Japan, Sydkorea), över Atlanten, genom Suezkanalen och över Stilla havet. Stora handelsnav är **Rotterdam, Shanghai och Singapore**.",
+   "svar_kort": "Nordamerika, Europa och Östasien.",
+   "niva": "C",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 78–79",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:5"
+   ],
+   "material": [
+    "Globala handels- och transportmönster"
+   ]
+  },
+  {
+   "fraga": "Vilka områden är mindre delaktiga i världshandeln, och varför?",
+   "svar": "Stora delar av **Afrika** och **Sydamerika**. Förklaringar: många är **låginkomstländer** som exporterar billiga råvaror. De har sämre **infrastruktur**, mindre kapital och utbildning, och ibland **korruption**.",
+   "svar_kort": "Afrika och Sydamerika: fattigare, sämre infrastruktur.",
+   "niva": "C",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 78–79",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:5",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Globala handels- och transportmönster",
+    "Transporter och infrastruktur"
+   ]
+  },
+  {
+   "fraga": "Vilka för- och nackdelar har globaliseringen?",
+   "svar": "**Fördelar:** större utbud och billigare varor, jobb och ekonomisk utveckling i fler länder, snabbt utbyte av idéer, kultur och kunskap.\n**Nackdelar:** fler transporter och **utsläpp**, låga löner och dåliga **arbetsvillkor** för dem som tillverkar, länderna blir **beroende** av varandra (en kris sprids snabbt), och lokal produktion kan slås ut.",
+   "svar_kort": "Plus: utbud, jobb, idéer. Minus: utsläpp, dåliga arbetsvillkor, beroende.",
+   "niva": "A",
+   "tema": "Globalisering",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 76–77",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Globalisering knyter samman världen",
+    "Exempel: Att köpa ett par skor"
+   ]
+  },
+  {
+   "fraga": "Vad är **infrastruktur**? Ge exempel.",
+   "svar": "Det som behövs för transporter och kommunikation: **vägar, järnvägar, hamnar, flygplatser, mobilnät och elförsörjning**.",
+   "svar_kort": "Vägar, järnvägar, hamnar, flygplatser, mobilnät.",
+   "niva": "E",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 80–81",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Transporter och infrastruktur"
+   ]
+  },
+  {
+   "fraga": "Varför har många låginkomstländer färre industrier? Koppla till infrastruktur.",
+   "svar": "De har ofta **sämre infrastruktur**: dåliga eller för få vägar och järnvägar. Då är det svårt att frakta **råvaror** till fabriken och **färdiga varor** till kunderna, och därför svårt att starta industrier.",
+   "svar_kort": "Dåliga vägar och järnvägar gör det svårt att frakta.",
+   "niva": "C",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 80–81",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Transporter och infrastruktur"
+   ]
+  },
+  {
+   "fraga": "Vilka fördelar har ett land med väl utbyggd infrastruktur?",
+   "svar": "Varor och människor kan **transporteras** snabbt och billigt. Det blir lättare att starta **industrier** och **handla** med andra länder, och människor kan pendla till jobb och skola. Bra mobilnät och bredband gör kommunikationen enkel.",
+   "svar_kort": "Lätt att transportera, starta industrier och handla.",
+   "niva": "C",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 80–81",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Transporter och infrastruktur"
+   ]
+  },
+  {
+   "fraga": "Hur har transporterna förändrats sedan 1850-talet?",
+   "svar": "Förr reste man med **häst och vagn** eller **segelfartyg**. Det tog dagar från Stockholm till Göteborg och månader att frakta varor från Kina. I dag tar **snabbtåget** under tre timmar, och billiga **flyg** når Europas huvudstäder på några timmar. Världen har kommit **närmare**.",
+   "svar_kort": "Från häst och segelfartyg till snabbtåg och flyg.",
+   "niva": "E",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 80–81",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Transporter och infrastruktur"
+   ]
+  },
+  {
+   "fraga": "Vilket transportsätt används mest i världshandeln?",
+   "svar": "**Sjöfart**, alltså fartyg. Ungefär **90 %** av världshandeln går med fartyg till havs.",
+   "svar_kort": "Fartyg (ca 90 %).",
+   "niva": "E",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 82–85",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Fyra sätt att transportera varor"
+   ]
+  },
+  {
+   "fraga": "Vilka för- och nackdelar har sjötransporter?",
+   "svar": "**Fördelar:** **billigt**, särskilt långa sträckor. Tar tunga varor, och haven förbinder världsdelarna.\n**Nackdelar:** **långsamt**, varorna måste **lastas om** i hamnen, och fartygen drivs med olja som ger **koldioxid, sot och partiklar**.",
+   "svar_kort": "Billigt och tar tungt / långsamt och smutsigt.",
+   "niva": "C",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 82–85",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:6"
+   ],
+   "material": [
+    "Fyra sätt att transportera varor"
+   ]
+  },
+  {
+   "fraga": "Vilka för- och nackdelar har järnvägstransporter?",
+   "svar": "**Fördelar:** **energisnålt och miljövänligt** om tågen går på förnybar el. Tar tung last långa sträckor över land, ganska snabbt.\n**Nackdelar:** når mest **större städer**, så varorna måste lastas om till lastbil. Mindre flexibelt, och järnväg saknas i stora delar av världen.",
+   "svar_kort": "Miljövänligt för tungt gods / når inte överallt.",
+   "niva": "C",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 82–85",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:6"
+   ],
+   "material": [
+    "Fyra sätt att transportera varor"
+   ]
+  },
+  {
+   "fraga": "Vilka för- och nackdelar har vägtransporter med lastbil?",
+   "svar": "**Fördelar:** når **överallt** där det finns väg, och är **flexibelt**.\n**Nackdelar:** **dyrare** än tåg och båt, tar mindre last, och ger **utsläpp**, buller, trängsel och luftföroreningar som ger sjukdomar.",
+   "svar_kort": "Når överallt / dyrt och utsläpp.",
+   "niva": "C",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 82–85",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:6"
+   ],
+   "material": [
+    "Fyra sätt att transportera varor"
+   ]
+  },
+  {
+   "fraga": "Vilka för- och nackdelar har flygtransporter?",
+   "svar": "**Fördelar:** **snabbast** långa sträckor.\n**Nackdelar:** **dyrast**, kan inte ta stora och tunga varor, och ger stora **utsläpp**, särskilt på hög höjd (över 8 000 m blir effekten dubbelt så stor). Varorna måste också lastas om.",
+   "svar_kort": "Snabbt / dyrt, lätt last, stora utsläpp.",
+   "niva": "C",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 82–85",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:6"
+   ],
+   "material": [
+    "Fyra sätt att transportera varor"
+   ]
+  },
+  {
+   "fraga": "Vilka varor passar att frakta med flyg?",
+   "svar": "**Dyra och ömtåliga** varor som måste fram snabbt: färsk exotisk frukt, **snittblommor** (t.ex. från Afrika och Colombia) och känslig elektronik.",
+   "svar_kort": "Dyra och färska varor, t.ex. snittblommor.",
+   "niva": "E",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 82–85",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Fyra sätt att transportera varor"
+   ]
+  },
+  {
+   "fraga": "Välj transportsätt och motivera: a) mobiltelefoner Kina → Sverige b) järnskrot Göteborg → Borlänge c) snittblommor Colombia → Stockholm d) frysta grönsaker Skåne → Stockholm.",
+   "svar": "a) **Båt** (i container): billigt för en lång sträcka, mobilerna är inte bråttom. Flyg går också om det är bråttom.\nb) **Tåg**: tungt gods på land, miljövänligt.\nc) **Flyg**: blommorna är färska och måste fram snabbt.\nd) **Lastbil** (eller tåg): kortare sträcka, och lastbilen når hela vägen fram till butiken.",
+   "svar_kort": "Båt, tåg, flyg, lastbil.",
+   "niva": "C",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 82–85",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:6"
+   ],
+   "material": [
+    "Fyra sätt att transportera varor"
+   ]
+  },
+  {
+   "fraga": "Vad betyder Panamakanalen och Suezkanalen för sjöfarten?",
+   "svar": "**Panamakanalen** binder ihop **Atlanten och Stilla havet**, så fartygen slipper åka runt Sydamerika.\n**Suezkanalen** binder ihop **Medelhavet och Röda havet**, så fartygen mellan Europa och Asien slipper åka runt Afrikas sydspets.\nBåda gör resorna mycket **kortare**.",
+   "svar_kort": "Genvägar: Panama (Atlanten–Stilla havet), Suez (Europa–Asien).",
+   "niva": "C",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 82–85",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:5"
+   ],
+   "material": [
+    "Fyra sätt att transportera varor",
+    "Globala handels- och transportmönster"
+   ]
+  },
+  {
+   "fraga": "Varför var järnvägen viktig på 1800-talet?",
+   "svar": "Den var en viktig del av den **industriella revolutionen**. Varor och människor kunde transporteras snabbt över land, och järnvägen knöt ihop hamnar, städer och länder.",
+   "svar_kort": "Viktig för industriella revolutionen.",
+   "niva": "E",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 82–85",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Fyra sätt att transportera varor"
+   ]
+  },
+  {
+   "fraga": "Varför har flygtrafiken ökat så mycket de senaste 30 åren?",
+   "svar": "Hårdare **konkurrens** mellan flygbolagen har gjort **flygbiljetterna billigare**, så fler har råd att flyga. Ökningen gäller framför allt passagerarflyget.",
+   "svar_kort": "Billigare biljetter på grund av konkurrens.",
+   "niva": "C",
+   "tema": "Transporter",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 82–85",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Fyra sätt att transportera varor"
+   ]
+  },
+  {
+   "fraga": "Vilka tre delar har **hållbar utveckling**?",
+   "svar": "• **Ekologisk** hållbarhet: värna miljön\n• **Social** hållbarhet: människor ska kunna försörja sig och leva trygga liv\n• **Ekonomisk** hållbarhet: ekonomin ska växa utan att förstöra miljön eller utnyttja människor",
+   "svar_kort": "Ekologisk, social och ekonomisk.",
+   "niva": "E",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 86–87",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbar utveckling och rättvis handel"
+   ]
+  },
+  {
+   "fraga": "Vad är **Agenda 2030**?",
+   "svar": "FN:s mål för **hållbar utveckling**, som världens länder har lovat att arbeta för. Länder, företag, organisationer och konsumenter måste samarbeta för att nå målen.",
+   "svar_kort": "FN:s mål för hållbar utveckling.",
+   "niva": "E",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 86–87",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbar utveckling och rättvis handel"
+   ]
+  },
+  {
+   "fraga": "På vilka sätt är produktion och handel inte hållbar i dag?",
+   "svar": "• Vi använder **mer naturresurser** än jorden hinner återskapa.\n• Industrier släpper ut **gifter** i luft, mark och vatten.\n• Energi och transporter ger **koldioxid**, som förstärker växthuseffekten.\n• Många arbetare har **låga löner** och dåliga villkor.",
+   "svar_kort": "För mycket resurser, gifter, koldioxid, dåliga arbetsvillkor.",
+   "niva": "C",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 86–87",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:6",
+    "GRGRGEO01::7-9:7",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbar utveckling och rättvis handel",
+    "Från produktion till konsumtion"
+   ]
+  },
+  {
+   "fraga": "Hur kan produktionen i industrin bli mer hållbar?",
+   "svar": "Genom att använda **resurser effektivare** med **rena och miljövänliga tekniker**, använda **förnybar energi**, och inte släppa ut gifter eller växthusgaser. Lagar och internationella överenskommelser kan tvinga företagen.",
+   "svar_kort": "Effektivare, renare teknik, förnybar energi, lagar.",
+   "niva": "C",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 86–87",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:7",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbar utveckling och rättvis handel"
+   ]
+  },
+  {
+   "fraga": "Hur mycket växthusgaser får varje person släppa ut för att nå klimatmålen, och hur mycket släpper en svensk ut?",
+   "svar": "Högst **2 ton per person och år**. En svensk släpper i dag ut ungefär **fyra gånger så mycket**, alltså cirka 8 ton. En stor del kommer från vår **konsumtion**.",
+   "svar_kort": "Max 2 ton. Svensken släpper ut ca 4 gånger mer.",
+   "niva": "C",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 86–87",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:6",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbar utveckling och rättvis handel"
+   ]
+  },
+  {
+   "fraga": "Vad kan du som konsument göra för en mer hållbar handel?",
+   "svar": "• **Köpa mindre** och använda saker längre, t.ex. second hand.\n• Välja varor med **mindre klimatpåverkan**, ekologiska och **lokalt producerade**.\n• Välja **rättvisemärkt** (Fairtrade).\n• Tänka på transporter: tåg, cykel och kollektivtrafik.",
+   "svar_kort": "Köp mindre, second hand, lokalt, Fairtrade.",
+   "niva": "C",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 86–87",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbar utveckling och rättvis handel",
+    "Hållbara transporter"
+   ]
+  },
+  {
+   "fraga": "Vad betyder **rättvis handel** (Fairtrade)?",
+   "svar": "Arbetare i länder med låga löner ska få **rättvisa villkor** och en **lön de kan leva på**. **Barnarbete** är förbjudet, man tar **miljöhänsyn**, och ekologisk produktion uppmuntras.",
+   "svar_kort": "Rättvis lön och villkor, inget barnarbete.",
+   "niva": "E",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 86–87",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:8",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbar utveckling och rättvis handel"
+   ]
+  },
+  {
+   "fraga": "Hur kan arbetaren, du själv och miljön tjäna på rättvis handel?",
+   "svar": "• **Arbetaren** (t.ex. Zahida som syr fotbollar i Pakistan) får bättre lön och villkor och kan försörja sin familj. Det är **social** hållbarhet.\n• **Du** får en vara som är gjord utan barnarbete, och vet att ditt köp gör skillnad.\n• **Miljön** vinner på krav på miljöhänsyn och ekologisk odling. Det är **ekologisk** hållbarhet.\nDessutom blir ekonomin i landet stabilare, alltså **ekonomisk** hållbarhet.",
+   "svar_kort": "Arbetaren: bättre lön. Du: gott samvete. Miljön: ekologisk odling.",
+   "niva": "A",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 86–87",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:8",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbar utveckling och rättvis handel"
+   ]
+  },
+  {
+   "fraga": "Hur stor del av världens utsläpp kommer från transporter?",
+   "svar": "Ungefär **15 %**. De flesta fordon går på fossila bränslen.",
+   "svar_kort": "Ca 15 %.",
+   "niva": "E",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 88–89",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:6",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbara transporter"
+   ]
+  },
+  {
+   "fraga": "Vad säger Sveriges klimatlag om transporterna?",
+   "svar": "Sverige ska ha **noll nettoutsläpp** av växthusgaser senast **2045**. Då måste trafikens utsläpp minska med **70 %** mellan 2010 och 2030, alltså ungefär 10 % varje år.",
+   "svar_kort": "Noll nettoutsläpp 2045. Trafiken -70 % till 2030.",
+   "niva": "C",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 88–89",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:6",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbara transporter"
+   ]
+  },
+  {
+   "fraga": "Ge exempel på **förnybara drivmedel**.",
+   "svar": "**Biogas, etanol, biodiesel** och **el** från förnybara energikällor som vind, sol och vatten. Även **vätgas** nämns i boken.",
+   "svar_kort": "Biogas, etanol, biodiesel, förnybar el.",
+   "niva": "E",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 88–89",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:6",
+    "GRGRGEO01::7-9:7",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbara transporter"
+   ]
+  },
+  {
+   "fraga": "Ge tre exempel på hur transporterna kan bli mer hållbara.",
+   "svar": "• **Förnybara drivmedel** och **elbilar**, med fler laddstationer.\n• **Flytta gods från lastbil till tåg** och sjöfart.\n• Åka **kollektivt, cykla eller gå**.\n• Köpa **lokalt producerat**.\n• Bättre **logistik**.\n• Ny teknik, t.ex. lastfartyget **Oceanbird** med segel (90 % mindre utsläpp).",
+   "svar_kort": "Förnybart bränsle, tåg i stället för lastbil, cykla, köp lokalt.",
+   "niva": "C",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 88–89",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:6",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbara transporter"
+   ]
+  },
+  {
+   "fraga": "Vad är **logistik**?",
+   "svar": "Att se till att en vara är på **rätt plats vid rätt tillfälle**. Med datorer, GPS och digitala kartor kan man planera så att onödiga transporter och utsläpp undviks.",
+   "svar_kort": "Rätt vara på rätt plats i rätt tid.",
+   "niva": "E",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 88–89",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:9",
+    "GRGRGEO01::7-9:10"
+   ],
+   "material": [
+    "Hållbara transporter"
+   ]
+  },
+  {
+   "fraga": "Hur kan produktionen och handeln med **kläder** bli mer hållbar? Ge två åtgärder och använd de tre delarna av hållbar utveckling.",
+   "svar": "**Åtgärd 1: rättvisemärkta kläder.** **Social:** sömmerskan får en lön att leva på och säkrare arbete. **Ekonomisk:** landets ekonomi blir stabilare och fler kan gå i skolan.\n**Åtgärd 2: köpa färre kläder, second hand och ekologisk bomull.** **Ekologisk:** mindre vatten, gifter och transporter och lägre utsläpp av koldioxid.\nFrakta med **båt eller tåg** i stället för flyg, och använd sambandsord som *därför att* och *vilket innebär*.",
+   "svar_kort": "Fairtrade (socialt/ekonomiskt) + köpa mindre/second hand (ekologiskt).",
+   "niva": "A",
+   "tema": "Hållbar utveckling",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Boken s. 86–87",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Hållbar utveckling och rättvis handel",
+    "Sammanfattning av kapitlet"
+   ]
+  },
+  {
+   "fraga": "Vad står **KEPS** för?",
+   "svar": "**K**ulturellt, **E**konomiskt, **P**olitiskt, **S**ocialt: fyra perspektiv för att undersöka t.ex. globalisering.",
+   "svar_kort": "Kulturellt, ekonomiskt, politiskt, socialt.",
+   "niva": "E",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: KEPS globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "KEPS – fyra perspektiv på globalisering"
+   ]
+  },
+  {
+   "fraga": "Ge exempel på vad som hör till varje del av KEPS.",
+   "svar": "• **K:** historia, traditioner, mode, musik, idrott, vill-ha-faktor (preferens)\n• **E:** handel, import/export, BNP, handelsmönster, frihandel och tullar\n• **P:** politiskt system, demokrati eller diktatur, lagar, infrastruktur\n• **S:** hur människor lever, utbildning (know-how), HDI, rika och fattiga, män och kvinnor",
+   "svar_kort": "K: mode/musik. E: handel/BNP. P: lagar/infrastruktur. S: utbildning/HDI.",
+   "niva": "C",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: KEPS globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "KEPS – fyra perspektiv på globalisering"
+   ]
+  },
+  {
+   "fraga": "Vad är **vill-ha-faktorn** (preferens), och vilket perspektiv hör den till?",
+   "svar": "Vad som anses åtråvärt och coolt, alltså vad människor **vill ha**. Det hör till det **kulturella** perspektivet.",
+   "svar_kort": "Det som är coolt att ha. Kulturellt.",
+   "niva": "E",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: KEPS globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "KEPS – fyra perspektiv på globalisering"
+   ]
+  },
+  {
+   "fraga": "Varför hör **infrastruktur** till det politiska perspektivet i KEPS?",
+   "svar": "Det är oftast **staten och politikerna** som bestämmer om och bygger vägar, järnvägar, hamnar, flygplatser och elnät.",
+   "svar_kort": "Staten bestämmer och bygger.",
+   "niva": "E",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: KEPS globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "KEPS – fyra perspektiv på globalisering"
+   ]
+  },
+  {
+   "fraga": "Använd KEPS på köparen i Sverige som köper ett par skor.",
+   "svar": "• **K:** vad som anses coolt, vill-ha-faktorn\n• **E:** vi har olika förutsättningar och gör medvetna val på en **marknad**\n• **P:** lagar, utsläpp, infrastruktur, politiskt system\n• **S:** beteende och anpassning: köper vi **nytt eller second hand**?",
+   "svar_kort": "K: coolt. E: marknad. P: lagar. S: nytt eller second hand?",
+   "niva": "C",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: KEPS globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Exempel: Att köpa ett par skor"
+   ]
+  },
+  {
+   "fraga": "Använd KEPS på personen som tillverkat skorna.",
+   "svar": "• **K:** gemenskap\n• **E:** dagavlönad industriarbetare i ett **låginkomstland** eller lägre medelinkomstland\n• **P:** bristfällig **demokrati**\n• **S:** brist på **utbildning** och dåliga **arbetsvillkor**",
+   "svar_kort": "K: gemenskap. E: låg lön. P: bristande demokrati. S: dåliga villkor.",
+   "niva": "C",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: KEPS globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8"
+   ],
+   "material": [
+    "Exempel: Att köpa ett par skor"
+   ]
+  },
+  {
+   "fraga": "Vilka steg har **analysmodellen**?",
+   "svar": "1. **Orsaker** (direkta och indirekta)\n2. **Händelse** (fakta, begrepp, jämförelse, plus och minus)\n3. **Konsekvenser** (kortsiktiga och långsiktiga)\n4. **Lösningar**\n5. **Anpassning** (beteende, medvetna val)",
+   "svar_kort": "Orsaker → händelse → konsekvenser → lösningar → anpassning.",
+   "niva": "E",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: Analysmodellen – intro globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Analysmodellen – att utveckla resonemang"
+   ]
+  },
+  {
+   "fraga": "Vad är skillnaden mellan **direkta** och **indirekta** orsaker?",
+   "svar": "En **direkt** orsak leder rakt till händelsen, t.ex. att lönerna är låga och därför flyttar fabriken dit.\nEn **indirekt** orsak ligger längre bak, t.ex. **kolonialism**, politiska system eller globalisering som har skapat förutsättningarna.",
+   "svar_kort": "Direkt = leder rakt till händelsen. Indirekt = ligger bakom.",
+   "niva": "C",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: Analysmodellen – intro globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Analysmodellen – att utveckla resonemang"
+   ]
+  },
+  {
+   "fraga": "Vad är skillnaden mellan **kortsiktiga** och **långsiktiga** konsekvenser?",
+   "svar": "**Kortsiktiga** märks direkt, **nu**. **Långsiktiga** märks efter lång tid, t.ex. om **10 år** eller mer.\nExempel: billiga kläder är bra för plånboken nu, men kan ge miljöproblem på lång sikt.",
+   "svar_kort": "Nu / om 10 år eller mer.",
+   "niva": "C",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: Analysmodellen – intro globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3"
+   ],
+   "material": [
+    "Analysmodellen – att utveckla resonemang"
+   ]
+  },
+  {
+   "fraga": "Vad menas med **anpassning** i analysmodellen? Ge exempel.",
+   "svar": "Att människor ändrar sitt **beteende** och gör **medvetna val**. Exempel: när elen blev dyr började hushållen spara energi. 6–7 % energisparande i hushållen motsvarar ungefär två kärnkraftverk. Ett annat exempel är att köpa second hand i stället för nytt.",
+   "svar_kort": "Ändra beteende, t.ex. spara el eller köpa second hand.",
+   "niva": "C",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: Analysmodellen – intro globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Analysmodellen – att utveckla resonemang"
+   ]
+  },
+  {
+   "fraga": "Använd analysmodellen på: Kläder tillverkas i låginkomstländer och säljs i Sverige.",
+   "svar": "**Orsaker:** låga löner (direkt). Globalisering, specialisering och billiga transporter (indirekt).\n**Händelse:** kläder sys t.ex. i Bangladesh och fraktas med båt till Sverige. Plus: jobb och billiga kläder. Minus: låga löner och utsläpp.\n**Konsekvenser:** på kort sikt får arbetarna inkomst och vi får billiga kläder. På lång sikt kan landet utvecklas, men också få miljöproblem, och vi överkonsumerar.\n**Lösningar:** Fairtrade, lagar om arbetsvillkor, bättre teknik.\n**Anpassning:** vi köper färre kläder, second hand och rättvisemärkt.",
+   "svar_kort": "Orsaker → händelse (+/−) → kort/lång sikt → lösningar → anpassning.",
+   "niva": "A",
+   "tema": "Analysmodellen och KEPS",
+   "samling": "Prov: Produktion, handel & transporter",
+   "kalla": "Genomgång: Analysmodellen – intro globalisering",
+   "granskad": false,
+   "aktiv": true,
+   "ci": [
+    "GRGRGEO01::7-9:3",
+    "GRGRGEO01::7-9:8",
+    "GRGRGEO01::7-9:9"
+   ],
+   "material": [
+    "Analysmodellen – att utveckla resonemang",
+    "Hållbar utveckling och rättvis handel"
+   ]
+  }
+ ]
+}
